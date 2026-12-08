@@ -2,9 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>9069cb01-9b04-4d24-9a64-8e1fedbf261f</id>
   <title>Cartière</title>
-  <updated>2026-12-08T04:42:13.937401+00:00</updated>
+  <updated>2026-12-08T17:21:23.610462+00:00</updated>
   <link href="https://www.cartiere.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://www.cartiere.be/jobs/data-analytics-lead/</id>
+    <title>Data Analytics Lead</title>
+    <updated>2026-12-08T14:31:01+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Locatie: Brouwersvliet 33 bus 7, 2000, Antwerpen, Antwerpen Province, Belgium&lt;/li&gt;&lt;li&gt;Published on 2026-12-08 15:31:01+00:00&lt;/li&gt;&lt;li&gt;Last change 2026-12-08 14:31:01+00:00&lt;/li&gt;&lt;li&gt;Valid until 2027-12-08 15:31:01+00:00&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;strong&gt;BEDRIJF: &lt;/strong&gt;&lt;br&gt;
+Deze organisatie vormt het kloppende hart achter de havenarbeid. Dagelijks zorgt ze ervoor dat duizenden havenarbeiders veilig, goed uitgerust en met de juiste ondersteuning hun job kunnen uitvoeren. &lt;br&gt;
+&lt;br&gt;
+Je komt terecht in een maatschappelijk relevante omgeving waar data rechtstreeks bijdraagt aan de werking van een van de belangrijkste economische sectoren van België. De datawerking is relatief jong, krijgt het vertrouwen van de directie en staat klaar voor de volgende maturiteitsstap. De cultuur is warm, nuchter en rechttoe rechtaan, met veel ruimte voor initiatief en verantwoordelijkheid.&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;JOBOMSCHRIJVING:&lt;/strong&gt;&lt;br&gt;
+Als Data Analytics Lead combineer je hands-on data- en businessanalyse (80%) met inhoudelijk leiderschap (20%). Je vormt de brug tussen het datateam, de business, het management en de aangesloten havenbedrijven. Je capteert businessbehoeften, ontsluit en analyseert data met SQL en vertaalt complexe vraagstukken naar relevante inzichten, dashboards en concrete aanbevelingen. Je werkt met een moderne dataomgeving. De projecten zijn bijzonder gevarieerd: van HR-analytics en financiële vraagstukken tot voorspellende analyses rond veiligheid, opleidingen en operationele processen.&lt;br&gt;
+&lt;br&gt;
+Daarnaast neem je de dagelijkse coördinatie van een klein datateam voor jouw rekening. Je begeleidt collega's, organiseert de sprintplanning, bepaalt mee de prioriteiten en bewaakt de balans tussen structurele projecten en ad-hocvragen. Vanuit jouw inhoudelijke expertise denk je ook strategisch mee over de verdere dataroadmap, governance en technologische keuzes. Je krijgt de autonomie om bestaande werkwijzen te challengen, nieuwe opportuniteiten te identificeren en de datawerking naar een hoger niveau te tillen.&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;JOUW PROFIEL:&lt;/strong&gt;
+&lt;ul&gt;
+	&lt;li&gt;Je hebt bij voorkeur zeven à acht jaar relevante ervaring binnen Data Analytics, Business Analyse en/of BI.
+	&lt;li&gt;Je beschikt over een sterke hands-on kennis van SQL.
+	&lt;li&gt;Je hebt ervaring met data-analyse, datamodellering, dataontsluiting en dashboarding.
+	&lt;li&gt;Je hebt ervaring met minstens één BI-tool. 
+	&lt;li&gt;Je hebt ervaring met het coachen, begeleiden of inhoudelijk aansturen van collega's.
+	&lt;li&gt;Je kan projectmatig werken, prioriteiten bepalen en het overzicht bewaren.
+	&lt;li&gt;Je bent communicatief sterk, diplomatisch en voldoende assertief.
+	&lt;li&gt;Je hebt een gezonde interesse in de haven en HR-gerelateerde vraagstukken.
+	&lt;li&gt;Je spreekt vloeiend Nederlands.
+&lt;/ul&gt;
+&lt;br&gt;
+&lt;strong&gt;UNIEK KARAKTER:&lt;/strong&gt;&lt;br&gt;
+Klaar voor een volgende stap richting leiderschap, zonder afscheid te moeten nemen van het hands-on analytische werk? Dan biedt deze functie een bijzonder mooie combinatie.&lt;br&gt;
+&lt;br&gt;
+Je krijgt strategisch ownership, inhoudelijke verantwoordelijkheid en de kans om een datateam te begeleiden binnen een organisatie waar data steeds belangrijker wordt. Dankzij de nauwe samenwerking met het management krijg je visibiliteit en de ruimte om jouw visie mee te realiseren.&lt;br&gt;
+&lt;br&gt;
+Bovendien reikt de impact van jouw werk verder dan de eigen organisatie: jouw inzichten dragen rechtstreeks bij aan het welzijn van duizenden havenarbeiders en de toekomst van een volledige economische sector.&lt;br&gt;
+&lt;br&gt;
+Veel autonomie, maatschappelijke relevantie en leiderschap, met beide voeten in de data.&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;Benieuwd naar meer? &lt;br&gt;
+Stuur nu jouw CV naar marte@cartiere.be en bel +32 3 343 94 91 voor meer informatie.&lt;br&gt;
+Bekijk onze website www.cartiere.be voor meer vacatures.&lt;/strong&gt;</content>
+    <link href="https://www.cartiere.be/jobs/data-analytics-lead/"/>
+    <category term="BI/Data Analyst"/>
+    <published>2026-12-08T15:31:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.cartiere.be/jobs/data-engineer-3/</id>
     <title>Data Engineer</title>
