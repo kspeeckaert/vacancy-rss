@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>9069cb01-9b04-4d24-9a64-8e1fedbf261f</id>
   <title>Cartière</title>
-  <updated>2026-12-09T02:59:29.311417+00:00</updated>
+  <updated>2026-12-09T17:28:49.464159+00:00</updated>
   <link href="https://www.cartiere.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -47,6 +47,52 @@ Bekijk onze website www.cartiere.be voor meer vacatures.&lt;/strong&gt;</content
     <link href="https://www.cartiere.be/jobs/data-analytics-lead/"/>
     <category term="BI/Data Analyst"/>
     <published>2026-12-08T15:31:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cartiere.be/jobs/head-of-data/</id>
+    <title>Head Of Data</title>
+    <updated>2026-12-08T14:16:26+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Locatie: West-Vlaanderen Province, Belgium&lt;/li&gt;&lt;li&gt;Published on 2026-12-08 15:16:26+00:00&lt;/li&gt;&lt;li&gt;Last change 2026-12-08 14:16:26+00:00&lt;/li&gt;&lt;li&gt;Valid until 2027-12-08 15:16:26+00:00&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;strong&gt;BEDRIJF: &lt;/strong&gt;&lt;br&gt;
+Deze gevestigde Belgische marktleider binnen zijn sector combineert menselijk ondernemerschap met digitale innovatie. Met een uitgebreid kantorennetwerk en als onderdeel van een internationale groep beschikt de organisatie over een bijzonder rijk datalandschap en een enorm potentieel op het vlak van Data &amp; AI.&lt;br&gt;
+&lt;br&gt;
+De organisatie bevindt zich op een interessant kantelmoment. Er werd de afgelopen jaren sterk geïnvesteerd in een modern datafundament. Vandaag ligt de ambitie in het maximaal benutten van deze investeringen, het verhogen van de datamaturiteit en het realiseren van meetbare businesswaarde.&lt;br&gt;
+&lt;br&gt;
+Data staat hoog op de strategische agenda. Om deze ambities waar te maken, zoeken ze een Chief Data Officer (Head of Data) die de organisatie naar het volgende niveau van datagedreven werken brengt.&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;JOBOMSCHRIJVING:&lt;/strong&gt;&lt;br&gt;
+Als Chief Data Officer neem je ownership over de verdere uitbouw van het Data Office en de organisatiebrede datastrategie. Je vertaalt bedrijfsdoelstellingen naar een concrete dataroadmap, bepaalt prioriteiten en bewaakt de businesswaarde van data-initiatieven. Je bouwt een duurzaam governanceframework uit, creëert data ownership binnen de business en zorgt ervoor dat betrouwbare data aan de basis ligt van strategische en operationele beslissingen.&lt;br&gt;
+&lt;br&gt;
+Je stuurt het datateam aan, begeleidt de verdere ontwikkeling van dataproducten binnen Microsoft Fabric en geeft richting aan architecturale en technologische keuzes. Daarnaast bouw je bruggen tussen IT, business en directie en verhoog je de data literacy binnen de volledige organisatie. Je identificeert opportuniteiten rond Data &amp; AI en vertaalt deze naar initiatieven met aantoonbare impact op commerciële prestaties, efficiëntie en dienstverlening.&lt;br&gt;
+&lt;br&gt;
+Vanuit jouw strategische positie krijg je de ruimte om bestaande werkwijzen te challengen, verandering te realiseren en mee te bepalen hoe de organisatie data de komende jaren inzet.&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;JOUW PROFIEL:&lt;/strong&gt;
+&lt;ul&gt;
+	&lt;li&gt;Je hebt een ruime ervaring binnen Data &amp; Analytics, gecombineerd met een sterke businessgerichte mindset.
+	&lt;li&gt;Je hebt ervaring met het uitwerken en realiseren van een organisatiebrede datastrategie.
+	&lt;li&gt;Je hebt ervaring met het aansturen, coachen en ontwikkelen van datateams.
+	&lt;li&gt;Je beschikt over een sterke kennis van data governance, data-architectuur en moderne dataplatformen.
+	&lt;li&gt;Je hebt ervaring met complexe datatransformaties en change management.
+	&lt;li&gt;Je weet data-initiatieven te vertalen naar meetbare businesswaarde.
+	&lt;li&gt;Je bent een sterke gesprekspartner voor directie, management en technische experten.
+	&lt;li&gt;Je bent ondernemend, pragmatisch en resultaatgericht.
+	&lt;li&gt;Je communiceert vlot in het Nederlands en Engels.
+&lt;/ul&gt;
+&lt;br&gt;
+&lt;strong&gt;UNIEK KARAKTER:&lt;/strong&gt;&lt;br&gt;
+Jouw visie bepaalt mee de datagedreven toekomst van een Belgische marktleider.&lt;br&gt;
+&lt;br&gt;
+Je stapt in op een strategisch kantelmoment, met een modern datafundament, uitgesproken ambities en heel wat ruimte om het Data Office verder vorm te geven. Dankzij de korte lijnen met de directie krijg je visibiliteit en kan je rechtstreeks wegen op strategische beslissingen.&lt;br&gt;
+&lt;br&gt;
+Je combineert de financiële en internationale slagkracht van een gevestigde organisatie met een ondernemende cultuur waarin innovatie en initiatief centraal staan.&lt;br&gt;
+Een bijzonder mooie opportuniteit voor een ambitieuze Data Leader die technologie, mensen en strategie wil verbinden en data wil laten uitgroeien tot een structurele motor van bedrijfsgroei.&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;Benieuwd naar meer? &lt;br&gt;
+Stuur nu jouw CV naar marte@cartiere.be en bel +32 3 343 94 91 voor meer informatie.&lt;br&gt;
+Bekijk onze website www.cartiere.be voor meer vacatures.&lt;/strong&gt;</content>
+    <link href="https://www.cartiere.be/jobs/head-of-data/"/>
+    <category term="Management"/>
+    <published>2026-12-08T15:16:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.cartiere.be/jobs/data-engineer-3/</id>
