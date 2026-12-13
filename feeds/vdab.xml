@@ -2,45 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-13T03:53:30.046539+00:00</updated>
+  <updated>2026-12-13T19:02:04.304126+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/71894679</id>
-    <title>Full Stack Developer (Medior/Senior) (MOoN R&amp;C)</title>
-    <updated>2026-11-06T10:24:46+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: MOoN R&amp;amp;C (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Heist-Op-Den-Berg&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;span&gt;Ben jij een gepassioneerde &lt;/span&gt;&lt;span&gt;Full Stack Developer&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;(Medior en Senior)&lt;/span&gt;&lt;span&gt; die klaar is voor een nieuwe uitdaging? Wil jij werken aan innovatieve projecten met de nieuwste technologieën in een &lt;/span&gt;&lt;span&gt;groeiend ICT-bedrijf&lt;/span&gt;&lt;span&gt;? Dan zijn wij op zoek naar jou!&lt;/span&gt;&lt;br /&gt;&lt;br /&gt;&lt;span&gt;Als &lt;/span&gt;&lt;span&gt;Full Stack Developer&lt;/span&gt;&lt;span&gt; maak je deel uit van een &lt;/span&gt;&lt;span&gt;dynamisch en hecht team&lt;/span&gt;&lt;span&gt; waar samenwerking en innovatie centraal staan. Je werkt met de &lt;/span&gt;&lt;span&gt;modernste technologieën&lt;/span&gt;&lt;span&gt; en krijgt de ruimte om je eigen ideeën te realiseren. Geen dag is hetzelfde: van het bouwen van intuïtieve frontends tot het optimaliseren van complexe backendprocessen – jij draait je hand er niet voor om.&lt;/span&gt;&lt;br /&gt;&lt;br /&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;span&gt;&lt;span style="text-decoration: underline;"&gt;&lt;span&gt;Wat ga je doen?&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Ontwikkelen en optimaliseren van webapplicaties met 
-&lt;span&gt;.NET 6, Angular en SQL&lt;/span&gt;.&lt;/li&gt; 
-&lt;li&gt;Werken met 
-&lt;span&gt;Entity Framework, Docker en Git&lt;/span&gt; (ervaring hiermee is een plus!).&lt;/li&gt; 
-&lt;li&gt;Meedenken over 
-&lt;span&gt;architectuur en nieuwe features&lt;/span&gt;.&lt;/li&gt; 
-&lt;li&gt;Oplossingen bedenken voor 
-&lt;span&gt;technische uitdagingen&lt;/span&gt; en deze implementeren.&lt;/li&gt; 
-&lt;li&gt;Samenwerken in een team waar 
-&lt;span&gt;kennisdeling en innovatie&lt;/span&gt; vooropstaan.&lt;/li&gt; 
-&lt;li&gt;Werken aan 
-&lt;span&gt;diverse projecten&lt;/span&gt;, zowel in-house als voor externe klanten.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Sterke kennis van .NET 6, Angular en SQL.&lt;/li&gt; 
-&lt;li&gt;Ervaring met Entity Framework, Docker en Git is een pre.&lt;/li&gt; 
-&lt;li&gt;Interesse in Linq, Azure DevOps, OAuth en Keycloak? Mooi meegenomen!&lt;/li&gt; 
-&lt;li&gt;Analytische mindset: je denkt in oplossingen en komt graag met vernieuwende ideeën.&lt;/li&gt; 
-&lt;li&gt;Proactieve en zelfstandige werkhouding, maar ook een echte teamplayer.&lt;/li&gt; 
-&lt;li&gt;Goede communicatieve vaardigheden en een kritische, maar positieve instelling.&lt;/li&gt; 
-&lt;li&gt;Een gezonde dosis humor – want werken moet ook leuk zijn!&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Inspirerende werkomgeving – Een groeiend bedrijf met een informele, open cultuur waar jouw stem telt.&lt;/li&gt; 
-&lt;li&gt;Kennisdeling en ontwikkeling – Regelmatige meet-ups en trainingen om jouw skills naar een hoger niveau te tillen.&lt;/li&gt; 
-&lt;li&gt;Aantrekkelijke arbeidsvoorwaarden: Competitief salaris + 
-&lt;em&gt;bedrijfswagen met tankkaart, nettovergoeding, DKV hospitalisatieverzekering, maaltijdcheques, 38-uren werkweek&lt;/em&gt;&lt;/li&gt; 
-&lt;li&gt;Flexibiliteit en work/life balance – Hybride werken mogelijk, met flexibele kantoor- en thuiswerkdagen.&lt;/li&gt; 
-&lt;li&gt;Fun &amp;amp; verbinding – Regelmatig leuke activiteiten zoals sportieve challenges, cafébezoekjes en een legendarische jaarlijkse teambuilding.&lt;/li&gt; 
-&lt;li&gt;Persoonlijke groei – Wij investeren in opleidingen en doorgroeimogelijkheden, zodat jij het beste uit jezelf kunt halen.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/71894679"/>
-    <published>2025-09-09T10:07:34+00:00</published>
-  </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/72456913</id>
     <title>Senior .Net Software Engineer (Kingfisher Recruitment)</title>
@@ -540,17 +504,65 @@
     <published>2026-02-03T11:52:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72975978</id>
-    <title>AI Business Engineer (CRONOS)</title>
-    <updated>2026-11-14T00:00:43+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: CRONOS (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;🧭 Wat jij doet&lt;/p&gt;&lt;p&gt;Je wordt één van de drijvende krachten binnen onze TRANSFORM-track. Concreet ga je:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Bedrijfsprocessen analyseren en AI-opportuniteiten identificeren&lt;/li&gt;&lt;li&gt;Workshops begeleiden rond efficiëntie, bottlenecks en AI-toepassingen&lt;/li&gt;&lt;li&gt;AI use cases uitwerken van idee → concept → implementatie&lt;/li&gt;&lt;li&gt;Vertalen tussen business, stakeholders en onze AI engineers&lt;/li&gt;&lt;li&gt;Procesflows hertekenen met AI als versneller (bv. intake, validatie, compliance, customer journeys…)&lt;/li&gt;&lt;li&gt;Roadmaps en adoptieplannen opstellen&lt;/li&gt;&lt;li&gt;Data- en contextnoden scherpstellen voor AI-oplossingen&lt;/li&gt;&lt;li&gt;Impactmetingen opzetten en processen optimaliseren op basis van resultaten&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;In één zin:&lt;/p&gt;&lt;p&gt;👉 &lt;em style="background-color: rgba(0, 0, 0, 0);"&gt;Je helpt organisaties zichzelf heruitvinden met AI als hefboom.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;⚙️ Wie jij bent&lt;/p&gt;&lt;p&gt;Je herkent jezelf hierin:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je hebt minstens een 5-tal jaar ervaring in business analyse, procesoptimalisatie, digitale transformatie of een gelijkaardig domein&lt;/li&gt;&lt;li&gt;Je bent geboeid door AI én hoe het werk fundamenteel kan verbeteren&lt;/li&gt;&lt;li&gt;Je kan helder praten met zowel business als IT&lt;/li&gt;&lt;li&gt;Je hebt ervaring met één of meerdere van deze elementen:&lt;/li&gt;&lt;li&gt;BPMN of andere procesmodellering&lt;/li&gt;&lt;li&gt;Service design / journey mapping&lt;/li&gt;&lt;li&gt;Data- en informatiestromen begrijpen&lt;/li&gt;&lt;li&gt;AI use case identificatie&lt;/li&gt;&lt;li&gt;Workshop facilitatie&lt;/li&gt;&lt;li&gt;Je hoeft geen pure ontwikkelaar te zijn — wel iemand die AI begrijpt, ermee werkt en het praktisch vertaalt&lt;/li&gt;&lt;li&gt;Je denkt in oplossingen, niet in problemen&lt;/li&gt;&lt;li&gt;Sterke communicator in NL en EN&lt;/li&gt;&lt;li&gt;Je brengt energie, structuur en visie mee naar klanten&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Of je nu &lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;medior&lt;/span&gt; of &lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;senior &lt;/span&gt;bent:&lt;/p&gt;&lt;p&gt;als je &lt;em style="background-color: rgba(0, 0, 0, 0);"&gt;business + AI + verandering&lt;/em&gt; samenbrengt, willen we je spreken.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;
-                    &lt;li&gt;&lt;p&gt;AI&lt;/p&gt;&lt;/li&gt;
-                    &lt;li&gt;&lt;p&gt;BPMN&lt;/p&gt;&lt;/li&gt;
-                    &lt;li&gt;&lt;p&gt;business analyse&lt;/p&gt;&lt;/li&gt;
-            &lt;/ul&gt;
-&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt; Wat wij bieden&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Werken in een jong AI-team dat impactgedreven is&lt;/li&gt;&lt;li&gt;Projecten waar AI écht proces- en organisatiewerking verandert&lt;/li&gt;&lt;li&gt;Autonomie, vertrouwen en permanente ontwikkelingsruimte&lt;/li&gt;&lt;li&gt;Directe samenwerking met onze enable-, built- en empower-teams&lt;/li&gt;&lt;li&gt;De kans om AI-trajecten van A tot Z mee vorm te geven&lt;/li&gt;&lt;li&gt;De Cronos Groep achter ons betekent sterke voordelen, een groot netwerk en extra ontwikkelkansen&lt;/li&gt;&lt;li&gt;Competitief loon, doorgroeimogelijkheden en een team met veel goesting&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;MAXQlabs is de plek voor mensen die verandering willen versnellen.&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72975978"/>
-    <published>2026-02-03T11:52:37+00:00</published>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
+    <title>Web Developer .NET (POSGARD)</title>
+    <updated>2026-12-07T16:05:42+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: POSGARD (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;POSGARD ondersteunt klanten bij het nog efficiënter runnen van de horecazaak en food shop. De food &amp;amp; beverages markten zijn in volle beweging. Nu zoeken wij nieuwe collega’s voor ons tof team in groei.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;POSGARD &lt;/strong&gt;zoekt 
+&lt;strong&gt;web developer&lt;/strong&gt; met +5 jaar ervaring in voornamelijk frontend 
+&lt;strong&gt;.NET, Azure en online &amp;amp; desktop applicaties&lt;/strong&gt; om ons ontwikkelingsteam te versterken, dat instaat voor de 
+&lt;strong&gt;ontwikkeling van de gebruiksvriendelijke food &amp;amp; drinks tech applicaties&lt;/strong&gt; van POSGARD - kantoor 10 min ten zuiden van Antwerpen (geen files!).&lt;/p&gt; 
+&lt;p&gt;Benieuwd wat je al gedaan hebt met ondersteuning van AI.&lt;/p&gt; 
+&lt;p&gt;In samenwerking met het team zoek je mee naar innovatieve oplossingen die antwoord bieden op de noden van onze klanten, waarbij analytisch en creatief denken belangrijk zijn.&lt;/p&gt; 
+&lt;p&gt;Je ontwikkelt graag applicaties die 
+&lt;strong&gt;door de vele gebruikers worden gewaardeerd&lt;/strong&gt; waarbij je het belang inziet van het onderhoud en de support van de applicaties op (middel)lange termijn.&lt;/p&gt; 
+&lt;p&gt;Je bent verantwoordelijk om zelfstandig delen van de voorgestelde oplossingen te implementeren. 
+&lt;span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL-BE; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Na jaren ervaring op te hebben gedaan bij het ontwikkelen en onderhouden van specifieke applicaties bij een bedrijf of verschillende opdrachtgevers zoek je nu een 
+&lt;strong&gt;echt waardevolle uitdaging bij een bedrijf met eigen producten en services&lt;/strong&gt;, &lt;/span&gt;daarom solliciteer je direct bij ons.&lt;/p&gt; 
+&lt;p&gt;Zowel de 
+&lt;strong&gt;kwaliteit van de code&lt;/strong&gt; als het 
+&lt;strong&gt;uiteindelijke resultaat&lt;/strong&gt; zijn belangrijk voor je.&lt;/p&gt; 
+&lt;p&gt;Ook jij ziet dat de wereld naar slimme software oplossingen in combinatie met eenvoudig te gebruiken hardware gaat. Wij bieden je een passend opstart traject en winning team om dit te bereiken! Je weet dat handige tools er zijn om het (werkend) leven eenvoudig te maken.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt; &lt;/p&gt; 
+&lt;p&gt;U bent 
+&lt;strong&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Web developer en zoekt 60 – 90% frontend uitdaging&lt;/span&gt;&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL;"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen van Web Applicaties met 
+&lt;strong&gt;ASP.NET MVC&lt;/strong&gt; 5 en REST gebaseerde API’s met ASP.NET Web API&lt;/span&gt;&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Zeer goed begrip van .NET 4.0 tot 9.0 en C#, goed begrip van OO en Design Patterns&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met 
+&lt;strong&gt;Azure&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;&lt;strong&gt;HTML, CSS, Blazor, TypeScript/JavaScript&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met Bootstrap en jQuery&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen en/of onderhouden van WPF 
+&lt;strong&gt; &lt;/strong&gt;applicaties is een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het gebruik van MS SQL Database / SQL CE in combinatie met het Entity Framework&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met of interesse in Mobiele apps Maui / Xamarin / Android wordt gezien als een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Development, Design &amp;amp; Support team van POSGARD kijkt uit naar de 
+&lt;strong&gt;samenwerking met de nieuwe collega&lt;/strong&gt; om de projecten voor onze klanten naar nog hogere niveaus te brengen!&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Team biedt u 
+&lt;strong&gt;verantwoordelijkheid in bestaande en uitdagende innovatieve projecten&lt;/strong&gt;, super producten voor restaurants &amp;amp; food&amp;amp; drinks shops die een belangrijke rol spelen in onze maatschappij en naast dit alles een mooi salaris pakket.&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt; &lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;Je hebt minimaal hoger onderwijs werk- en denkniveau&lt;/li&gt; 
+&lt;li&gt;Je ziet in dat pro-actieve communicatie en opvolging veel tijd en gedoe bespaart&lt;/li&gt; 
+&lt;li&gt;Je bent een doorzetter en helpt graag andere mensen&lt;/li&gt; 
+&lt;li&gt;Je hebt een goede beheersing van in elk geval de Engelse taal&lt;/li&gt; 
+&lt;li&gt;Je sluit graag iets af en laat je niet afleiden op de momenten dat je meters zuivere code maakt&lt;/li&gt; 
+&lt;li&gt;Je werkt graag constructief samen met het team op een professionele en collegiale manier&lt;/li&gt; 
+&lt;li&gt;Als iets mis zou gaan neem je verantwoordelijkheid&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
+&lt;li&gt;Werken aan duurzame software oplossingen met veel eindgebruikers&lt;/li&gt; 
+&lt;li&gt;Streven naar best-practice code &amp;amp; oplossingen&lt;/li&gt; 
+&lt;li&gt;Goede werksfeer met het toffe team&lt;/li&gt; 
+&lt;li&gt;Opleidingsmogleijkheden&lt;/li&gt; &lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73327363"/>
+    <published>2026-03-21T18:21:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
@@ -672,7 +684,7 @@
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73822362</id>
     <title>Full Stack Java Ontwikkelaar (OVAM) via Vlaanderen connect (Vlaanderen Connect.)</title>
-    <updated>2026-12-12T05:07:33+00:00</updated>
+    <updated>2026-12-13T05:07:13+00:00</updated>
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Vlaanderen Connect. (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;/b&gt;&lt;p style="text-align:justify;"&gt;Wil je meewerken aan minder afval, een zuivere bodem en de overstap naar een circulaire economie in Vlaanderen? Dan ben je bij OVAM aan het juiste adres. OVAM - Openbare Vlaamse Afvalstoffenmaatschappij - is een Vlaamse overheidsinstelling die ijvert voor een beter leefmilieu. Concreet staat zij in voor de voorbereiding en uitvoering van het Vlaamse afvalstoffen- materialen- en bodemsaneringsbeleid. Ook jij kunt je steentje daar aan bijdragen!&lt;/p&gt;&lt;p&gt;We zoeken een Full Stack Java Ontwikkelaar die energie haalt uit het bouwen van performante en toekomstgerichte softwareoplossingen. In deze rol combineer je je sterke backend-expertise in Java met moderne frontend skills, zoals React, om gebruiksvriendelijke en schaalbare applicaties te realiseren. Je denkt analytisch en gestructureerd, en vertaalt complexe technische vraagstukken naar heldere en efficiënte oplossingen. &lt;/p&gt;&lt;p&gt;Je werkt nauw samen met je team in een Agile omgeving, waar kennisdeling en samenwerking centraal staan. Daarnaast neem je ook een coachende rol op en help je collega-ontwikkelaars groeien in hun vak. Je voelt je comfortabel in het volledige ontwikkelproces, van analyse en ontwikkeling tot testen en deployment. Interesse in innovatieve technologieën, zoals AI binnen softwareontwikkeling, zien we als een sterke troef. Kortom, een veelzijdige rol voor een ervaren developer die impact wil maken en graag meebouwt aan kwalitatieve digitale oplossingen binnen een dynamische omgeving&lt;/p&gt;&lt;b style="text-align:justify;"&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;/b&gt;&lt;p&gt;Je hebt &lt;u&gt;4 jaar ervaring &lt;/u&gt;als Full Stack Java Ontwikkelaar en voelt je helemaal in je element binnen een team waar samenwerking centraal staat. Vanaf de analyse, doorheen de ontwikkeling tot testen en finaal de oplevering, voer je opdrachten efficiënt en gestructureerd uit. Je hebt een goed inzicht in de sterktes van flexibele, open-source oplossingen en weet deze doelgericht in te zetten binnen uiteenlopende toepassingen. Daarnaast ben je vertrouwd met het bouwen van robuuste integraties tussen systemen en externe databronnen. Je volgt technologische evoluties op de voet en hebt interesse in het inzetten van AI, waarbij je kansen ziet om processen slimmer, efficiënter en innovatiever te maken.&lt;/p&gt;&lt;p&gt;Je beschikt over de volgende competenties als ontwikkelaar:  &lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je kan programmatieopdrachten zeer vlot uitvoeren over de gehele levenscyclus van het ontwikkelproces: coderen, testen, debuggen en deployen.  &lt;/li&gt;&lt;li&gt;Je beschikt over gedegen ervaring in het maken van technische analyses en het uitwerken van de architectuur.&lt;/li&gt;&lt;li&gt;Je stelt samenwerken centraal, kan het ontwikkelteam op sleeptouw nemen en je collega ontwikkelaars coachen. &lt;/li&gt;&lt;li&gt;Projecten en organisaties die werken volgens de Agile principes zijn jou bekend.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Je werkt binnen een ecosysteem met onder meer een Kubernetes platform, databases zoals DB2 en PostgreS, ontwikkeltools zoals Git, Maven en Bamboo, frameworks zoals React, Spring Boot, Spring Security en IAM tool Keycloak. Je kan de volgende technische vaardigheden voorleggen om je bijdrage te leveren binnen ons IT landschap: &lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je beschikt over ruime ervaring in de ontwikkeling van JAVA gebaseerde toepassingen. &lt;/li&gt;&lt;li&gt;Eveneens heb je kennis van het ontwikkelen van moderne, gebruiksvriendelijke single-page applicaties. &lt;/li&gt;&lt;li&gt;Je kan REST services ontwikkelen en integreren, waarbij je data op een gestandaardiseerde en efficiënte manier ontsluit via HTTP-methoden (API). &lt;/li&gt;&lt;li&gt;Relationele databases zijn jou bekend, waarbij je ook vertrouwd bent met het modelleren, beheren en optimaliseren van gegevens. &lt;/li&gt;&lt;li&gt;Je hebt ervaring met containertechnologieën en weet hoe je applicaties efficiënt verpakt, uitrolt en beheert binnen moderne omgevingen. &lt;/li&gt;&lt;li&gt;Je hebt ervaring met Java build pipelines en integratietools, en weet hoe je het build- en deployproces betrouwbaar organiseert. &lt;/li&gt;&lt;li&gt;Je toont interesse in AI-driven development en low-code oplossingen. Je volgt de evoluties binnen dit domein met het oog op betere en snellere ontwikkelingstrajecten.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Jouw toekomstig team&lt;/strong&gt;&lt;/p&gt;&lt;p style="text-align:justify;"&gt;Jouw rol als Senior Full Stack Java Ontwikkelaar zal je opnemen binnen de Openbare Vlaamse Afvalstoffenmaatschappij. OVAM verzekert in Vlaanderen een duurzame omgang met afvalstoffen, materialen en bodem. We vullen de economische behoefte aan grondstoffen en materialen lokaal in door de kringloopeconomie uit te bouwen. We stimuleren onze doelgroepen om zorgvuldig om te springen met materialen en zetten in op preventie en hergebruik. We waarborgen de behoefte aan een goede bodemkwaliteit, open ruimte en gezond drinkwater. Dat doen we door nieuwe bodemverontreinigingen te vermijden en een effectief en billijk saneringsbeleid te voeren. We zijn in Vlaanderen hét aanspreekpunt voor het duurzame beheer van afval, materialen en bodem. Op wereldvlak zetten we onze expertise in afvalstoffen, materialen en bodem in om het internationale beleid mee vorm te geven.&lt;/p&gt;&lt;p style="text-align:justify;"&gt;&lt;strong&gt;Waar ga je werken&lt;/strong&gt;&lt;/p&gt;&lt;p style="text-align:justify;"&gt;Je werkt in Mechelen, op wandelafstand van het station.&lt;/p&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;/b&gt;&lt;p&gt;Vlaanderen connect biedt een contract van 38 uur voor onbepaalde duur en een competitief salarispakket met: &lt;/p&gt;&lt;ul&gt;&lt;li&gt;Een aantrekkelijke bruto verloning (salaris tussen 3920 EUR en 5300 EUR, afhankelijk van ervaring, competenties en potentieel)&lt;/li&gt;&lt;li&gt;Een bonussysteem op basis van vast te leggen doelstellingen&lt;/li&gt;&lt;li&gt;28 dagen verlof en extra wettelijke feestdagen (11/07, 02/11 en 15/11). &lt;/li&gt;&lt;li&gt;Een mobiliteitsbudget van 810 EUR/maand&lt;/li&gt;&lt;li&gt;Maaltijdcheques van 8 euro/dag (eigen bijdrage 1,09 euro/dag) &lt;/li&gt;&lt;li&gt;Een forfaitaire onkostenvergoeding van 165 EUR/maand&lt;/li&gt;&lt;li&gt;Een hospitalisatieverzekering (je kan gezinsleden aansluiten) &lt;/li&gt;&lt;li&gt;Een groepsverzekering  (4% werkgeversbijdrage en 1% werknemersbijdrage)&lt;/li&gt;&lt;li&gt;Een arbeidsongevallenverzekering&lt;/li&gt;&lt;li&gt;Een opleidingsbudget&lt;/li&gt;&lt;li&gt;Flexibele werkuren &lt;/li&gt;&lt;li&gt;Mogelijkheden tot thuiswerk&lt;/li&gt;&lt;li&gt;Tegemoetkoming in de kosten van schoolvakantieopvang &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Redenen om voor Vlaanderen Connect te kiezen!&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Werk bij Vlaanderen Connect en maak elke dag tastbaar verschil voor 6,5 miljoen mensen, van je straat tot de toekomst van heel Vlaanderen. Duik in uitdagende projecten waar kwaliteit, resultaat en de nieuwste technologieën centraal staan. Groei tussen digitale experten, deel je talent en krijg de ruimte om je ambities waar te maken. Voel je écht gewaardeerd, voor wie je bent en wat je bijdraagt, als professional en als mens.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;In 6 stappen naar een job bij Vlaanderen Connect &lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Solliciteer&lt;/li&gt;&lt;li&gt;CV-screening &lt;/li&gt;&lt;li&gt;Testen&lt;/li&gt;&lt;li&gt;Interview&lt;/li&gt;&lt;li&gt;Voorstel&lt;/li&gt;&lt;li&gt;Welkom!&lt;/li&gt;&lt;/ol&gt;&lt;b&gt;&lt;strong&gt;Vragen over deze vacature?&lt;/strong&gt;&lt;/b&gt;&lt;p&gt;Contactpersoon&lt;/p&gt;&lt;p&gt;Gitte Collier&lt;/p&gt;&lt;p&gt;selectiesvlaanderenconnect@vlaanderen.be &lt;/p&gt;&lt;b style="text-align:justify;"&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/73822362"/>
     <published>2026-05-29T14:06:04+00:00</published>
@@ -782,12 +794,12 @@
     <published>2026-06-11T16:19:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73915256</id>
-    <title>Back-end developer (Madison Recruitment)</title>
-    <updated>2026-09-18T09:36:22+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Madison Recruitment (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Voor een klant met een sterke sociale focus zijn we op zoek naar een &lt;strong&gt;back-end Python-developer&lt;/strong&gt; die wil bijdragen aan de ontwikkeling van een innovatief sensorsysteem voor zorgbehoevenden.&lt;/p&gt;&lt;p&gt;Hun softwareplatformen, &lt;strong&gt;VITAL&lt;/strong&gt; en &lt;strong&gt;PANDA&lt;/strong&gt;, analyseren gegevens zoals beweging, licht en temperatuur. Wanneer afwijkingen worden gedetecteerd die buiten de dagelijkse routine vallen, wordt automatisch een signaal gestuurd naar familie, mantelzorgers en/of verpleegkundigen. Bovendien beschikt het systeem over een draadloze luister- en spraakfunctie die direct verbonden is met de zorgcentrale.&lt;/p&gt;&lt;p&gt;Je komt terecht in een team van 10 ervaren developers. Als back-end developer breng je ervaring mee in &lt;strong&gt;Python&lt;/strong&gt;, en bij voorkeur ook in &lt;strong&gt;C++&lt;/strong&gt; of &lt;strong&gt;C&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;Profiel&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je hebt ervaring in Python&lt;/li&gt;&lt;li&gt;Je hebt een bachelor of master behaald&lt;/li&gt;&lt;li&gt;Complexe projecten klinkt jou als muziek in de oren en zie je als een uitdaging&lt;/li&gt;&lt;li&gt;&lt;p&gt;Je hebt interesse in sensor technologieën&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Aanbod&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Financieel kan je rekenen op een &lt;strong&gt;ver bovengemiddeld salaris&lt;/strong&gt; + alle extra-legale voordelen&lt;/li&gt;&lt;li&gt;Je krijgt de kans om te werken met &lt;strong&gt;de nieuwste technologieën&lt;/strong&gt; aan hoogtechnologisch, vooruitstrevende producten.&lt;/li&gt;&lt;li&gt;Je werkt samen met getalenteerde en ervaren collega’s in een &lt;strong&gt;open en familiale&lt;/strong&gt; cultuur.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;#LI-CV1&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73915256"/>
-    <published>2026-06-11T16:19:29+00:00</published>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73914486</id>
+    <title>Senior .NET developer (Madison Recruitment)</title>
+    <updated>2026-09-18T09:33:57+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Madison Recruitment (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Onze klant is gespecialiseerd in het ontwikkelen van digitale oplossingen en maatwerktoepassingen voor klanten. Projecten lopen uiteen van interne bedrijfssoftware en procesoptimalisatie tot cloud- en automatisatievraagstukken.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Als Senior .NET Developer ben je betrokken bij het volledige ontwikkelproces: van analyse en architectuur tot implementatie, testing en oplevering. Naast hands-on development denk je actief mee over technische keuzes, schaalbaarheid en best practices.&lt;/p&gt;&lt;p&gt;Je komt terecht in een compacte maar stabiele organisatie waar samenwerking centraal staat.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;Profiel&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Bachelor of master binnen IT, computerwetenschappen, Informatica, etc.&lt;/li&gt;&lt;li&gt;minstens 5 jaar ervaring binnen .NET&lt;/li&gt;&lt;li&gt;Een analytische geest in combinatie met sterke communicatieve vaardigheden&lt;/li&gt;&lt;li&gt;&lt;p&gt;Taalvaardigheid: Nederlands + Engels&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p dir="ltr"&gt;Men biedt een competitief loon aangevuld met extralegale voordelen:&lt;/p&gt;&lt;ul&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Netto vergoeding&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Premium bedrijfswagen met laadkaart&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Maaltijdcheques&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Groeps- en hospitalisatieverzekering,&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Cafetariaplan&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Smartphone met abonnement.&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Doorgroeimogelijkheden&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;Opleidingsbudget&lt;/p&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;p dir="ltr"&gt;3 dagen thuiswerk&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;#LI-DC1&lt;br&gt;&amp;nbsp;&lt;/p&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73914486"/>
+    <published>2026-06-11T15:27:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73914486</id>
@@ -1341,6 +1353,14 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
     <published>2026-09-23T09:04:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/74672672</id>
+    <title>Product Owner (Sander)</title>
+    <updated>2026-09-23T09:04:27+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sander (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Diegem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Rejoignez une organisation européenne à taille humaine et pilotez la modernisation d'une infrastructure internet critique à l'échelle de l'Europe.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Product Owner – Registration Services | Diegem&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Notre client est une organisation européenne à but non lucratif, à taille humaine et résolument tournée vers la technologie, qui joue un rôle clé dans l'écosystème numérique européen.&lt;/p&gt;&lt;p&gt;Dans un contexte de modernisation de sa plateforme et de développement de nouveaux services, elle recherche un(e) &lt;strong&gt;Product Owner&lt;/strong&gt; pour définir la vision produit, piloter la roadmap et prioriser les évolutions à venir.&lt;/p&gt;&lt;p&gt;Vous rejoignez une équipe dynamique et multiculturelle, où votre travail contribuera directement à des services numériques utilisés à travers l'Europe.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Le tout dans des bureaux situés à Diegem, aux portes de Bruxelles.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Le poste&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Basé(e) à Diegem et intégré(e) au département Technologie, vous occupez un rôle clé à l'intersection du business, de l'architecture, de l'ingénierie, du service delivery, de la conformité et de la sécurité.&lt;/li&gt;&lt;li&gt;Définir et porter la vision, la roadmap et les priorités des services d'enregistrement, des activités critiques pour l'organisation.&lt;/li&gt;&lt;li&gt;Traduire les besoins stratégiques, opérationnels, réglementaires et des parties prenantes en une direction produit claire et en priorités concrètes.&lt;/li&gt;&lt;li&gt;Accompagner la modernisation de la plateforme d'enregistrement et façonner la prochaine génération de services.&lt;/li&gt;&lt;li&gt;Trouver le juste équilibre entre les améliorations immédiates du service et les enjeux de long terme : modernisation, résilience, sécurité et souveraineté technologique.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;Rôle&lt;ul&gt;&lt;li&gt;Définir et faire évoluer la vision, la stratégie et la roadmap des services d'enregistrement : plateforme d'enregistrement, EPP, APIs, RDAP, cycle de vie des noms de domaine et capacités data analytics.&lt;/li&gt;&lt;li&gt;Traduire les stratégies commerciales et techniques, les attentes des Business Owners, les besoins des registrars et les obligations réglementaires en objectifs produit clairs, en arbitrant de manière transparente entre valeur, urgence, risque et capacité de delivery.&lt;/li&gt;&lt;li&gt;Collaborer étroitement avec les équipes Business Operations, Architecture &amp;amp; Service Design, Engineering, Service Delivery, Compliance et Security pour garantir des exigences comprises, réalisables et alignées.&lt;/li&gt;&lt;li&gt;S'aligner avec les Business Owners sur la direction produit et gérer les dépendances avec les autres produits, services et processus, en clarifiant en amont le périmètre et les responsabilités de chacun.&lt;/li&gt;&lt;li&gt;Donner une direction produit claire aux Business Analysts et valider les exigences fonctionnelles, user stories et critères d'acceptation.&lt;/li&gt;&lt;li&gt;Rester impliqué(e) tout au long du cycle de delivery, porter la validation fonctionnelle et contribuer aux décisions de mise en production (go/no-go).&lt;/li&gt;&lt;li&gt;Concilier les besoins opérationnels immédiats avec la modernisation de la plateforme, sa pérennité technique, sa résilience et sa sécurité.&lt;/li&gt;&lt;li&gt;Définir et suivre des indicateurs produit et service (adoption, usabilité, qualité de service) et les traduire en améliorations de la roadmap et du backlog.&lt;/li&gt;&lt;li&gt;Garantir la conformité des produits aux exigences réglementaires, de sécurité et de protection des données (RGPD, NIS2, réglementations IA, politiques internes).&lt;/li&gt;&lt;li&gt;Contribuer au développement des capacités data &amp;amp; analytics de l'organisation et, le cas échéant, en assumer la responsabilité produit.&lt;/li&gt;&lt;li&gt;Assurer une veille sur les évolutions de l'ICANN, de l'IETF, du CENTR et de l'écosystème des noms de domaine, et représenter l'organisation dans les groupes de travail et discussions sectorielles.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Profil&lt;ul&gt;&lt;li&gt;Diplôme universitaire en informatique, ingénierie, business, systèmes d'information ou domaine similaire, ou expérience professionnelle équivalente.&lt;/li&gt;&lt;li&gt;Au moins 7 ans d'expérience dans des produits ou services technologiques, dont une expérience significative en tant que Product Owner, Product Manager ou dans un rôle de leadership produit comparable.&lt;/li&gt;&lt;li&gt;Expérience avérée dans la définition de roadmaps, la gestion de backlogs complexes et l'arbitrage entre besoins business, opérationnels et techniques.&lt;/li&gt;&lt;li&gt;Solide maîtrise des pratiques de product management et de business analysis (recueil des besoins, modélisation de processus, user stories, critères d'acceptation). La connaissance de BABOK, BPMN, UML ou ArchiMate est un atout.&lt;/li&gt;&lt;li&gt;Culture technique permettant de comprendre l'architecture système, les intégrations, les flux de données et les architectures data (data lakes, data warehouses, gouvernance, reporting).&lt;/li&gt;&lt;li&gt;Très bonne connaissance du cycle de delivery logiciel et des méthodes agiles, avec une expérience pratique du release planning et de la collaboration cross-fonctionnelle.&lt;/li&gt;&lt;li&gt;Une bonne compréhension de l'écosystème des noms de domaine (modèle Registry-Registrar-Registrant, EPP, WHOIS/RDAP, provisioning DNS) est fortement souhaitée.&lt;/li&gt;&lt;li&gt;Une expérience dans un secteur régulé ou sur des services critiques (télécoms par exemple), ainsi qu'une connaissance de NIS2 et du RGPD, constituent un atout.&lt;/li&gt;&lt;li&gt;Pensée produit stratégique, esprit pragmatique orienté delivery et capacité à prendre des décisions éclairées en situation d'incertitude.&lt;/li&gt;&lt;li&gt;Excellentes qualités de gestion des parties prenantes, de facilitation et de négociation, avec la capacité à fédérer sans autorité hiérarchique et à vulgariser des sujets complexes.&lt;/li&gt;&lt;li&gt;Anglais excellent à l'écrit comme à l'oral. La connaissance d'autres langues européennes est un plus.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Offre&lt;ul&gt;&lt;li&gt;CDI basé à Diegem, en mode de travail hybride.&lt;/li&gt;&lt;li&gt;Rémunération : 6000 à 6500€ brut mensuel selon l'expérience.&lt;/li&gt;&lt;li&gt;Package salarial compétitif complété par une voiture de société, des chèques-repas et une assurance groupe et santé complète.&lt;/li&gt;&lt;li&gt;Jours de congé supplémentaires.&lt;/li&gt;&lt;li&gt;Environnement de travail flexible favorisant un bon équilibre entre vie professionnelle et vie privée.&lt;/li&gt;&lt;li&gt;Programmes de formation étendus et réelles perspectives d'évolution personnelle et professionnelle.&lt;/li&gt;&lt;li&gt;Rejoindre une organisation à taille humaine, à but non lucratif, au service de l'intérêt public.&lt;/li&gt;&lt;li&gt;Intégrer une équipe dynamique, multiculturelle et conviviale.&lt;/li&gt;&lt;li&gt;Piloter un produit au cœur d'une infrastructure critique utilisée à l'échelle européenne.&lt;/li&gt;&lt;li&gt;Contribuer directement à un programme stratégique de modernisation de la plateforme.&lt;/li&gt;&lt;li&gt;Occuper un rôle transversal au croisement du business, de l'architecture, de l'ingénierie, de la sécurité et de la conformité.&lt;/li&gt;&lt;/ul&gt;Avantages&lt;ul&gt;&lt;li&gt;Voiture de société&lt;/li&gt;&lt;li&gt;Chèques-repas&lt;/li&gt;&lt;li&gt;Assurance hospitalisation&lt;/li&gt;&lt;li&gt;Assurance groupe&lt;/li&gt;&lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74672672"/>
+    <published>2026-09-23T09:04:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74695734</id>
     <title>Security Analyst (LGA IT)</title>
     <updated>2026-09-25T15:27:08+00:00</updated>
@@ -1458,35 +1478,42 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
     <published>2026-10-09T10:50:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74816262</id>
-    <title>Business analist (Kubik Consulting)</title>
-    <updated>2026-11-23T09:33:45+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kubik Consulting (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Terhagen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Wat ga je doen&lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Als 
-&lt;strong&gt; business analis&lt;/strong&gt;t bij Kubik kies je voor diversiteit. Je werkt voor verschillende klanten in uiteenlopende sectoren en bent de ruggengraat van de IT-afdeling. Je gaat aan de slag in zowel start-ups en scale-ups als internationale bedrijven, waar jouw takenpakket kan bestaan uit&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Brugfunctie: Je vormt de schakel tussen business en IT en werkt nauw samen met businesspartners, developers en testers&lt;/li&gt; 
-&lt;li&gt;Analyse &amp;amp; requirements: Je brengt noden helder in kaart en vertaalt deze naar functionele analyses, specificaties, user stories en use cases volgens de BPMN-standaard&lt;/li&gt; 
-&lt;li&gt;Advies &amp;amp; verbetering: Je durft de business te challengen, bewaart het overzicht en adviseert over proces- en tooloptimalisaties. Je volgt wanneer nodig trends en wetgeving en vertaalt deze naar gerichte verbeteringen&lt;/li&gt; 
-&lt;li&gt;Testing &amp;amp; implementatie: Je test nieuwe functionaliteiten, bewaakt de kwaliteit en ondersteunt acceptatietesten. Je begeleidt ook de implementatie van nieuwe of aangepaste software&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;Door deze veelzijdigheid bouw je snel een brede expertise op, waarbij elk project een nieuwe uitdaging biedt &lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Hard skills&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Een IT-gerelateerd diploma, minstens op bachelor niveau&lt;/li&gt; 
-&lt;li&gt;Minimaal 5 jaar relevante werkervaring als business analist&lt;/li&gt; 
-&lt;li&gt;Sterke kennis van datamodellering: je kan complexe datastructuren ontwerpen en interpreteren&lt;/li&gt; 
-&lt;li&gt;Ervaring met UML voor het visualiseren van systemen&lt;/li&gt; 
-&lt;li&gt;Goede kennis van SQL voor data-analyse en testing&lt;/li&gt; 
-&lt;li&gt;Expertise in testanalyse, testdesign en testuitvoering&lt;/li&gt; 
-&lt;li&gt;Goede kennis van gangbare methodologieën zoals scrum en agile&lt;/li&gt; 
-&lt;li&gt;Vloeiend Nederlands. Je spreekt ook wat Engels of Frans, want dat maakt de communicatie in een internationale omgeving net iets makkelijk&lt;/li&gt; &lt;/ul&gt; 
+    <id>https://www.vdab.be/vindeenjob/vacatures/74815339</id>
+    <title>Functioneel Analist (Kubik Consulting)</title>
+    <updated>2026-11-23T09:35:06+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kubik Consulting (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Terhagen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;The pitch&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;Bij Kubik willen we bewijzen dat consultancy anders kan. 
+&lt;strong&gt;Jij kiest je projecten&lt;/strong&gt; en de richting van je loopbaan. Met 
+&lt;strong&gt;individuele opleidingen en persoonlijke opvolging&lt;/strong&gt; zorgen we samen voor de volgende stap in jouw carrière.&lt;/p&gt; 
 &lt;p&gt; &lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Soft skills&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Wat ga je doen?&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;Als 
+&lt;strong&gt;functioneel analist&lt;/strong&gt; bij Kubik kies je voor diversiteit. Je werkt voor verschillende klanten in uiteenlopende sectoren en bent de ruggengraat van de IT-afdeling. Je gaat aan de slag in zowel start-ups en scale-ups als internationale bedrijven, waar jouw takenpakket kan bestaan uit:&lt;/p&gt; 
 &lt;ul&gt; 
-&lt;li&gt;Je bent iemand die zich moeiteloos aanpast en makkelijk schakelt tussen taken en projecten&lt;/li&gt; 
-&lt;li&gt;Je communiceert vlot met zowel technische als niet-technische stakeholder&lt;/li&gt; 
-&lt;li&gt;Je bent gedreven, leergierig en hanteert steeds een klantgerichte aanpak&lt;/li&gt; 
-&lt;li&gt;Je bent sterk analytisch ingesteld, vindingrijk en kan probleemoplossend denken&lt;/li&gt; 
-&lt;li&gt;Je bevat de nodige portie flexibiliteit qua mobiliteit&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Our offer&lt;/strong&gt;&lt;/p&gt; 
+&lt;li&gt;Brugfunctie: Je vormt de schakel tussen business en IT en werkt nauw samen met businesspartners, developers en testers.&lt;/li&gt; 
+&lt;li&gt;Analyse &amp;amp; requirements: Je brengt noden helder in kaart en vertaalt deze naar functionele analyses, specificaties, user stories en use cases volgens de BPMN-standaard.&lt;/li&gt; 
+&lt;li&gt;Advies &amp;amp; verbetering: Je durft de business te challengen, bewaart het overzicht en adviseert over proces- en tooloptimalisaties. Je volgt wanneer nodig trends en wetgeving en vertaalt deze naar gerichte verbeteringen.&lt;/li&gt; 
+&lt;li&gt;Testing &amp;amp; implementatie: Je test nieuwe functionaliteiten, bewaakt de kwaliteit en ondersteunt acceptatietesten. Je begeleidt ook de implementatie van nieuwe of aangepaste software.&lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt;Door deze veelzijdigheid bouw je snel een brede expertise op, waarbij elk project een nieuwe uitdaging biedt. &lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Wie ben jij?&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;Om in deze rol volledig tot je recht te komen, zoeken we iemand die niet alleen een stevige basis aan vakexpertise heeft, maar ook de drive heeft om zich makkelijk aan te passen aan nieuwe omgevingen.&lt;/p&gt; 
+&lt;p&gt; &lt;/p&gt; 
+&lt;p&gt;Hard skills&lt;/p&gt; 
+&lt;ul&gt; 
+&lt;li&gt;Een IT-gerelateerd diploma, minstens op bachelor niveau.&lt;/li&gt; 
+&lt;li&gt;Minimaal 5 jaar relevante werkervaring als functioneel analist.&lt;/li&gt; 
+&lt;li&gt;Sterke kennis van datamodellering, je kan complexe datastructuren ontwerpen en interpreteren.&lt;/li&gt; 
+&lt;li&gt;Ervaring met UML voor het visualiseren van systemen.&lt;/li&gt; 
+&lt;li&gt;Goede kennis van SQL voor data-analyse en testing.&lt;/li&gt; 
+&lt;li&gt;Goede kennis van gangbare methodologieën zoals scrum, agile…&lt;/li&gt; 
+&lt;li&gt;Vloeiend Nederlands. Je spreekt ook wat Engels of Frans, want dat maakt de communicatie in een internationale omgeving net iets makkelijker!&lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt; &lt;/p&gt; 
+&lt;p&gt;Soft skills&lt;/p&gt; 
+&lt;ul&gt; 
+&lt;li&gt;Je bent iemand die zich moeiteloos aanpast en makkelijk schakelt tussen taken en projecten.&lt;/li&gt; 
+&lt;li&gt;Je communiceert vlot met zowel technische als niet-technische stakeholders.&lt;/li&gt; 
+&lt;li&gt;Je bent gedreven, leergierig en hanteert steeds een klantgerichte aanpak.&lt;/li&gt; 
+&lt;li&gt;Je bent sterk analytisch ingesteld, vindingrijk en kan probleemoplossend denken.&lt;/li&gt; 
+&lt;li&gt;Je bevat de nodige portie flexibiliteit qua mobiliteit.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Our offer&lt;/strong&gt;&lt;/p&gt; 
 &lt;p&gt;Bij Kubik word je persoonlijk opgevolgd en krijg je alle ondersteuning om verder te groeien en je te ontplooien tot waar jij zelf de lat leg. En ja - we zorgen goed voor onze mensen. Zonder franjes maar met alles wat nodig is om goed te landen..&lt;/p&gt; 
 &lt;ul&gt; 
 &lt;li&gt;Diversiteit in projecten: Diverse posities bij start-, scale-ups en grote internationale bedrijven.&lt;/li&gt; 
@@ -1497,8 +1524,8 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
 &lt;li&gt;12 ADV-dagen: 12 dagen om te genieten van het leven, bovenop de officiële vakantie.&lt;/li&gt; 
 &lt;li&gt;Uitgebreid cafetariaplan: Een persoonlijk plan op maat, want keuzevrijheid zorgt voor voldoening.&lt;/li&gt; 
 &lt;li&gt;Een fantastisch team: Collega’s die je steunen, uitdagen en mee het verschil maken.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74816262"/>
-    <published>2026-10-12T12:29:32+00:00</published>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74815339"/>
+    <published>2026-10-12T12:00:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74815339</id>
@@ -1769,14 +1796,6 @@ Een afwisselende functie met ruimte voor initiatief en professionele ontwikkelin
 &lt;/ul&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74891085"/>
     <published>2026-10-22T09:17:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74896438</id>
-    <title>Databricks Specialist (Kingfisher Recruitment)</title>
-    <updated>2026-10-22T16:51:17+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je ontwikkelt en onderhoudt data pipelines en bouwt mee aan moderne dataplatformen, datawarehouses en data lakes in de cloud. Je werkt met technologieën zoals Azure, Microsoft Fabric en Databricks om data uit verschillende bronnen te verzamelen, te verwerken en beschikbaar te maken voor analyse. Je analyseert de behoeften van klanten en vertaalt deze naar schaalbare en efficiënte technische oplossingen. Je werkt nauw samen met andere data engineers, BI-specialisten en klanten om de kwaliteit, betrouwbaarheid en prestaties van de dataoplossingen te garanderen. Daarnaast denk je mee over de verdere optimalisatie en uitbreiding van bestaande dataplatformen.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je hebt minstens een bachelor of masterdiploma&lt;/li&gt;&lt;li&gt;Minimaal 4 jaar ervaring in data engineering, data analytics of business intelligence.&lt;/li&gt;&lt;li&gt;Ervaring met het ontwerpen, bouwen en onderhouden van data pipelines en dataplatformen.&lt;/li&gt;&lt;li&gt;Goede kennis van moderne data-architecturen, waaronder datawarehouses en data lakes.&lt;/li&gt;&lt;li&gt;Ervaring met de Microsoft-stack, waaronder Azure, Microsoft Fabric en Power BI.&lt;/li&gt;&lt;li&gt;Kennis van Databricks en ervaring met cloudgebaseerde dataoplossingen.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze onderneming is een Belgisch IT-bedrijf dat gespecialiseerd is in data, artificiële intelligentie (AI) en softwareontwikkeling. Het helpt bedrijven om data en AI optimaal te benutten en bedrijfsprocessen te verbeteren met innovatieve technologische oplossingen.&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Mooi brutoloon&lt;/li&gt;&lt;li&gt;Bedrijfswagen met laadpas of mobiliteitsbudget&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;Thuiswerkmogelijkheden&lt;/li&gt;&lt;li&gt;32 vakantiedagen vrij op te nemen&lt;/li&gt;&lt;li&gt;Opleidingsmogelijkheden&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74896438"/>
-    <published>2026-10-22T16:51:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74890902</id>
@@ -3281,5 +3300,13 @@ Een afwisselende functie met ruimte voor initiatief en professionele ontwikkelin
 &lt;p&gt;&lt;em&gt;Wij verzorgen onze rekrutering volledig inhouse en werken niet samen met externe rekruteringskantoren. Samenwerkingen met onderwijsinstellingen en VDAB-partners blijven wel mogelijk.&lt;/em&gt;&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/75245721"/>
     <published>2026-12-11T14:41:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75252221</id>
+    <title>MES/MOM Engineer (Enginity)</title>
+    <updated>2026-12-13T08:52:29+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Enginity (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Als Technieker Automatisatie maak je deel uit van de technische dienst binnen een sterk geautomatiseerde productieomgeving in Oevel. Je combineert hands-on onderhoud met automatisatie en optimalisatie om installaties betrouwbaar, veilig en efficiënt te laten functioneren.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Technische ondersteuning &amp;amp; onderhoud&lt;/strong&gt;&lt;br /&gt;* Los technische storingen snel en doelgericht op en beperk productieonderbrekingen.&lt;br /&gt;* Voer preventief en ongepland onderhoud uit aan geautomatiseerde installaties.&lt;br /&gt;* Pas elektrische schema's aan en documenteer wijzigingen correct.&lt;br /&gt;* Registreer technische interventies in het maintenance managementsysteem.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Automatisatie &amp;amp; optimalisatie&lt;/strong&gt;&lt;br /&gt;* Denk mee over innovatieve oplossingen voor het retrofitten van oudere machines.&lt;br /&gt;* Analyseer PLC-gerelateerde storingen en ondersteun technische optimalisaties.&lt;br /&gt;* Controleer en stel sensoren, servotechnieken en frequentieregelaars in en vervang ze indien nodig.&lt;br /&gt;* Werk samen met techniekers en engineering aan betrouwbare en futureproof installaties.&lt;br /&gt;* Draag actief bij aan een veilige en efficiënte werkomgeving.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Wat maakt deze rol uniek?&lt;/strong&gt;&lt;br /&gt;* Een afwisselende technische functie bij een stabiele speler.&lt;br /&gt;* Eigen inspraak in automatisatie en technische verbeteringen.&lt;br /&gt;* Veel zelfstandigheid en verantwoordelijkheid binnen de technische dienst.&lt;br /&gt;* Een werkomgeving waar innovatie, samenwerking en collegialiteit centraal staan.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;* Je beschikt over een hogere technische opleiding, bij voorkeur in automatisatie of elektromechanica.&lt;br /&gt;* Je bent analytisch, oplossingsgericht en werkt graag hands-on op de werkvloer.&lt;br /&gt;* Kennis van PLC-technieken zoals Siemens S7 en TIA Portal is een pluspunt.&lt;br /&gt;* Je hebt ervaring met frequentieregelaars, servotechnieken en verschillende types sensoren.&lt;br /&gt;* Je hebt inzicht in hydrauliek, pneumatiek en elektrische storingsanalyse.&lt;br /&gt;* Je hebt kennis van warmteweerstanden, PT100 en thermokoppels.&lt;br /&gt;* Je werkt nauwkeurig en hebt aandacht voor veiligheid en kwaliteit.&lt;br /&gt;* Je bent proactief, teamgericht, flexibel en stressbestendig tijdens technische interventies.&lt;br /&gt;* Je beheerst het Nederlands goed en beschikt over een basiskennis Engels.&lt;/p&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Laat je carrière knallen bij Enginity&lt;/strong&gt;&lt;br /&gt;Bij Enginity draait alles om technische expertise, persoonlijke groei en projecten die écht impact maken binnen industriële omgevingen. Als consultant krijg je de kans om jouw kennis in te zetten bij toonaangevende klanten, terwijl je blijft bouwen aan je eigen traject.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;De kracht achter de knal&lt;/strong&gt;&lt;br /&gt;Enginity maakt deel uit van de Cronos Groep en combineert de slagkracht van een sterk netwerk met de persoonlijke aanpak van een hecht team.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Kies je eigen traject&lt;/strong&gt;&lt;br /&gt;Geen standaardpad, maar een carrière die mee evolueert met jouw ambities. Samen bekijken we welke projecten, opleidingen en uitdagingen aansluiten bij je expertise en groeidoelen.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Brandstof om vooruit te gaan&lt;/strong&gt;&lt;br /&gt;Via gerichte begeleiding, kennisdeling en opleidingsmogelijkheden blijf je jezelf ontwikkelen in zowel technische als soft skills.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Meer dan collega's: een familie&lt;/strong&gt;&lt;br /&gt;Enginity staat voor een toegankelijke cultuur waarin mensen elkaar kennen, ondersteunen en versterken. We spreken niet voor niets over onze Enginity Family.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Hier geldt: 1 + 1 = 3&lt;/strong&gt;&lt;br /&gt;Door technische kennis, ondernemerschap en samenwerking te bundelen, ontstaan oplossingen die verder gaan dan het individuele project. Samen maken we het verschil bij klanten én binnen het team.&lt;/p&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75252221"/>
+    <published>2026-12-13T08:52:29+00:00</published>
   </entry>
 </feed>
