@@ -2,231 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-17T11:04:29.091728+00:00</updated>
+  <updated>2026-12-17T17:52:32.109753+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72518433</id>
-    <title>Data Analist @itenium (ITENIUM)</title>
-    <updated>2026-11-27T11:36:18+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: ITENIUM (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Wij zijn op zoek naar een gepassioneerde en getalenteerde ontwikkelaar met de gedrevenheid om te blijven leren en zijn/haar vaardigheden te verbeteren&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,0,0"&gt;Heb je de 
-&lt;strong&gt;drive&lt;/strong&gt; om te blijven leren?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,1,0"&gt;Wil je deel uitmaken van een 
-&lt;strong&gt;jong, dynamisch team&lt;/strong&gt; van mensen die dezelfde waarden delen?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,2,0"&gt;Voel je je 
-&lt;strong&gt;verantwoordelijk&lt;/strong&gt; voor wat je levert?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,3,0"&gt;Kies je voor 
-&lt;strong&gt;kwaliteit boven kwantiteit&lt;/strong&gt;?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,4,0"&gt;Heb je de toewijding om 
-&lt;strong&gt;kwaliteit en professionaliteit&lt;/strong&gt; aan onze klanten te leveren?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,5,0"&gt;Wil je worden bijgestaan door de 
-&lt;strong&gt;beste technische mensen&lt;/strong&gt; (20+ jaar ervaring) om je ontwikkeling en carrière een boost te geven?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,6,0"&gt;Wil je de 
-&lt;strong&gt;nieuwste technologieën&lt;/strong&gt; leren om je passie brandend te houden?&lt;/p&gt; &lt;/li&gt; 
-&lt;li&gt; 
-&lt;p data-path-to-node="1,7,0"&gt;Spreek je 
-&lt;strong&gt;Nederlands&lt;/strong&gt; met een grondige kennis van het 
-&lt;strong&gt;Engels&lt;/strong&gt;?&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Technologies Responsibilities&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Analyseren van cross-domein bedrijfsprocessen en vertalen naar duidelijke, geïntegreerde datavraagstukken.&lt;/li&gt; 
-&lt;li&gt;Ontwerpen, bouwen en onderhouden van intuïtieve dashboards en rapporten (Power BI/Tableau) ter ondersteuning van organisatiebrede besluitvorming.&lt;/li&gt; 
-&lt;li&gt;Uitvoeren van diepgaande data-exploratie om trends, patronen en optimalisatiekansen te identificeren die domein overstijgend zijn.&lt;/li&gt; 
-&lt;li&gt;Samenwerken met stakeholders om de rapportagebehoeften te verzamelen en te specificeren.&lt;/li&gt; 
-&lt;li&gt;Monitoren van datakwaliteit en zorgen voor de consistentie van de rapportagegegevens.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;&lt;strong&gt;You have experience with&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;3+ jaar ervaring in data-analyse, Business Intelligence of vergelijkbare rol.&lt;/li&gt; 
-&lt;li&gt;Zeer sterke SQL-vaardigheden voor data-extractie en manipulatie.&lt;/li&gt; 
-&lt;li&gt;Uitgebreide ervaring met een toonaangevende BI-tool (Power BI of Tableau).&lt;/li&gt; 
-&lt;li&gt;Inzicht en ervaring in gelaagde data warehouse architecturen.&lt;/li&gt; 
-&lt;li&gt;Diepgaande kennis van datawarehouse concepten zoals Snowflaking, Slowly Changing Dimensions en dimensionele modellering (Kimball/Inmon).&lt;/li&gt; 
-&lt;li&gt;Sterke analytische en probleemoplossende vaardigheden.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;&lt;strong&gt;Nice to have&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Ervaring met programmeertalen zoals Python of R.&lt;/li&gt; 
-&lt;li&gt;Kennis van ETL/ELT-processen of moderne data-integratietools.&lt;/li&gt; 
-&lt;li&gt;Blootstelling aan cloudplatforms (Azure, AWS, GCP).&lt;/li&gt; 
-&lt;li&gt;Ervaring met A/B-testen of statistische modellering.&lt;/li&gt; 
-&lt;li&gt;Relevante certificeringen (Microsoft Certified: Data Analyst Associate).&lt;/li&gt; 
-&lt;li&gt;Kennis van moderne Data Architecturen: 
-&lt;ul&gt; 
-&lt;li&gt;Notebook-omgevingen zoals Jupyter Hub of Databricks.&lt;/li&gt; 
-&lt;li&gt;Datavault (Linstedt).&lt;/li&gt; 
-&lt;li&gt;Datalakes: Parquet, Spark of Dask.&lt;/li&gt; 
-&lt;li&gt;Lakehouse-concepten: Apache Iceberg, DeltaLake of Hudi.&lt;/li&gt; &lt;/ul&gt; &lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Impactvolle data-analyse projecten over de gehele organisatie.&lt;/li&gt; 
-&lt;li&gt;Mogelijkheid om te leren van ervaren specialisten en je carrière te versnellen.&lt;/li&gt; 
-&lt;li&gt;Ongoing training en ondersteuning voor certificeringen.&lt;/li&gt; 
-&lt;li&gt;Competitief salaris en flexibele voordelen.&lt;/li&gt; 
-&lt;li&gt;Hybride en flexibele werkopties.&lt;/li&gt; 
-&lt;li&gt;Warm en samenwerkend bedrijfscultuur.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72518433"/>
-    <published>2025-11-28T09:34:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72474849</id>
-    <title>Data Engineer @itenium (ITENIUM)</title>
-    <updated>2026-11-27T11:35:18+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: ITENIUM (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p data-path-to-node="0"&gt;Wij zijn op zoek naar een 
-&lt;strong&gt;gepassioneerde en getalenteerde ontwikkelaar&lt;/strong&gt; met de drijfveer om zijn/haar vaardigheden voortdurend te blijven leren en verbeteren.&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt; &lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Verantwoordelijkheden&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Bouwen en onderhouden van schaalbare, efficiënte ETL/ELT-pijplijnen.&lt;/li&gt; 
-&lt;li&gt;Optimaliseren van data lakes en datawarehouses voor prestaties en kwaliteit.&lt;/li&gt; 
-&lt;li&gt;Ontwerpen van robuuste datamodellen voor analyses en machine learning.&lt;/li&gt; 
-&lt;li&gt;Samenwerken met analisten, wetenschappers en belanghebbenden.&lt;/li&gt; 
-&lt;li&gt;Automatiseren van dataworkflows en bijdragen aan CI/CD-pijplijnen.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p data-path-to-node="9"&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Heb jij:&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;de drive om continu bij te leren?&lt;/li&gt; 
-&lt;li&gt;zin om deel uit te maken van een 
-&lt;strong&gt;jong, dynamisch team&lt;/strong&gt; dat dezelfde waarden deelt?&lt;/li&gt; 
-&lt;li&gt;een sterk 
-&lt;strong&gt;verantwoordelijkheidsgevoel&lt;/strong&gt; voor wat je oplevert?&lt;/li&gt; 
-&lt;li&gt;de voorkeur voor 
-&lt;strong&gt;kwaliteit boven kwantiteit&lt;/strong&gt;?&lt;/li&gt; 
-&lt;li&gt;de toewijding om kwaliteit en professionaliteit bij onze klanten te brengen?&lt;/li&gt; 
-&lt;li&gt;de wens om begeleid te worden door de 
-&lt;strong&gt;beste technische mensen&lt;/strong&gt; (20+ jaar ervaring) om je ontwikkeling en carrière te stimuleren?&lt;/li&gt; 
-&lt;li&gt;de ambitie om de nieuwste technologieën te leren om je passie te blijven voeden?&lt;/li&gt; 
-&lt;li&gt;een goede beheersing van het 
-&lt;strong&gt;Nederlands&lt;/strong&gt; en een grondige kennis van het 
-&lt;strong&gt;Engels&lt;/strong&gt;?&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt; &lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Technologie &amp;amp; Ervaring&lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Je hebt ervaring met:&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;5+ jaar in data engineering of een gerelateerde functie. &lt;/li&gt; 
-&lt;li&gt;Sterke vaardigheden in SQL en Python.&lt;/li&gt; 
-&lt;li&gt;Azure, AWS of GCP.&lt;/li&gt; 
-&lt;li&gt;Azure Data Factory, Databricks, Spark of Kafka.&lt;/li&gt; 
-&lt;li&gt;Data lakes en datawarehousing (bijv. ADLS, Snowflake, BigQuery).&lt;/li&gt; 
-&lt;li&gt;Datamodellering en DevOps-concepten.&lt;/li&gt; 
-&lt;li&gt;Klantgerichte communicatie en samenwerking met belanghebbenden.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;&lt;strong&gt;Aangename extra's (Nice to have)&lt;/strong&gt;:&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Power BI of vergelijkbare visualisatietools.&lt;/li&gt; 
-&lt;li&gt;Ervaring met machine learning of AI-workflows.&lt;/li&gt; 
-&lt;li&gt;Relevante certificeringen (Azure Data Engineer, Databricks, etc.).&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt; &lt;/p&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Competitief salaris&lt;/li&gt; 
-&lt;li&gt;Bedrijfswagen met tankkaart&lt;/li&gt; 
-&lt;li&gt;Mobiele telefoon&lt;/li&gt; 
-&lt;li&gt;32 vakantiedagen (waarvan 12 ADV-dagen)&lt;/li&gt; 
-&lt;li&gt;Hospitalisatie- &amp;amp; Groepsverzekering&lt;/li&gt; 
-&lt;li&gt;Maaltijdcheques &amp;amp; Ecocheques&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72474849"/>
-    <published>2025-11-28T10:00:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72840831</id>
-    <title>SAP Area Lead (Delhaize)</title>
-    <updated>2026-11-23T15:26:19+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Delhaize (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kobbegem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Als SAP Area Lead ben je verantwoordelijk voor het beheren van de technisch applicatieve en transactionele processen binnen Retail, finance en Supply Chain (SAP retail).&lt;/p&gt; 
-&lt;p&gt; &lt;/p&gt; 
-&lt;p&gt;Concreet neem je de leading rol op binnen het domein van Masterdata (MD) en Source to Assort (S2A, alle technische en functionele processen met betrekking tot promo, pricing en assortimentbeheer). Je ondersteunt de business met betrekking tot alle processen die deel uitmaken van jouw domein teneinde vereenvoudigde en geoptimaliseerde processen en tools aan te leveren die de E2E supply chain-efficiëntie verhoogt.&lt;/p&gt; 
-&lt;p&gt; &lt;/p&gt; 
-&lt;p&gt;Jouw verantwoordelijkheden:&lt;/p&gt; 
-&lt;p&gt; &lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Als area lead ondersteun je de business en ben je de link naar onze IT-departementen.&lt;/li&gt; 
-&lt;li&gt;Je maakt actief deel uit van projecten: je analyseert de technische applicatieve en operationele processen van het project en stelt oplossingen voor.&lt;/li&gt; 
-&lt;li&gt;Je plant, organiseert en beheert jouw area betreffende staffing, workload en processen in samenspraak met jouw manager.&lt;/li&gt; 
-&lt;li&gt;Je coördineert en prioriteert aanvragen naar het IT-departement van jouw business om zo een efficiënte en adequate ondersteuning te bieden voor de belangrijkste en meest urgente requests.&lt;/li&gt; 
-&lt;li&gt;Je staat in voor het oplossen van complexe incidenten en ondersteunt de experts en specialisten binnen het BPO-team alsook van onze interne klanten (Masterdatateamn, pricing teams, assortment teams,…) in het aanbieden van deskundige oplossingen voor vraagstukken, verbeteringen of problemen.&lt;/li&gt; 
-&lt;li&gt;Je zorgt voor een degelijke opleiding aan de belanghebbenden bij bijvoorbeeld introductie van nieuwe velden, of de lancering van nieuwe tools.&lt;/li&gt; 
-&lt;li&gt;Je stelt KPI’s op, volgt ze op en je ontwikkelt een gezamenlijke rapportering met als doel visibiliteit te creëren naar alle stakeholders inzake status, stabiliteit, volledigheid en performantie.&lt;/li&gt; 
-&lt;li&gt;Je rapporteert aan het head of BPO.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;&lt;span&gt;Je kan 
-&lt;span&gt;minstens 5 jaar ervaring&lt;/span&gt; voorleggen binnen master data en/of supply chain processen.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je hebt operationele kennis van 
-&lt;span&gt;retailprocessen&lt;/span&gt;.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je hebt doorgedreven kennis van 
-&lt;span&gt;SAP (retail)&lt;/span&gt; en 
-&lt;span&gt;masterdata&lt;/span&gt;, 
-&lt;span&gt;assortment&lt;/span&gt;, 
-&lt;span&gt;promo creation&lt;/span&gt; en 
-&lt;span&gt;pricing&lt;/span&gt;. &lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Kennis van andere business user applicaties ( SAP BW, Incident Management tools, DIAMS Delhaize article mgmt.. tool, Power BI ...) is een plus.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je bent een 
-&lt;span&gt;vlotte&lt;/span&gt;, 
-&lt;span&gt;assertieve&lt;/span&gt; 
-&lt;span&gt;communicator&lt;/span&gt; en je durft je 
-&lt;span&gt;zichtbaar&lt;/span&gt; op te stellen.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je bent 
-&lt;span&gt;pragmatisch&lt;/span&gt; ingesteld en je hebt een 
-&lt;span&gt;kritisch&lt;/span&gt; denkvermogen. &lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je kan 
-&lt;span&gt;prioriteiten&lt;/span&gt; stellen.&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72840831"/>
-    <published>2026-01-15T16:11:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72889800</id>
-    <title>.NET Architect (OMETA)</title>
-    <updated>2026-12-04T09:04:02+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: OMETA (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Wommelgem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Bij Ometa werken we aan oplossingen die organisaties helpen grip te krijgen op complexe informatiestromen. Al meer dan twintig jaar verbinden we bedrijfskritische systemen en zorgen we ervoor dat data op het juiste moment, op de juiste plek beschikbaar is. Onze technologie vormt de stille kracht achter processen die dag in, dag uit moeten blijven draaien — ongeacht schaal of complexiteit. Om onze ambities waar te maken, zoeken we een 
-&lt;strong&gt;.&lt;/strong&gt;NET Architect die niet alleen technisch sterk is, maar ook richting geeft. Iemand die overzicht bewaart, vooruitdenkt en samen met het team bouwt aan een toekomstbestendig platform. In deze rol krijg je de ruimte om impact te maken op strategisch niveau en een sleutelrol te spelen in de verdere evolutie van ons Ometa Framework.&lt;/p&gt; 
-&lt;p&gt;Het Ometa Framework is geen standaard applicatie; het is een high-speed integratie-engine. Wij koppelen complexe ERP-systemen, portals en externe API’s via een volledig Event-Driven design. Jouw missie? Het Framework herbouwen tot een systeem dat moeiteloos miljoenen requests verwerkt met minimale latency. Of het nu gaat om het real-time pushen van data naar een portaal of het triggeren van kritieke service-orders in een ERP: jij zorgt dat de architectuur onverwoestbaar, veilig en extreem schaalbaar is.&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Jouw verantwoordelijkheden:&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Architectural Vision: Ontwerpen en bewaken van de blauwdruk voor een multi-tenant systeem dat miljoenen events per seconde kan verwerken.&lt;/li&gt; 
-&lt;li&gt;Event-Driven Mastery: Optimaliseren van onze Kafka-implementatie voor maximale throughput, betrouwbaarheid en guaranteed delivery.&lt;/li&gt; 
-&lt;li&gt;Performance Engineering: Analyseren van performance traces tot op detailniveau en structureel elimineren van bottlenecks in de pipeline.&lt;/li&gt; 
-&lt;li&gt;Security by Design: Verankeren van secure coding-principes in de kern van het framework om data-integriteit en vertrouwelijkheid te waarborgen.&lt;/li&gt; 
-&lt;li&gt;Cloud-Native Orchestration: Inrichten en optimaliseren van Docker- en Kubernetes-omgevingen die elastisch meeschalen met pieken in dataverkeer.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;&lt;strong&gt;Jouw technisch profiel:&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Deep .NET Knowledge: Expert in .NET (Core), met diepgaande kennis van asynchrone patronen, threading en memory management.&lt;/li&gt; 
-&lt;li&gt;Message Broker Expert: Kafka kent voor jou geen geheimen: topics, partitions, consumer groups, idempotency en delivery semantics zijn dagelijkse kost.&lt;/li&gt; 
-&lt;li&gt;Kubernetes Architect: Ruime ervaring met auto-scaling, service meshes en container security binnen Kubernetes-landschappen.&lt;/li&gt; 
-&lt;li&gt;Security Expert: Sterke kennis van OWASP-principes, encryptie en veilige data-uitwisseling (OAuth 2.0, OpenID Connect).&lt;/li&gt; 
-&lt;li&gt;Theoretisch zwaargewicht: Concepten als Event Sourcing, CQRS en Backpressure kun je niet alleen uitleggen, maar ook pragmatisch en schaalbaar implementeren.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul type="disc"&gt; 
-&lt;li&gt;&lt;span&gt;Je beschikt over een bachelor- of masterdiploma in Informatica, Software Engineering of een vergelijkbare technische opleiding.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je hebt minimaal 8 jaar ervaring in een senior software engineering-, lead developer- of architectrol binnen complexe .NET-omgevingen.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Aantoonbare ervaring met het ontwerpen van schaalbare, high-performance architecturen, bij voorkeur in event-driven of integratiegedreven landschappen.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je communiceert helder en overtuigend in zowel Nederlands als Engels, met technische én niet-technische stakeholders.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je hebt een proactieve, analytische en resultaatgerichte mindset en durft architecturale keuzes te maken en uit te dragen.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je kunt zelfstandig werken, maar voelt je net zo verantwoordelijk binnen een multidisciplinair team en blijft scherp onder druk van deadlines.&lt;/span&gt;&lt;/li&gt; 
-&lt;li&gt;&lt;span&gt;Je bent bereid om op locatie te werken en beschikt over een geldig rijbewijs.&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Een competitief salaris.&lt;/li&gt; 
-&lt;li&gt;Een uitgebreid voordelenpakket, inclusief een groene bedrijfswagen, laadpas, lunch- en ecocheques, ziektekostenverzekering en pensioenplannen.&lt;/li&gt; 
-&lt;li&gt;Een netto-onkostenvergoeding.&lt;/li&gt; 
-&lt;li&gt;Mogelijkheden voor professionele groei en carrièreontwikkeling.&lt;/li&gt; 
-&lt;li&gt;Een ondersteunende en samenwerkende werkomgeving met doorlopende training.&lt;/li&gt; 
-&lt;li&gt;Flexibele werktijden en de mogelijkheid om vanuit huis te werken.&lt;/li&gt; 
-&lt;li&gt;Sociale, bekwame en vaak humoristische collega's.&lt;/li&gt; 
-&lt;li&gt;Al onze software wordt in België gemaakt. Geloof in onze software, het verkoopt zichzelf.&lt;/li&gt; 
-&lt;li&gt;Gratis koffie en een modern kantoor met state-of-the-art apparatuur.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72889800"/>
-    <published>2026-01-22T15:19:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72975978</id>
-    <title>AI Business Engineer (CRONOS)</title>
-    <updated>2026-12-15T00:01:31+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: CRONOS (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;🧭 Wat jij doet&lt;/p&gt;&lt;p&gt;Je wordt één van de drijvende krachten binnen onze TRANSFORM-track. Concreet ga je:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Bedrijfsprocessen analyseren en AI-opportuniteiten identificeren&lt;/li&gt;&lt;li&gt;Workshops begeleiden rond efficiëntie, bottlenecks en AI-toepassingen&lt;/li&gt;&lt;li&gt;AI use cases uitwerken van idee → concept → implementatie&lt;/li&gt;&lt;li&gt;Vertalen tussen business, stakeholders en onze AI engineers&lt;/li&gt;&lt;li&gt;Procesflows hertekenen met AI als versneller (bv. intake, validatie, compliance, customer journeys…)&lt;/li&gt;&lt;li&gt;Roadmaps en adoptieplannen opstellen&lt;/li&gt;&lt;li&gt;Data- en contextnoden scherpstellen voor AI-oplossingen&lt;/li&gt;&lt;li&gt;Impactmetingen opzetten en processen optimaliseren op basis van resultaten&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;In één zin:&lt;/p&gt;&lt;p&gt;👉 &lt;em style="background-color: rgba(0, 0, 0, 0);"&gt;Je helpt organisaties zichzelf heruitvinden met AI als hefboom.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;⚙️ Wie jij bent&lt;/p&gt;&lt;p&gt;Je herkent jezelf hierin:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je hebt minstens een 5-tal jaar ervaring in business analyse, procesoptimalisatie, digitale transformatie of een gelijkaardig domein&lt;/li&gt;&lt;li&gt;Je bent geboeid door AI én hoe het werk fundamenteel kan verbeteren&lt;/li&gt;&lt;li&gt;Je kan helder praten met zowel business als IT&lt;/li&gt;&lt;li&gt;Je hebt ervaring met één of meerdere van deze elementen:&lt;/li&gt;&lt;li&gt;BPMN of andere procesmodellering&lt;/li&gt;&lt;li&gt;Service design / journey mapping&lt;/li&gt;&lt;li&gt;Data- en informatiestromen begrijpen&lt;/li&gt;&lt;li&gt;AI use case identificatie&lt;/li&gt;&lt;li&gt;Workshop facilitatie&lt;/li&gt;&lt;li&gt;Je hoeft geen pure ontwikkelaar te zijn — wel iemand die AI begrijpt, ermee werkt en het praktisch vertaalt&lt;/li&gt;&lt;li&gt;Je denkt in oplossingen, niet in problemen&lt;/li&gt;&lt;li&gt;Sterke communicator in NL en EN&lt;/li&gt;&lt;li&gt;Je brengt energie, structuur en visie mee naar klanten&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Of je nu &lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;medior&lt;/span&gt; of &lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;senior &lt;/span&gt;bent:&lt;/p&gt;&lt;p&gt;als je &lt;em style="background-color: rgba(0, 0, 0, 0);"&gt;business + AI + verandering&lt;/em&gt; samenbrengt, willen we je spreken.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;
-                    &lt;li&gt;&lt;p&gt;AI&lt;/p&gt;&lt;/li&gt;
-                    &lt;li&gt;&lt;p&gt;BPMN&lt;/p&gt;&lt;/li&gt;
-                    &lt;li&gt;&lt;p&gt;business analyse&lt;/p&gt;&lt;/li&gt;
-            &lt;/ul&gt;
-&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt; Wat wij bieden&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Werken in een jong AI-team dat impactgedreven is&lt;/li&gt;&lt;li&gt;Projecten waar AI écht proces- en organisatiewerking verandert&lt;/li&gt;&lt;li&gt;Autonomie, vertrouwen en permanente ontwikkelingsruimte&lt;/li&gt;&lt;li&gt;Directe samenwerking met onze enable-, built- en empower-teams&lt;/li&gt;&lt;li&gt;De kans om AI-trajecten van A tot Z mee vorm te geven&lt;/li&gt;&lt;li&gt;De Cronos Groep achter ons betekent sterke voordelen, een groot netwerk en extra ontwikkelkansen&lt;/li&gt;&lt;li&gt;Competitief loon, doorgroeimogelijkheden en een team met veel goesting&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;MAXQlabs is de plek voor mensen die verandering willen versnellen.&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72975978"/>
-    <published>2026-02-03T11:52:37+00:00</published>
-  </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
     <title>Web Developer .NET (POSGARD)</title>
@@ -345,38 +123,6 @@
     <published>2026-05-22T13:07:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73775818</id>
-    <title>Implementation Engineer (IT1)</title>
-    <updated>2026-10-27T09:04:56+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: IT1 (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Baasrode&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Als implementation engineer onderhoudt je de ICT-infrastructuur van onze verschillende klanten binnen de commerciële (KMO) en openbare (steden en gemeenten) sector.&lt;/p&gt; 
-&lt;p&gt;Je doet dit ter plaatse en vanop afstand en kan terugvallen op een 6-koppig helpdeskteam, tal van collega (medior / senior / expert) system engineers én een duo presales &amp;amp; projectmanagers.&lt;/p&gt; 
-&lt;p&gt;Hoe ziet jouw dag eruit?&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Je staat in voor de implementatie, configuratie, optimalisatie en het beheer van Microsoft netwerkinfrastructuren.&lt;/li&gt; 
-&lt;li&gt;Je werkt samen met de account manager als bemiddelaar en vertrouwenspersoon, waarbij u gemeenschappelijk gestelde doelen tracht te bereiken.&lt;/li&gt; 
-&lt;li&gt;Je rapporteert rechtstreeks aan de Technical Teamleader.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Je genoot een hogere opleiding of gelijkgesteld door ervaring.&lt;/li&gt; 
-&lt;li&gt;Je beschikt over min. 3 jaar relevante ervaring in een Windows infrastructuuromgeving.&lt;/li&gt; 
-&lt;li&gt;Je beschikt over ervaring met netwerk- en security gerelateerde producten.&lt;/li&gt; 
-&lt;li&gt;Beschikken over een Microsoft certificaat is een pluspunt.&lt;/li&gt; 
-&lt;li&gt;Je bent bereid binnen de 12 maanden na aanwerving een in onderling overleg bepaald certificatietraject te doorlopen.&lt;/li&gt; 
-&lt;li&gt;Je bent zelfzeker en zelfstandig ingesteld.&lt;/li&gt; 
-&lt;li&gt;Je bent flexibel en bent niet op zoek naar een 9-5 job.&lt;/li&gt; 
-&lt;li&gt;Je bent bereid in een stand-by beurtrol systeem te fungeren.&lt;/li&gt; 
-&lt;li&gt;Je documenteert je projecten nauwkeurig.&lt;/li&gt; 
-&lt;li&gt;Talenkennis: Nederlands – Engels, (kennis van het Frans is een pluspunt).&lt;/li&gt; 
-&lt;li&gt;Je hebt een rijbewijs type B.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Een boeiende job in een dynamisch en financieel gezond bedrijf in expansie met aangename en gedreven collega’s;&lt;/li&gt; 
-&lt;li&gt;Permanente upgrading van eigen vakkennis dmv zelfstudie, interne en externe opleidingen;&lt;/li&gt; 
-&lt;li&gt;Ruime doorgroeimogelijkheden: junior, medior, senior, expert;&lt;/li&gt; 
-&lt;li&gt;“IT1 Blueprint” trajecten om in beperkt team (sales, tech, project) te specialiseren in een specifiek oplossingsdomein (werkposten, cloudservices, networking,…);&lt;/li&gt; 
-&lt;li&gt;Een competitief salaris, in overeenstemming met je kennis, ervaring en certificaten aangevuld met extralegale voordelen en een bedrijfswagen;&lt;/li&gt; 
-&lt;li&gt;Je wordt door collega’s beloond, en kan ook zelf bonussen toekennen via het IT1 microbonussysteem;&lt;/li&gt; 
-&lt;li&gt;Deelname in het groepsbonussyteem op basis van behaalde bedrijfsresultaten.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73775818"/>
-    <published>2026-05-22T13:07:55+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73908884</id>
     <title>Senior .NET Developer (Kingfisher Recruitment)</title>
     <updated>2026-11-02T11:08:27+00:00</updated>
@@ -449,14 +195,6 @@
     <published>2026-06-11T15:14:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73914085</id>
-    <title>.NET Developer (Madison Recruitment)</title>
-    <updated>2026-09-18T09:32:39+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Madison Recruitment (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;For our client in Antwerp, we are looking for an experienced .&lt;strong&gt;NET Developer&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;This innovative company develops advanced IoT solutions and is building cutting-edge software applications that are currently &lt;strong&gt;unique within Belgium&lt;/strong&gt;. To achieve this, they strongly leverage AI and machine learning technologies to create innovative solutions.&lt;/p&gt;&lt;p&gt;As a .NET Developer, you will be responsible for the full software development lifecycle, from concept to delivery. You will play a key role in shaping the software architecture and contribute to the development of new features and innovative applications. This position requires a strong analytical mindset, as you will help &lt;strong&gt;design patterns and solutions for complex challenges &lt;/strong&gt;that currently have no existing standard approach.&lt;/p&gt;&lt;p&gt;In addition, you will act as a sparring partner for your two fellow .NET developers and actively contribute to the technical direction of the team.&lt;/p&gt;&lt;p&gt;You will join a warm and entrepreneurial environment with a flat organizational structure, short decision-making processes, and strong opportunities for personal and professional growth.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;Profile&lt;/p&gt;&lt;ul&gt;&lt;li&gt;At least 4 years of experience as a .NET Developer;&lt;/li&gt;&lt;li&gt;You hold a Master’s degree in Computer Science, Engineering, Bioinformatics, Civil Engineering, or a related field;&lt;/li&gt;&lt;li&gt;Fluent in English.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Offer&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work in a flat organizational structure;&lt;/li&gt;&lt;li&gt;Contribute to innovative solutions;&lt;/li&gt;&lt;li&gt;Flexible working hours and the possibility to work from home;&lt;/li&gt;&lt;li&gt;A warm and supportive environment where colleagues are always there for one another;&lt;/li&gt;&lt;li&gt;An attractive salary package (including a company car with fuel card, net allowances, insurance, meal vouchers, 32 vacation days, etc.);&lt;/li&gt;&lt;li&gt;&lt;p&gt;This position is also open to freelancers;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73914085"/>
-    <published>2026-06-11T15:14:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73914561</id>
     <title>Senior .Net Developer (TalentChain)</title>
     <updated>2026-09-18T09:35:35+00:00</updated>
@@ -495,6 +233,14 @@
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Proximus Group (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Schaarbeek&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;A job at Proximus? You’ll find that everything revolves around the idea ‘Think Possible’. This means: we always assume that something is possible, even if it seems impossible. Well, especially so, actually. Call it a way of thinking that involves being open to a world of digital solutions that make our lives easier. And our way of working smarter.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Introduction&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Join Proximus as a Platform Infastructure Architect and take on a role that not only advances your career but also contributes significantly to our mission of delivering cutting-edge cross-cloud solutions. If you are ready to shape the future of IT infrastructure architecture at Proximus, we want to hear from you.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Position Summary&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We are seeking a highly skilled and motivated&amp;nbsp;&lt;strong&gt;Platform Architect&lt;/strong&gt;&amp;nbsp;to join our IT Infrastructure Architecture and Design team. You will play a key role in shaping the future of our technology landscape, based on both on-premises technologies and Azure public cloud. You will collaborate within a team of experienced architects responsible for networking, databases, virtualization, and other core technologies, bringing a broad cross-technology view and experience on both on-prem and Azure-based technologies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Design and architecture of both on-prem and Azure-based platforms, ensuring alignment with enterprise standards and business goals.&lt;/li&gt;&lt;li&gt;Collaborate with other platform architects and teams to integrate Azure services with on-prem technologies&lt;/li&gt;&lt;li&gt;Evaluate emerging services and technologies and assess their relevance to our business.&lt;/li&gt;&lt;li&gt;Develop business cases, technical roadmaps, and implementation plans for new initiatives.&lt;/li&gt;&lt;li&gt;Define best practices on security, scalability, cost optimization, and governance&lt;/li&gt;&lt;li&gt;Support the migration of workloads from on-prem to Azure from an infrastructure point of view by re-architecting from the hardware and software choices that have been made for on premises deployments to Azure-native components and solution&lt;/li&gt;&lt;li&gt;Act as a subject matter expert and mentor for Azure within the Infrastructure Architecture and Design team.&lt;/li&gt;&lt;li&gt;Contribute to the continuing evolution of the on-premises infrastructure or private cloud.&lt;/li&gt;&lt;li&gt;Own your technology – develop long-team vision for your primary technological responsibilities&lt;/li&gt;&lt;li&gt;Propose cost effective alternatives to existing solutions&lt;/li&gt;&lt;li&gt;Ownership of infrastructure related software contract related to job content – roadmap follow up, budget forecasting, working with procurement on securing optimal deals&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Your profile&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Master's degree in computer science, Information Technology or related field, or equivalent through experience.&lt;/li&gt;&lt;li&gt;Azure certifications such as Azure Solutions Architect Expert or Azure Administrator Associate.&lt;/li&gt;&lt;li&gt;Minimum of 5 years of experience in IT with at least 3 years in IT architecture roles.&lt;/li&gt;&lt;li&gt;Excellent communication and interpersonal skills, with the ability to articulate complex technical concepts to non-technical stakeholders.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Required Experience&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Proven multi-year experience in designing and implementation IT infra solutions both on-premise and on Azure&lt;/li&gt;&lt;li&gt;Strong understanding of and proven experience with the following IT infrastructure components:&lt;ul&gt;&lt;li&gt;Virtualization/IaaS: VMware/OpenStack&lt;/li&gt;&lt;li&gt;Containerization: Kubernetes, OpenShift&lt;/li&gt;&lt;li&gt;Operating Systems: RedHat Linux, Microsoft Windows&lt;/li&gt;&lt;li&gt;Networking: Cisco ACI, AVI/F5 load balancing, PaloAlto firewalls&lt;/li&gt;&lt;li&gt;Database: Oracle, Oracle Exadata, Couchbase, PostGreSQL&lt;/li&gt;&lt;li&gt;Automation: Ansible, Bicep, ARM, Inmanta, Terraform&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Experience on designing and implementing solutions that span the full infrastructure stack&lt;/li&gt;&lt;li&gt;Strong understanding of Azure IaaS, PaaS, networking, identity, and security services.&lt;/li&gt;&lt;li&gt;Experience with hybrid cloud environments and integration with on-prem infrastructure.&lt;/li&gt;&lt;li&gt;Experience with Infrastructure as Code&lt;/li&gt;&lt;li&gt;Ability to translate business requirements into scalable and secure technical solutions.&lt;/li&gt;&lt;li&gt;Ability to drive change in an environment with multiple external partners/service providers&lt;/li&gt;&lt;li&gt;Excellent communication and stakeholder management skills.&lt;/li&gt;&lt;li&gt;&lt;p&gt;Experience with other cloud platforms (Oracle OCI, Amazon AWS, Google GCP) is a definite plus.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/73927979"/>
     <published>2026-06-12T09:56:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73928751</id>
+    <title>Senior Angular Ontwikkelaar - React  (Talencia Consulting)</title>
+    <updated>2026-09-18T09:37:50+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Talencia Consulting (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Heb jij een passie voor softwareontwikkeling? Heb je een open innovatieve mindset? Denk je graag out-of-the-box en proactief over hoe je softwareontwikkeling naar een hoger niveau kunt brengen? Dan ben jij degene die we zoeken voor onze vacature Senior Angular Developer.&lt;/p&gt;&lt;p&gt;Voor één van onze klanten in de regio van Antwerpen (2800) zijn wij op zoek naar een&amp;nbsp;&lt;strong&gt;Angular Developer met een grote ervaring&lt;/strong&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Je profiel&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je hebt een grondige ervaring met&amp;nbsp;&lt;strong&gt;Angular en enige kennis van Java.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Je hebt minstens&amp;nbsp;&lt;strong&gt;5 jaar ervaring met UI-ontwikkeling.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Je hebt een abstracte geest en bent bereid om te zoeken naar nieuwe uitdagingen en oplossingen in het softwaredomein.&lt;/li&gt;&lt;li&gt;Je denkt altijd 3 stappen vooruit en vindt innovatie erg belangrijk.&lt;/li&gt;&lt;li&gt;Je hebt een gezonde portie ambitie en bent bereid om uit je comfortzone te stappen.&lt;/li&gt;&lt;li&gt;Je hebt een langetermijnvisie in het softwareontwikkelingsproces in plaats van een focus op kortetermijnhypes.&lt;/li&gt;&lt;li&gt;&lt;p&gt;Je bent meertalig, bij voorkeur Nederlands, Engels of bereid om te leren.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Denk jij dat je een goed match kan zijn ?&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Stuur gerust u CV.&lt;/p&gt;&lt;p&gt;Groeten,&lt;/p&gt;&lt;p&gt;&lt;em&gt;Talencia Team&lt;/em&gt;&lt;/p&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73928751"/>
+    <published>2026-06-12T11:17:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73928751</id>
@@ -1061,6 +807,14 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
     <published>2026-09-29T08:47:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/74712204</id>
+    <title>Network Architect | Juniper &amp; Fortinet (Sander)</title>
+    <updated>2026-09-29T08:47:04+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sander (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Evere&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;span&gt;A hands-on Network Architect role where Juniper and Fortinet meet complex, business-critical infrastructure.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Our partner is an&lt;strong&gt;international technology organisation&lt;/strong&gt;operating critical digital infrastructure. As part of the continued development of their infrastructure environment, they are looking for a&lt;strong&gt;Network Architect&lt;/strong&gt;to join a highly skilled and collaborative technical team.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;This is not a purely conceptual architecture role. You will move between&lt;strong&gt;architecture, design, implementation and production support&lt;/strong&gt;, working with modern networking technologies and having a direct impact on the resilience and evolution of the infrastructure.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Your playground? Juniper, Fortinet, BGP, DNS, security and distributed infrastructure.&lt;/strong&gt;&lt;/p&gt;Network Architect - The Role&lt;ul&gt;&lt;li&gt;Design and evolve&lt;strong&gt;network architectures&lt;/strong&gt;across complex and distributed production environments, from high-level concepts to low-level technical designs.&lt;/li&gt;&lt;li&gt;Work hands-on with&lt;strong&gt;Juniper networking and Fortinet security technologies&lt;/strong&gt;, including routing, switching, firewalls and network segmentation.&lt;/li&gt;&lt;li&gt;Contribute to&lt;strong&gt;BGP, DNS/DNSSEC, high-availability and distributed infrastructure&lt;/strong&gt;, with a strong focus on resilience and security.&lt;/li&gt;&lt;li&gt;Drive improvements around&lt;strong&gt;automation, monitoring and observability&lt;/strong&gt;, using technologies such as Ansible, Terraform, Python, Prometheus or Grafana.&lt;/li&gt;&lt;li&gt;Collaborate with&lt;strong&gt;Infrastructure, Security, Architecture and Software Engineering&lt;/strong&gt;teams, while challenging and validating technical solutions delivered by external partners.&lt;/li&gt;&lt;li&gt;Maintain&lt;strong&gt;architecture documentation, diagrams and technical standards&lt;/strong&gt;, while supporting troubleshooting, lifecycle management and production environments.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Network Architect - The Profile&lt;ul&gt;&lt;li&gt;&lt;strong&gt;7+ years of experience&lt;/strong&gt;in network, infrastructure or systems engineering, with strong exposure to critical production environments.&lt;/li&gt;&lt;li&gt;Strong expertise in&lt;strong&gt;networking&lt;/strong&gt;, including TCP/IP, routing, switching and protocols such as BGP and OSPF.&lt;/li&gt;&lt;li&gt;Solid hands-on experience with&lt;strong&gt;Juniper and Fortinet&lt;/strong&gt;— this is a key part of the role.&lt;/li&gt;&lt;li&gt;Good understanding of&lt;strong&gt;Linux, DNS/DNSSEC, firewalls and high-availability/distributed infrastructure&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Exposure to&lt;strong&gt;virtualisation, containers, private cloud or Infrastructure as Code&lt;/strong&gt;(VMware, Kubernetes, Docker, Ansible, Terraform, etc.) is a strong plus.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Analytical, pragmatic and hands-on mindset&lt;/strong&gt;, with the ability to move from architecture and design to implementation and production troubleshooting. Fluent English is required.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Network Architect - The Offer&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Technical impact:&lt;/strong&gt;work on complex, business-critical infrastructure in an international environment.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Juniper &amp;amp; Fortinet:&lt;/strong&gt;an opportunity to work hands-on with technologies that are at the heart of the role.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Career development:&lt;/strong&gt;access to training and opportunities to deepen your technical expertise.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Competitive package:&lt;/strong&gt;attractive salary combined with&lt;strong&gt;company car, meal vouchers and comprehensive insurance&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Work-life balance:&lt;/strong&gt;hybrid working model and additional holidays.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Expert environment:&lt;/strong&gt;join a&lt;strong&gt;small, highly skilled technical team&lt;/strong&gt;where your ideas, expertise and ownership genuinely matter.&lt;/li&gt;&lt;/ul&gt;Benefits&lt;ul&gt;&lt;li&gt;Company Car&lt;/li&gt;&lt;li&gt;Meal Vouchers&lt;/li&gt;&lt;li&gt;Fuel Card&lt;/li&gt;&lt;li&gt;Mobility Budget&lt;/li&gt;&lt;li&gt;Net Expenses&lt;/li&gt;&lt;li&gt;Company phone &amp;amp; subscription&lt;/li&gt;&lt;li&gt;Internal &amp;amp; External trainings&lt;/li&gt;&lt;li&gt;Health Insurance&lt;/li&gt;&lt;li&gt;Group Insurance&lt;/li&gt;&lt;li&gt;End-of-year bonuses&lt;/li&gt;&lt;li&gt;Team-building &amp;amp; incentives&lt;/li&gt;&lt;li&gt;Remote possible&lt;/li&gt;&lt;li&gt;2 days remote&lt;/li&gt;&lt;li&gt;Flexible holidays&lt;/li&gt;&lt;li&gt;32 days off&lt;/li&gt;&lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74712204"/>
+    <published>2026-09-29T08:47:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74793148</id>
     <title>C# / DevOps Engineer (Kingfisher IT)</title>
     <updated>2026-11-25T10:01:17+00:00</updated>
@@ -1083,14 +837,6 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Sint-Niklaas&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je staat in voor de verdere ontwikkeling en optimalisatie van hun softwaresysteem in C#/.NET. Je ontwikkelt nieuwe functionaliteiten, verbetert bestaande componenten en bewaakt de kwaliteit, performantie en onderhoudbaarheid van de applicatie.&lt;br&gt;Daarnaast werkt de medewerker mee aan de DevOps-werking, met focus op Docker, CI/CD en het automatiseren. Je helpt bij het beheren en verbeteren van de ontwikkel- en productieomgevingen en draagt bij aan een stabiele en efficiënte software.&lt;br&gt;Je analyseert technische problemen, implementeert duurzame oplossingen en werkt nauw samen met het IT team.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je beschikt minstens over een bachelordiploma&lt;/li&gt;&lt;li&gt;Meer dan 3 jaar relevante ervaring&lt;/li&gt;&lt;li&gt;Kennis van development in C# / .NET&lt;/li&gt;&lt;li&gt;Kennis van CI/CD, Docker,...&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk&lt;/li&gt;&lt;li&gt;Je spreekt vlot Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze Belgische onderneming is een jong en dynamisch bedrijf gevestigd in regio Sint-Niklaas. Ze zijn gespecialiseerd in het ontwerpen, bouwen en onderhouden van geautomatiseerde systemen voor kleine tot middelgrote bedrijven, zowel in binnen als in het buitenland.&amp;#160;&lt;br&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Zeer competitief salaris&lt;/li&gt;&lt;li&gt;Stevige nettovergoeding&lt;/li&gt;&lt;li&gt;Elektrische bedrijfswagen met laadpas&lt;/li&gt;&lt;li&gt;Groeps- &amp;amp; hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;32 vakantiedagen&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Thuiswerk&lt;/li&gt;&lt;li&gt;Doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74792860"/>
     <published>2026-10-08T13:46:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74791360</id>
-    <title>Software Engineer .NET | In-house (Kingfisher Recruitment)</title>
-    <updated>2026-11-23T14:35:38+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Temse&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;In deze functie werk je mee aan in-house software binnen een moderne.NET-omgeving. Je ontwikkelt nieuwe functionaliteiten en bouwt verder aan API’s, integraties en backendcomponenten die rechtstreeks verbonden zijn met logistieke en operationele processen. Je denkt actief mee over architectuur, performantie, betrouwbaarheid en de kwaliteit van de code, en je pakt technische uitdagingen zelfstandig vast. Daarbij stem je regelmatig af met andere developers, analysts en testers zodat oplossingen goed aansluiten bij de bredere werking. Je bent iemand die niet enkel uitvoert wat op een ticket staat, maar ook zelf analyseert waar het probleem zit, oplossingsrichtingen formuleert en opvolgt tot de functionaliteit correct en kwalitatief in productie staat.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Masterdiploma in IT&lt;/li&gt;&lt;li&gt;Sterke ervaring in .NET&lt;/li&gt;&lt;li&gt;Kennis van Kubernetes &amp;amp; Docker&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze sterke en groeiende Belgische organisatie bouwt hun eigen software waarmee complexe bedrijfsprocessen slimmer, efficiënter en beter geïntegreerd kunnen verlopen, voor hen én hun klanten.&lt;br&gt;De software wordt volledig intern ontwikkeld en bevindt zich in een belangrijke groeifase. De eerste externe klanten zullen het platform steeds intensiever gaan gebruiken, waardoor softwarekwaliteit, betrouwbaarheid en een sterke gebruikerservaring cruciaal worden.&lt;br&gt;Om die verdere groei te ondersteunen zoeken ze een .NET ontwikkelaar die volledig in-house werkt en bouwt aan nieuwe functionaliteiten.&lt;br/&gt;&lt;br/&gt;&lt;p&gt;Je mag rekenen op een mooi loonpakket:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;competitief brutoloon afgestemd op je ervaring&lt;/li&gt;&lt;li&gt;bedrijfswagen + laadkaart&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;uitgebreide groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;cafetariaplan&lt;/li&gt;&lt;li&gt;32 vakantiedagen&lt;/li&gt;&lt;li&gt;ruimte voor opleidingen en relevante certificeringen&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;/p&gt;&lt;p&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74791360"/>
-    <published>2026-10-08T11:33:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74791360</id>
@@ -1263,6 +1009,14 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
     <published>2026-10-20T09:12:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/74875637</id>
+    <title>Data Specialist (Sander)</title>
+    <updated>2026-10-20T09:12:46+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sander (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Schaarbeek&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;A quantitative degree, a head for numbers, and a Brussels company where the calculations are the product.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Data Specialist | Brussels-Centre&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Our client is an independent Belgian company active in specialised financial services, whose entire business rests on complex calculation models applied to long-term commitments.&lt;/p&gt;&lt;p&gt;What makes it stand out? A human-sized structure with the backing of a large group: entrepreneurial pace, short decision lines, and real proximity to the people who decide.&lt;/p&gt;&lt;p&gt;Its platforms are built and maintained in-house. Calculation engines, projections and regulatory reporting all run on proprietary applications, where the mathematical accuracy of the output comes before everything else.&lt;/p&gt;&lt;p&gt;To support its growth, the company is looking for a profile that combines quantitative work with business analysis, to help improve its internal systems.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The job&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Analyse the calculation rules and data behind the in-house applications, and turn what you find into concrete improvements to those systems.&lt;/li&gt;&lt;li&gt;Act as a bridge between the business teams and the developers, translating quantitative needs into something that can be built.&lt;/li&gt;&lt;/ul&gt;Role&lt;ul&gt;&lt;li&gt;Model and test calculation rules, including edge cases, thresholds and exceptions, and identify where the systems can be improved.&lt;/li&gt;&lt;li&gt;Verify the results produced by the applications: independent recalculations, consistency checks and investigation of discrepancies.&lt;/li&gt;&lt;li&gt;Gather and challenge business needs, translate them into clear functional requirements, and take part in testing and validating what is delivered.&lt;/li&gt;&lt;li&gt;Document the models, assumptions and implementation choices made.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Profile&lt;ul&gt;&lt;li&gt;Master’s degree in a strongly quantitative field: mathematics, statistics, actuarial science, physics, civil engineering or equivalent. This is a firm requirement.&lt;/li&gt;&lt;li&gt;Around 2 to 3 years of experience in a quantitative, analytical or business analysis role. Strong command of Excel is essential; knowledge of SQL, Python, R or VBA is an asset.&lt;/li&gt;&lt;li&gt;French or Dutch with a basic knowledge of the other; English is a plus.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Offer&lt;ul&gt;&lt;li&gt;Permanent contract based in central Brussels.&lt;/li&gt;&lt;li&gt;Salary negotiated individually, at market level, based on your skills and experience.&lt;/li&gt;&lt;li&gt;Extra-legal benefits package.&lt;/li&gt;&lt;li&gt;Offices in the heart of Brussels, easily reached by public transport.&lt;/li&gt;&lt;li&gt;A role where your quantitative training is genuinely used every day.&lt;/li&gt;&lt;li&gt;Work on calculation engines built in-house and contribute directly to how they evolve.&lt;/li&gt;&lt;li&gt;Build niche expertise in a durable sector, largely shielded from economic cycles.&lt;/li&gt;&lt;li&gt;Join a human-sized company with the stability and resources of a large group.&lt;/li&gt;&lt;/ul&gt;Benefits&lt;ul&gt;&lt;li&gt;Meal Vouchers&lt;/li&gt;&lt;li&gt;Company phone &amp;amp; subscription&lt;/li&gt;&lt;li&gt;Group Insurance&lt;/li&gt;&lt;li&gt;Health Insurance&lt;/li&gt;&lt;li&gt;2 days remote&lt;/li&gt;&lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74875637"/>
+    <published>2026-10-20T09:12:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74876032</id>
     <title>Senior Business Analyst (Manufacturing) (Madison Recruitment)</title>
     <updated>2026-10-20T09:49:04+00:00</updated>
@@ -1285,138 +1039,6 @@ Je ondersteunt cloudmigraties, werkt mee aan infrastructuurprojecten en zorgt sa
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Madison Recruitment (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Voor onze klant binnen de &lt;strong&gt;financiële sector &lt;/strong&gt;ben ik op zoek naar een Full Stack .NET Developer. Deze organisatie is niet blind voor de huidige digitale stroomversnelling van onze wereld en investeert dan ook al jaren fors in de nieuwste technologieën, wat zich consequent vertaalt in de kwaliteit van haar dienstverlening.&lt;/span&gt;&lt;/p&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Je zal&amp;nbsp;&lt;strong&gt;meewerken aan de verdere digitalisering van de ondersteunende afdelingen binnen de organisatie&lt;/strong&gt;. Je&amp;nbsp;&lt;strong&gt;ontwerpt, bouwt en onderhoudt applicaties die bedrijfsprocessen over verschillende afdelingen heen ondersteunen&lt;/strong&gt;. Daarbij werk je nauw samen met analisten van de aanvragende domeinen om de requirements goed te begrijpen en te vertalen naar kwalitatieve technische oplossingen. Samen met de Domain en Platform Architects zorg je ervoor dat je ontwikkelingen aansluiten bij het bredere applicatie- en technologielandschap.&lt;/span&gt;&lt;/p&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Je bent betrokken bij de&amp;nbsp;&lt;strong&gt;volledige software lifecycle&lt;/strong&gt;: van&amp;nbsp;&lt;strong&gt;solution design en implementatie tot deployment, monitoring en continue verbetering&lt;/strong&gt;. Daarbij ligt de focus op het ontwikkelen van herbruikbare oplossingen die meerdere afdelingen ten goede komen. Je krijgt de ruimte om actief mee te denken over technische verbeteringen en applicaties die een concrete meerwaarde bieden voor de business.&lt;/span&gt;&lt;/p&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Daarbij combineer je je kennis van&amp;nbsp;&lt;strong&gt;.NET, C# en Angular&lt;/strong&gt; met moderne ontwikkelmethodes, waaronder&amp;nbsp;&lt;strong&gt;AI-assisted development&lt;/strong&gt; en tools zoals&amp;nbsp;&lt;strong&gt;GitHub Copilot&lt;/strong&gt;. Zo draag je bij aan kwalitatieve en efficiënte softwareontwikkeling binnen een hoogtechnologische omgeving.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;Profiel&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je behaalde een relevant&amp;nbsp;&lt;strong&gt;bachelor- of masterdiploma&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je hebt minstens 5 jaar relevante&amp;nbsp;&lt;strong&gt;ervaring als Full Stack .NET/Angular Developer&amp;nbsp;&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je combineert een analytische mindset met een hands-on aanpak en vertaalt requirements vlot naar technische oplossingen&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je werkt graag samen met analisten, architecten en andere developers om applicaties te ontwikkelen die verschillende bedrijfsprocessen ondersteunen&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;&lt;strong&gt;Tech: .NET, C#, Angular en TypeScript&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je staat open voor &lt;strong&gt;AI-assisted development&lt;/strong&gt; en hebt ervaring met tools zoals &lt;strong&gt;GitHub Copilot&lt;/strong&gt; om je ontwikkelproces efficiënter te maken.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;Aanbod&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Competitief loon, aangevuld met extralegale voordelen (&lt;strong&gt;bedrijfswagen of mobiliteitsbudget&lt;/strong&gt;, nettovergoeding, hospitalisatieverzekering voor jou en je gezin, groepsverzekering, ecocheques...)&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Aantrekkelijk aandelenoptieplan&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Prachtig hoofdkantoor met&amp;nbsp;&lt;strong&gt;bedrijfsrestaurant&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Zeer weinig verloop en een stabiele werkomgeving&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p dir="ltr"&gt;&amp;nbsp;&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74875628"/>
     <published>2026-10-20T09:11:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74891085</id>
-    <title>Kwery - Functioneel Analist (ictjob.be)</title>
-    <updated>2026-11-22T01:17:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: ictjob.be (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Diegem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;ul&gt;
-
-&lt;li&gt;
-Je brengt functionele behoeften in kaart en vertaalt deze naar duidelijke requirements, user stories en praktische oplossingen.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je analyseert bestaande bedrijfsprocessen en applicaties en onderzoekt hoe deze efficiënter en gebruiksvriendelijker kunnen worden ingericht.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je werkt mee aan diverse IT-projecten, zoals de ontwikkeling van webapplicaties, CRM-oplossingen en de optimalisatie van interne systemen.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je stemt regelmatig af met business stakeholders, IT-collega's en externe partners om ervoor te zorgen dat oplossingen aansluiten bij de noden van de organisatie.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je ondersteunt het volledige traject van analyse en functionele testing tot implementatie, waarbij je de kwaliteit en goede werking van nieuwe toepassingen bewaakt.&lt;br /&gt;
-&lt;br /&gt;
-
-&lt;/li&gt;
-
-&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;
-
-Voor een stabiele en toekomstgerichte organisatie in de regio Diegem zoeken we een Functional Analyst die graag meedenkt over slimme digitale oplossingen. Je komt terecht in een omgeving waar technologie, innovatie en duurzaamheid samenkomen en waar volop wordt geïnvesteerd in de verdere digitalisering van de organisatie.&lt;br /&gt;
-
-Je krijgt de kans om betrokken te zijn bij uiteenlopende IT-projecten binnen verschillende afdelingen, van marketing en Finance tot HR. Geen eenzijdige functie dus, maar een veelzijdige uitdaging waarin je nauw samenwerkt met collega's uit de business en IT. Dankzij de informele werksfeer, korte communicatielijnen en ruimte voor eigen initiatief kan je hier echt jouw stempel drukken.&lt;p&gt;&lt;strong&gt;Wat verwachten zij van jou?&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-
-&lt;li&gt;
-Een bachelordiploma en minstens 5 jaar ervaring als Functioneel Analist of Business Analist.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Ervaring met functionele analysemethodologieën, zoals BPMN, UML en Agile/Scrum. Kennis van SQL, systeemintegraties of Jira is een pluspunt.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je communiceert vlot in het Nederlands, durft je uit te drukken in het Frans en hebt een goede kennis van het Engels. Je bent zelfstandig, proactief en communicatief sterk, met een oprechte interesse in duurzaamheid.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt;
-
-&lt;li&gt;
-Een brutoloon van EUR4.300 tot EUR6.200 per maand, afhankelijk van jouw ervaring&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een jaarlijkse bonus tot 10% van je brutojaarsalaris&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een mobiliteitsbudget of een elektrische bedrijfswagen&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Maaltijdcheques van EUR10 per gewerkte dag&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een netto thuiswerkvergoeding van EUR145 per maand&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Maar liefst 35 verlofdagen, waarvan 12 ADV-dagen&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-2 dagen thuiswerk per week en flexibele werkuren&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een cafetariaplan om jouw verloningspakket flexibel samen te stellen&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een laptop, smartphone (iPhone of Samsung) en GSM-abonnement&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een groepsverzekering en hospitalisatieverzekering&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een afwisselende functie met ruimte voor initiatief en professionele ontwikkeling, binnen een betrokken organisatie waar jouw werk bijdraagt aan een duurzamere toekomst&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74891085"/>
-    <published>2026-10-22T09:17:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74891085</id>
@@ -3210,6 +2832,30 @@ Een afwisselende functie met ruimte voor initiatief en professionele ontwikkelin
     <published>2026-12-16T12:08:22+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75285436</id>
+    <title>Senior Business Analyst | Logistiek &amp; Procesverbetering (Kingfisher IT)</title>
+    <updated>2026-12-17T15:01:14+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Dit is een gevestigde internationale onderneming met een sterke focus op digitalisering en operationele efficiëntie. Een groot deel van de bedrijfsapplicaties wordt door de eigen IT-afdeling ontwikkeld, waardoor er een bijzonder nauwe samenwerking bestaat tussen IT en de business.&lt;br/&gt;Binnen de organisatie wordt steeds meer ingezet op een domain-driven aanpak. Daarom zoeken ze een ervaren Business Analyst die zich inhoudelijk verdiept in de bedrijfsprocessen en mee richting geeft aan de verdere digitalisering van de organisatie.&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je krijgt de verantwoordelijkheid om je grondig te verdiepen in een specifiek businessdomein. Je leert de operationele processen van binnenuit kennen en onderzoekt waar de organisatie efficiënter, slimmer en meer gestandaardiseerd kan werken.&lt;br/&gt;Via gesprekken en workshops met stakeholders, afdelingsverantwoordelijken en eindgebruikers breng je de bestaande processen in kaart. Je stelt kritische vragen, achterhaalt de onderliggende oorzaken van problemen en werkt samen met de business de gewenste toekomstige processen uit.&lt;br/&gt;Je krijgt ook inspraak in welke digitaliseringsprojecten prioritair worden opgenomen. Je onderzoekt alternatieven, brengt afhankelijkheden en risico’s in kaart en onderbouwt welke initiatieven de grootste meerwaarde opleveren voor de organisatie.&lt;br/&gt;Vervolgens vertaal je jouw analyses naar duidelijke business requirements, business rules en meetbare doelstellingen. Je werkt nauw samen met Functioneel Analisten, Solution Architects en developmentteams, die de verdere functionele en technische uitwerking voor hun rekening nemen.&lt;br/&gt;Ook tijdens de ontwikkeling blijf je betrokken en evalueer je samen met de business of de nieuwe applicaties daadwerkelijk de vooropgestelde procesverbeteringen realiseren.&lt;br/&gt;De nadruk binnen deze functie ligt uitgesproken op businessanalyse, domeinkennis en procesoptimalisatie.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of masterdiploma of gelijkwaardig door ervaring&lt;/li&gt;&lt;li&gt;Minstens 5 jaar ervaring als Business Analyst, Business Process Analyst of in een gelijkaardige functie&lt;/li&gt;&lt;li&gt;Communicatief sterk: requirements gathering en stakeholdermanagement&lt;/li&gt;&lt;li&gt;Ervaring binnen logistiek, supply chain of een complexe operationele omgeving is een grote troef&lt;/li&gt;&lt;li&gt;Ervaring met procesmodellering en tools zoals BPMN, Visio of FigJam is mooi meegenomen&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands en het Engels&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je krijgt een inhoudelijk sterke in-house functie. Je hebt rechtstreeks inspraak in de manier waarop bedrijfsprocessen en applicaties binnen een internationale organisatie verder evolueren.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Aantrekkelijk brutoloon op basis van je ervaring&lt;/li&gt;&lt;li&gt;Bedrijfswagen met tank- of laadkaart&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Sectorale bonus&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering met mogelijkheid tot aansluiting van je gezin&lt;/li&gt;&lt;li&gt;38-urenweek&lt;/li&gt;&lt;li&gt;5 extra vakantiedagen&lt;/li&gt;&lt;li&gt;Tot 10 onbetaalde vakantiedagen (als je wil)&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk per week na de inwerkperiode (3 maanden)&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Opleidings- en doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75285436"/>
+    <published>2026-12-17T15:01:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75285442</id>
+    <title>Operations Business Analyst (Kingfisher IT)</title>
+    <updated>2026-12-17T15:01:22+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Deurne&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Dit is een gevestigde internationale onderneming met een sterke focus op digitalisering en operationele efficiëntie. Een groot deel van de bedrijfsapplicaties wordt door de eigen IT-afdeling ontwikkeld, waardoor er een bijzonder nauwe samenwerking bestaat tussen IT en de business.&lt;br/&gt;Binnen de organisatie wordt steeds meer ingezet op een domain-driven aanpak. Daarom zoeken ze een ervaren Business Analyst die zich inhoudelijk verdiept in de bedrijfsprocessen en mee richting geeft aan de verdere digitalisering van de organisatie.&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je krijgt de verantwoordelijkheid om je grondig te verdiepen in een specifiek businessdomein. Je leert de operationele processen van binnenuit kennen en onderzoekt waar de organisatie efficiënter, slimmer en meer gestandaardiseerd kan werken.&lt;br/&gt;Via gesprekken en workshops met stakeholders, afdelingsverantwoordelijken en eindgebruikers breng je de bestaande processen in kaart. Je stelt kritische vragen, achterhaalt de onderliggende oorzaken van problemen en werkt samen met de business de gewenste toekomstige processen uit.&lt;br/&gt;Je krijgt ook inspraak in welke digitaliseringsprojecten prioritair worden opgenomen. Je onderzoekt alternatieven, brengt afhankelijkheden en risico’s in kaart en onderbouwt welke initiatieven de grootste meerwaarde opleveren voor de organisatie.&lt;br/&gt;Vervolgens vertaal je jouw analyses naar duidelijke business requirements, business rules en meetbare doelstellingen. Je werkt nauw samen met Functioneel Analisten, Solution Architects en developmentteams, die de verdere functionele en technische uitwerking voor hun rekening nemen.&lt;br/&gt;Ook tijdens de ontwikkeling blijf je betrokken en evalueer je samen met de business of de nieuwe applicaties daadwerkelijk de vooropgestelde procesverbeteringen realiseren.&lt;br/&gt;De nadruk binnen deze functie ligt uitgesproken op businessanalyse, domeinkennis en procesoptimalisatie.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of masterdiploma of gelijkwaardig door ervaring&lt;/li&gt;&lt;li&gt;Minstens 5 jaar ervaring als Business Analyst, Business Process Analyst of in een gelijkaardige functie&lt;/li&gt;&lt;li&gt;Communicatief sterk: requirements gathering en stakeholdermanagement&lt;/li&gt;&lt;li&gt;Ervaring binnen logistiek, supply chain of een complexe operationele omgeving is een grote troef&lt;/li&gt;&lt;li&gt;Ervaring met procesmodellering en tools zoals BPMN, Visio of FigJam is mooi meegenomen&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je krijgt een inhoudelijk sterke in-house functie. Je hebt rechtstreeks inspraak in de manier waarop bedrijfsprocessen en applicaties binnen een internationale organisatie verder evolueren.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Aantrekkelijk brutoloon op basis van je ervaring&lt;/li&gt;&lt;li&gt;Bedrijfswagen met tank- of laadkaart&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Sectorale bonus&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering met mogelijkheid tot aansluiting van je gezin&lt;/li&gt;&lt;li&gt;38-urenweek&lt;/li&gt;&lt;li&gt;5 extra vakantiedagen + tot 10 onbetaalde vakantiedagen (als je wil)&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk per week na de inwerkperiode (3 maanden)&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Opleidings- en doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75285442"/>
+    <published>2026-12-17T15:01:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75285441</id>
+    <title>Process Analyst (Kingfisher IT)</title>
+    <updated>2026-12-17T15:01:21+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Aartselaar&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Dit is een gevestigde internationale onderneming met een sterke focus op digitalisering en operationele efficiëntie. Een groot deel van de bedrijfsapplicaties wordt door de eigen IT-afdeling ontwikkeld, waardoor er een bijzonder nauwe samenwerking bestaat tussen IT en de business.&lt;br/&gt;Binnen de organisatie wordt steeds meer ingezet op een domain-driven aanpak. Daarom zoeken ze een ervaren Business Analyst die zich inhoudelijk verdiept in de bedrijfsprocessen en mee richting geeft aan de verdere digitalisering van de organisatie.&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je krijgt de verantwoordelijkheid om je grondig te verdiepen in een specifiek businessdomein. Je leert de operationele processen van binnenuit kennen en onderzoekt waar de organisatie efficiënter, slimmer en meer gestandaardiseerd kan werken.&lt;br/&gt;Via gesprekken en workshops met stakeholders, afdelingsverantwoordelijken en eindgebruikers breng je de bestaande processen in kaart. Je stelt kritische vragen, achterhaalt de onderliggende oorzaken van problemen en werkt samen met de business de gewenste toekomstige processen uit.&lt;br/&gt;Je krijgt ook inspraak in welke digitaliseringsprojecten prioritair worden opgenomen. Je onderzoekt alternatieven, brengt afhankelijkheden en risico’s in kaart en onderbouwt welke initiatieven de grootste meerwaarde opleveren voor de organisatie.&lt;br/&gt;Vervolgens vertaal je jouw analyses naar duidelijke business requirements, business rules en meetbare doelstellingen. Je werkt nauw samen met Functioneel Analisten, Solution Architects en developmentteams, die de verdere functionele en technische uitwerking voor hun rekening nemen.&lt;br/&gt;Ook tijdens de ontwikkeling blijf je betrokken en evalueer je samen met de business of de nieuwe applicaties daadwerkelijk de vooropgestelde procesverbeteringen realiseren.&lt;br/&gt;De nadruk binnen deze functie ligt uitgesproken op businessanalyse, domeinkennis en procesoptimalisatie.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of masterdiploma of gelijkwaardig door ervaring&lt;/li&gt;&lt;li&gt;Minstens 5 jaar ervaring als Business Analyst, Business Process Analyst of in een gelijkaardige functie&lt;/li&gt;&lt;li&gt;Communicatief sterk: requirements gathering en stakeholdermanagement&lt;/li&gt;&lt;li&gt;Ervaring binnen logistiek, supply chain of een complexe operationele omgeving is een grote troef&lt;/li&gt;&lt;li&gt;Ervaring met procesmodellering en tools zoals BPMN, Visio of FigJam is mooi meegenomen&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je krijgt een inhoudelijk sterke in-house functie. Je hebt rechtstreeks inspraak in de manier waarop bedrijfsprocessen en applicaties binnen een internationale organisatie verder evolueren.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Aantrekkelijk brutoloon op basis van je ervaring&lt;/li&gt;&lt;li&gt;Bedrijfswagen met tank- of laadkaart&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Sectorale bonus&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering met mogelijkheid tot aansluiting van je gezin&lt;/li&gt;&lt;li&gt;38-urenweek&lt;/li&gt;&lt;li&gt;5 extra vakantiedagen + Tot 10 onbetaalde vakantiedagen (als je wil)&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk per week na de inwerkperiode (3 maanden)&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Opleidings- en doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75285441"/>
+    <published>2026-12-17T15:01:21+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/75281520</id>
     <title>Senior Cybersecurity Engineer | Own Security End-to-End (Sander)</title>
     <updated>2026-12-17T09:01:05+00:00</updated>
@@ -3224,5 +2870,29 @@ Een afwisselende functie met ruimte voor initiatief en professionele ontwikkelin
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sopra Steria (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Diegem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Lead and coordinate quality assurance activities that help delivery teams release software with confidence. You'll work on business-critical applications for clients such as Belgian public services, financial institutions, and regulated organizations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What you'll do&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Shape and coordinate the test approach across projects and releases. Define test strategies, align stakeholders, manage risks, and ensure quality objectives are met throughout delivery.&lt;/p&gt;&lt;p&gt;Plan and oversee test execution, coordinate functional and non-functional testing activities, and provide clear visibility on quality status, coverage, and release readiness. Work closely with business stakeholders, analysts, developers, and project managers to address risks and remove delivery blockers.&lt;/p&gt;&lt;p&gt;Facilitate defect triage, ensure appropriate test environments and data are available, and drive continuous improvement of testing practices across teams. Support the adoption of automation and AI where it creates measurable value.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;What you bring&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Experience coordinating testing activities in complex delivery environments. Strong understanding of test strategies, risk-based testing, defect management, and release decision-making.&lt;/p&gt;&lt;p&gt;Ability to balance quality, scope, timelines, and business priorities while providing clear recommendations to stakeholders. Experience working with Agile delivery teams and coordinating testing across multiple teams or workstreams.&lt;/p&gt;&lt;p&gt;You can translate quality risks into actionable plans and communicate quality status in a way that supports informed business decisions.&lt;/p&gt;&lt;p&gt;You already use AI regularly for tasks in your field and can explain how you validate and govern its output.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI in your work&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Use approved AI agents to accelerate test planning, test design, reporting, and quality analysis. Validate recommendations, coverage assessments, and risk evaluations before incorporating them into release decisions.&lt;/p&gt;&lt;p&gt;Support teams in adopting practical AI-assisted testing approaches while maintaining accountability for quality outcomes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What you'll develop with us&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;You'll strengthen your leadership and quality management expertise through diverse client assignments. You'll help shape modern testing practices and develop scalable ways of combining AI, test automation, and governance to improve software delivery outcomes.&lt;/p&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Our employees are known for making bold choices and delivering results. Work among high-level professionals at the forefront of corporate software solutions and innovation at Europe’s Leading Digital Service Provider. We offer a generous employee benefits package that includes:&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A variety of perks, such as mobility options (including a company car), insurance coverage, meal vouchers, eco-cheques, and more.&lt;/li&gt;&lt;li&gt;Continuous learning opportunities through the Sopra Steria Academy to support your career development.&lt;/li&gt;&lt;li&gt;The opportunity to connect with fellow Sopra Steria colleagues at various team events.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;People are the cornerstone of our success. That’s why we aspire to be bolder together. Our goal is to build high-functioning teams and healthy team environments that inspire and help each other to deliver excellence for each of our customers. Excited about this job opportunity? Ready to shape the world with us? Great! We are looking forward to your application!&lt;/p&gt;&lt;p&gt;______&lt;/p&gt;&lt;p&gt;&lt;em&gt;Sopra Steria is an equal opportunity employer. All qualified applicants will be considered for employment without regard to age, ancestry, nationality, color, family or medical leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, gender (including pregnancy), sexual orientation or any other characteristic protected by applicable local laws, regulations and ordinances. We foster a work environment that is inclusive and respectful of all differences.&lt;/em&gt;&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/75281515"/>
     <published>2026-12-17T09:00:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75285165</id>
+    <title>Senior Business Analyst | Logistiek &amp; Procesverbetering (Kingfisher Recruitment)</title>
+    <updated>2026-12-17T14:31:02+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je krijgt de verantwoordelijkheid om je grondig te verdiepen in een specifiek businessdomein. Je leert de operationele processen van binnenuit kennen en onderzoekt waar de organisatie efficiënter, slimmer en meer gestandaardiseerd kan werken.&lt;br&gt;Via gesprekken en workshops met stakeholders, afdelingsverantwoordelijken en eindgebruikers breng je de bestaande processen in kaart. Je stelt kritische vragen, achterhaalt de onderliggende oorzaken van problemen en werkt samen met de business de gewenste toekomstige processen uit.&lt;br&gt;Je krijgt ook inspraak in welke digitaliseringsprojecten prioritair worden opgenomen. Je onderzoekt alternatieven, brengt afhankelijkheden en risico’s in kaart en onderbouwt welke initiatieven de grootste meerwaarde opleveren voor de organisatie.&lt;br&gt;Vervolgens vertaal je jouw analyses naar duidelijke business requirements, business rules en meetbare doelstellingen. Je werkt nauw samen met Functioneel Analisten, Solution Architects en developmentteams, die de verdere functionele en technische uitwerking voor hun rekening nemen.&lt;br&gt;Ook tijdens de ontwikkeling blijf je betrokken en evalueer je samen met de business of de nieuwe applicaties daadwerkelijk de vooropgestelde procesverbeteringen realiseren.&lt;br&gt;De nadruk binnen deze functie ligt uitgesproken op businessanalyse, domeinkennis en procesoptimalisatie.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of masterdiploma of gelijkwaardig door ervaring&lt;/li&gt;&lt;li&gt;Minstens 5 jaar ervaring als Business Analyst, Business Process Analyst of in een gelijkaardige functie&lt;/li&gt;&lt;li&gt;Communicatief sterk: requirements gathering en stakeholdermanagement&lt;/li&gt;&lt;li&gt;Ervaring binnen logistiek, supply chain of een complexe operationele omgeving is een grote troef&lt;/li&gt;&lt;li&gt;Ervaring met procesmodellering en tools zoals BPMN, Visio of FigJam is mooi meegenomen&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands en het Engels&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Dit is een gevestigde internationale onderneming met een sterke focus op digitalisering en operationele efficiëntie. Een groot deel van de bedrijfsapplicaties wordt door de eigen IT-afdeling ontwikkeld, waardoor er een bijzonder nauwe samenwerking bestaat tussen IT en de business.&lt;br&gt;Binnen de organisatie wordt steeds meer ingezet op een domain-driven aanpak. Daarom zoeken ze een ervaren Business Analyst die zich inhoudelijk verdiept in de bedrijfsprocessen en mee richting geeft aan de verdere digitalisering van de organisatie.&lt;br/&gt;&lt;br/&gt;Je krijgt een inhoudelijk sterke in-house functie. Je hebt rechtstreeks inspraak in de manier waarop bedrijfsprocessen en applicaties binnen een internationale organisatie verder evolueren.&lt;br&gt;&lt;ul&gt;&lt;li&gt;Aantrekkelijk brutoloon op basis van je ervaring&lt;/li&gt;&lt;li&gt;Bedrijfswagen met tank- of laadkaart&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Sectorale bonus&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering met mogelijkheid tot aansluiting van je gezin&lt;/li&gt;&lt;li&gt;38-urenweek&lt;/li&gt;&lt;li&gt;5 extra vakantiedagen&lt;/li&gt;&lt;li&gt;Tot 10 onbetaalde vakantiedagen (als je wil)&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk per week na de inwerkperiode (3 maanden)&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Opleidings- en doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75285165"/>
+    <published>2026-12-17T14:31:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75285275</id>
+    <title>Operations Business Analyst (Kingfisher Recruitment)</title>
+    <updated>2026-12-17T14:36:54+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Deurne&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je krijgt de verantwoordelijkheid om je grondig te verdiepen in een specifiek businessdomein. Je leert de operationele processen van binnenuit kennen en onderzoekt waar de organisatie efficiënter, slimmer en meer gestandaardiseerd kan werken.&lt;br&gt;Via gesprekken en workshops met stakeholders, afdelingsverantwoordelijken en eindgebruikers breng je de bestaande processen in kaart. Je stelt kritische vragen, achterhaalt de onderliggende oorzaken van problemen en werkt samen met de business de gewenste toekomstige processen uit.&lt;br&gt;Je krijgt ook inspraak in welke digitaliseringsprojecten prioritair worden opgenomen. Je onderzoekt alternatieven, brengt afhankelijkheden en risico’s in kaart en onderbouwt welke initiatieven de grootste meerwaarde opleveren voor de organisatie.&lt;br&gt;Vervolgens vertaal je jouw analyses naar duidelijke business requirements, business rules en meetbare doelstellingen. Je werkt nauw samen met Functioneel Analisten, Solution Architects en developmentteams, die de verdere functionele en technische uitwerking voor hun rekening nemen.&lt;br&gt;Ook tijdens de ontwikkeling blijf je betrokken en evalueer je samen met de business of de nieuwe applicaties daadwerkelijk de vooropgestelde procesverbeteringen realiseren.&lt;br&gt;De nadruk binnen deze functie ligt uitgesproken op businessanalyse, domeinkennis en procesoptimalisatie.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of masterdiploma of gelijkwaardig door ervaring&lt;/li&gt;&lt;li&gt;Minstens 5 jaar ervaring als Business Analyst, Business Process Analyst of in een gelijkaardige functie&lt;/li&gt;&lt;li&gt;Communicatief sterk: requirements gathering en stakeholdermanagement&lt;/li&gt;&lt;li&gt;Ervaring binnen logistiek, supply chain of een complexe operationele omgeving is een grote troef&lt;/li&gt;&lt;li&gt;Ervaring met procesmodellering en tools zoals BPMN, Visio of FigJam is mooi meegenomen&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Dit is een gevestigde internationale onderneming met een sterke focus op digitalisering en operationele efficiëntie. Een groot deel van de bedrijfsapplicaties wordt door de eigen IT-afdeling ontwikkeld, waardoor er een bijzonder nauwe samenwerking bestaat tussen IT en de business.&lt;br&gt;Binnen de organisatie wordt steeds meer ingezet op een domain-driven aanpak. Daarom zoeken ze een ervaren Business Analyst die zich inhoudelijk verdiept in de bedrijfsprocessen en mee richting geeft aan de verdere digitalisering van de organisatie.&lt;br/&gt;&lt;br/&gt;Je krijgt een inhoudelijk sterke in-house functie. Je hebt rechtstreeks inspraak in de manier waarop bedrijfsprocessen en applicaties binnen een internationale organisatie verder evolueren.&lt;br&gt;&lt;ul&gt;&lt;li&gt;Aantrekkelijk brutoloon op basis van je ervaring&lt;/li&gt;&lt;li&gt;Bedrijfswagen met tank- of laadkaart&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Sectorale bonus&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering met mogelijkheid tot aansluiting van je gezin&lt;/li&gt;&lt;li&gt;38-urenweek&lt;/li&gt;&lt;li&gt;5 extra vakantiedagen + tot 10 onbetaalde vakantiedagen (als je wil)&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk per week na de inwerkperiode (3 maanden)&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Opleidings- en doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75285275"/>
+    <published>2026-12-17T14:35:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/75285274</id>
+    <title>Process Analyst (Kingfisher Recruitment)</title>
+    <updated>2026-12-17T14:36:56+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Aartselaar&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je krijgt de verantwoordelijkheid om je grondig te verdiepen in een specifiek businessdomein. Je leert de operationele processen van binnenuit kennen en onderzoekt waar de organisatie efficiënter, slimmer en meer gestandaardiseerd kan werken.&lt;br&gt;Via gesprekken en workshops met stakeholders, afdelingsverantwoordelijken en eindgebruikers breng je de bestaande processen in kaart. Je stelt kritische vragen, achterhaalt de onderliggende oorzaken van problemen en werkt samen met de business de gewenste toekomstige processen uit.&lt;br&gt;Je krijgt ook inspraak in welke digitaliseringsprojecten prioritair worden opgenomen. Je onderzoekt alternatieven, brengt afhankelijkheden en risico’s in kaart en onderbouwt welke initiatieven de grootste meerwaarde opleveren voor de organisatie.&lt;br&gt;Vervolgens vertaal je jouw analyses naar duidelijke business requirements, business rules en meetbare doelstellingen. Je werkt nauw samen met Functioneel Analisten, Solution Architects en developmentteams, die de verdere functionele en technische uitwerking voor hun rekening nemen.&lt;br&gt;Ook tijdens de ontwikkeling blijf je betrokken en evalueer je samen met de business of de nieuwe applicaties daadwerkelijk de vooropgestelde procesverbeteringen realiseren.&lt;br&gt;De nadruk binnen deze functie ligt uitgesproken op businessanalyse, domeinkennis en procesoptimalisatie.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of masterdiploma of gelijkwaardig door ervaring&lt;/li&gt;&lt;li&gt;Minstens 5 jaar ervaring als Business Analyst, Business Process Analyst of in een gelijkaardige functie&lt;/li&gt;&lt;li&gt;Communicatief sterk: requirements gathering en stakeholdermanagement&lt;/li&gt;&lt;li&gt;Ervaring binnen logistiek, supply chain of een complexe operationele omgeving is een grote troef&lt;/li&gt;&lt;li&gt;Ervaring met procesmodellering en tools zoals BPMN, Visio of FigJam is mooi meegenomen&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Dit is een gevestigde internationale onderneming met een sterke focus op digitalisering en operationele efficiëntie. Een groot deel van de bedrijfsapplicaties wordt door de eigen IT-afdeling ontwikkeld, waardoor er een bijzonder nauwe samenwerking bestaat tussen IT en de business.&lt;br&gt;Binnen de organisatie wordt steeds meer ingezet op een domain-driven aanpak. Daarom zoeken ze een ervaren Business Analyst die zich inhoudelijk verdiept in de bedrijfsprocessen en mee richting geeft aan de verdere digitalisering van de organisatie.&lt;br/&gt;&lt;br/&gt;Je krijgt een inhoudelijk sterke in-house functie. Je hebt rechtstreeks inspraak in de manier waarop bedrijfsprocessen en applicaties binnen een internationale organisatie verder evolueren.&lt;br&gt;&lt;ul&gt;&lt;li&gt;Aantrekkelijk brutoloon op basis van je ervaring&lt;/li&gt;&lt;li&gt;Bedrijfswagen met tank- of laadkaart&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Sectorale bonus&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering met mogelijkheid tot aansluiting van je gezin&lt;/li&gt;&lt;li&gt;38-urenweek&lt;/li&gt;&lt;li&gt;5 extra vakantiedagen + Tot 10 onbetaalde vakantiedagen (als je wil)&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk per week na de inwerkperiode (3 maanden)&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Opleidings- en doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/75285274"/>
+    <published>2026-12-17T14:35:37+00:00</published>
   </entry>
 </feed>
