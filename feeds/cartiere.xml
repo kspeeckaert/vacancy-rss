@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>9069cb01-9b04-4d24-9a64-8e1fedbf261f</id>
   <title>Cartière</title>
-  <updated>2026-12-18T10:09:30.865879+00:00</updated>
+  <updated>2026-12-18T17:00:26.892969+00:00</updated>
   <link href="https://www.cartiere.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -607,50 +607,6 @@ Stuur nu jouw CV naar nicolas@cartiere.be en bel +32 3 369 33 05 voor meer infor
     <published>2026-09-11T16:26:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cartiere.be/jobs/a-z-data-analist/</id>
-    <title>A-Z data analist</title>
-    <updated>2026-09-01T13:14:38+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Locatie: Pittemsestraat 58/A, 8850, West-Vlaanderen Province, Belgium&lt;/li&gt;&lt;li&gt;Published on 2026-02-26 09:38:10+00:00&lt;/li&gt;&lt;li&gt;Last change 2026-09-01 13:14:38+00:00&lt;/li&gt;&lt;li&gt;Valid until 2027-02-26 09:38:10+00:00&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;A-Z DATA ANALIST&lt;br&gt;
-&lt;br&gt;
-B E D R I J F :&lt;br&gt;
-&lt;br&gt;
-Deze organisatie bevindt zich in een duidelijke transitiefase richting meer datagedreven werken. Begin dit jaar ging een nieuw dataplatform live. Dat zorgt vandaag voor meerdata, meer inzichten en vooral: meer vragen vanuit de business. Je komt terecht in een familiale omgeving met korte beslissingslijnen, waar zaakvoerders zichtbaar en aanspreekbaar zijn en waar structuren nog volop in opbouw zijn. Geen vastgeroest BI-landschap, maar een context waarin je mee richting geeft, keuzes helpt maken en tastbare impact creëert. De cultuur is hands-on, ondernemend en mensgericht. Wie hier instapt, staat mee aan het begin van een verhaal dat nog volop groeit.&lt;br&gt;
-&lt;br&gt;
-J O B O M S C H R I J V I N G :&lt;br&gt;
-&lt;br&gt;
-Als Data Analist/ BI Analist ben jij de schakel tussen de business en data. Je capteert vragen, brengt structuur en vertaalt behoeften naar heldere, betrouwbare rapportering. Je werkt nauw samen met interne stakeholders, operations en IT. Het BI/data -team is bewust compact, maar werkt in sterke partnership met een ervaren externe data -partner en een intern applicatieteam. Dat maakt jouw rol breed, zichtbaar en inhoudelijk uitdagend.&lt;br&gt;
-&lt;br&gt;
-Concreet:
-&lt;ul&gt;
-	&lt;li&gt;Je capteert businessvragen en vertaalt die naar duidelijke analytische noden
-	&lt;li&gt;Je stelt prioriteiten en bewaakt de focus
-	&lt;li&gt;Je bouwt Power BI-rapporten en datamodellen die echt gebruikt worden
-	&lt;li&gt;Je bewaart het overzicht over verschillende businessdomeinen
-	&lt;li&gt;Je denkt mee op hoger niveau: wat meten we, waarom en hoe nemen we mensen mee?
-	&lt;li&gt;Je werkt projectmatig, met een duidelijke aanpak en continue verbetering
-&lt;/ul&gt;
-Je combineert hands-on werk met conceptueel denken en krijgt ruimte om eindverantwoordelijkheid op te nemen.&lt;br&gt;
-&lt;br&gt;
-J O U W  P R O F I E L :
-&lt;ul&gt;
-	&lt;li&gt;Je hebt 2 à 3 jaar ervaring met Power BI en ETL
-	&lt;li&gt;Je hebt interesse in AI-gedreven werken en data-innovatie
-	&lt;li&gt;Je bent analytisch sterk, maar blijft pragmatisch
-	&lt;li&gt;Python is een plus
-	&lt;li&gt;Je communiceert helder en voelt je comfortabel in stakeholdermanagement 
-&lt;/ul&gt;
-&lt;br&gt;
-U N I E K  K A R A K T E R :&lt;br&gt;
-&lt;br&gt;
-Je stapt aan de start van een dataverhaal, met veel autonomie en zichtbare impact in een omgeving waar nog volop ruimte is om te bouwen. Dankzij korte beslissingslijnen en een familiale cultuur gebaseerd op vertrouwen krijg je de kans om actief mee structuren en keuzes te bepalen in een context met veel onontgonnen potentieel.&lt;br&gt;
-&lt;br&gt;
-Benieuwd naar meer?&lt;br&gt;
-Stuur nu jouw CV naar gilles@cartiere.be en bel +32 3 343 94 93 voor meer informatie. Bekijk onze website www.cartiere.be voor meer vacatures.</content>
-    <link href="https://www.cartiere.be/jobs/a-z-data-analist/"/>
-    <category term="BI/Data Analyst"/>
-    <published>2026-02-26T09:38:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cartiere.be/jobs/data-architect-aalst/</id>
     <title>Data Architect - AALST</title>
     <updated>2026-08-24T14:05:38+00:00</updated>
@@ -1140,41 +1096,6 @@ Ben jij klaar om je carrière te lanceren? Neem dan contact op met Nicolas Verca
     <published>2024-08-26T09:13:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cartiere.be/jobs/teamlead-data-engineering/</id>
-    <title>Teamlead Data Engineering</title>
-    <updated>2026-03-31T14:14:37+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Locatie: Limburg Province, Belgium&lt;/li&gt;&lt;li&gt;Published on 2026-01-15 16:10:04+00:00&lt;/li&gt;&lt;li&gt;Last change 2026-03-31 14:14:37+00:00&lt;/li&gt;&lt;li&gt;Valid until 2027-01-15 16:10:04+00:00&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;BEDRIJF:&lt;br&gt;
-Deze organisatie is een sterke en snelgroeiende Belgische onderneming actief binnen de dienstverlening met meerdere businesslijnen actief binnen HR, operations en commerciële dienstverlening. Met duizenden medewerkers en een uitgebreid netwerk aan vestigingen combineert de organisatie schaalgrootte met een uitgesproken mensgerichte en niet-corporate bedrijfscultuur.&lt;br&gt;
-&lt;br&gt;
-De organisatie bevindt zich in een belangrijke transformatie richting datagedreven werken, waarbij data en AI bewust worden ingezet als strategische hefboom voor efficiëntie, innovatie en betere besluitvorming. Er is veel ruimte om mee richting te geven aan processen, architectuur en prioriteiten.&lt;br&gt;
-&lt;br&gt;
-JOBOMSCHRIJVING:&lt;br&gt;
-Als Team Lead Data Engineering ben je verantwoordelijk voor het technisch ontwerp, de&lt;br&gt;
-kwaliteit en de schaalbaarheid van het data-landschap. Je combineert een sterk hands-on data engineering profiel met inhoudelijk leiderschap en coaching. Hoewel dit geen klassieke people management rol is, neem je wel de technische eindverantwoordelijkheid over data engineering- en BI-projecten en fungeer je als inhoudelijke sparringpartner voor data-analisten, AI-profielen en stakeholders.&lt;br&gt;
-&lt;br&gt;
-In deze rol ontwerp, bouw en onderhoud je schaalbare data pipelines in een moderne cloud data omgeving. Je staat in voor de ingestie van data uit verschillende bronnen, het opzetten van efficiënte lakehouse-architecturen en het optimaliseren van bestaande oplossingen op vlak van performantie, schaalbaarheid en kost. Je werkt dagelijks hands-on met PySpark, Python en SQL en neemt onderbouwde technische beslissingen rond architectuur en data-oplossingen. Daarnaast ondersteun je bij datamodellering en BI- en dashboarding-oplossingen, en coach je data engineers en data-analisten inhoudelijk in hun verdere groei. Je volgt data-projecten op van A tot Z, met oog voor haalbaarheid, prioriteiten, risico’s en timing.&lt;br&gt;
-&lt;br&gt;
-JOUW PROFIEL:&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt 5 jaar ervaring als Data Engineer.&lt;/span&gt;&lt;/span&gt;
-	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt een sterke kennis van Fabric of PySpark met Python en SQL.&lt;/span&gt;&lt;/span&gt;
-	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt ervaring met Data Lakehouse architecture.&lt;/span&gt;&lt;/span&gt;
-	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt idealiter kennis van Data Governance en security.&lt;/span&gt;&lt;/span&gt;
-	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt een coachende mindset en bent Nederlandstalig.&lt;/span&gt;&lt;/span&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;br&gt;
-&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;UNIEK KARAKTER:&lt;br&gt;
-Je bouwt mee aan een schaalbaar en future-proof data platform met grote technische impact in een organisatie waar data en AI strategisch belangrijk zijn. Je werkt nauw samen met data, BI en innovatie en krijgt veel autonomie en vertrouwen binnen een mensgerichte cultuur waar authenticiteit, respect en samenwerking centraal staan. Er zijn geen vastgeroeste structuren, er is ruimte om het technisch juist en duurzaam te doen.&lt;br&gt;
-&lt;br&gt;
-Benieuwd naar meer? Stuur nu jouw CV naar Sander@cartiere.be en bel +32 3 343 94 95 voor meer informatie. Bekijk onze website www.cartiere.be voor meer vacatures.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-</content>
-    <link href="https://www.cartiere.be/jobs/teamlead-data-engineering/"/>
-    <category term="Data Engineering"/>
-    <published>2026-01-15T16:10:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cartiere.be/jobs/cartiere-connect-data-analist/</id>
     <title>Cartière Connect (Data Analist)</title>
     <updated>2026-03-31T14:14:37+00:00</updated>
@@ -1249,6 +1170,41 @@ Herken jij jou in deze functie? Stuur nu jouw CV naar Sander@cartiere.be en bel 
     <link href="https://www.cartiere.be/jobs/ai-developer/"/>
     <category term="AI &amp; ML Engineer"/>
     <published>2025-03-19T14:14:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cartiere.be/jobs/teamlead-data-engineering/</id>
+    <title>Teamlead Data Engineering</title>
+    <updated>2026-03-31T14:14:37+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Locatie: Limburg Province, Belgium&lt;/li&gt;&lt;li&gt;Published on 2026-01-15 16:10:04+00:00&lt;/li&gt;&lt;li&gt;Last change 2026-03-31 14:14:37+00:00&lt;/li&gt;&lt;li&gt;Valid until 2027-01-15 16:10:04+00:00&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;BEDRIJF:&lt;br&gt;
+Deze organisatie is een sterke en snelgroeiende Belgische onderneming actief binnen de dienstverlening met meerdere businesslijnen actief binnen HR, operations en commerciële dienstverlening. Met duizenden medewerkers en een uitgebreid netwerk aan vestigingen combineert de organisatie schaalgrootte met een uitgesproken mensgerichte en niet-corporate bedrijfscultuur.&lt;br&gt;
+&lt;br&gt;
+De organisatie bevindt zich in een belangrijke transformatie richting datagedreven werken, waarbij data en AI bewust worden ingezet als strategische hefboom voor efficiëntie, innovatie en betere besluitvorming. Er is veel ruimte om mee richting te geven aan processen, architectuur en prioriteiten.&lt;br&gt;
+&lt;br&gt;
+JOBOMSCHRIJVING:&lt;br&gt;
+Als Team Lead Data Engineering ben je verantwoordelijk voor het technisch ontwerp, de&lt;br&gt;
+kwaliteit en de schaalbaarheid van het data-landschap. Je combineert een sterk hands-on data engineering profiel met inhoudelijk leiderschap en coaching. Hoewel dit geen klassieke people management rol is, neem je wel de technische eindverantwoordelijkheid over data engineering- en BI-projecten en fungeer je als inhoudelijke sparringpartner voor data-analisten, AI-profielen en stakeholders.&lt;br&gt;
+&lt;br&gt;
+In deze rol ontwerp, bouw en onderhoud je schaalbare data pipelines in een moderne cloud data omgeving. Je staat in voor de ingestie van data uit verschillende bronnen, het opzetten van efficiënte lakehouse-architecturen en het optimaliseren van bestaande oplossingen op vlak van performantie, schaalbaarheid en kost. Je werkt dagelijks hands-on met PySpark, Python en SQL en neemt onderbouwde technische beslissingen rond architectuur en data-oplossingen. Daarnaast ondersteun je bij datamodellering en BI- en dashboarding-oplossingen, en coach je data engineers en data-analisten inhoudelijk in hun verdere groei. Je volgt data-projecten op van A tot Z, met oog voor haalbaarheid, prioriteiten, risico’s en timing.&lt;br&gt;
+&lt;br&gt;
+JOUW PROFIEL:&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt 5 jaar ervaring als Data Engineer.&lt;/span&gt;&lt;/span&gt;
+	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt een sterke kennis van Fabric of PySpark met Python en SQL.&lt;/span&gt;&lt;/span&gt;
+	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt ervaring met Data Lakehouse architecture.&lt;/span&gt;&lt;/span&gt;
+	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt idealiter kennis van Data Governance en security.&lt;/span&gt;&lt;/span&gt;
+	&lt;li&gt;&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;Je hebt een coachende mindset en bent Nederlandstalig.&lt;/span&gt;&lt;/span&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;br&gt;
+&lt;span style="font-size: 11.0px;"&gt;&lt;span style="font-family: Arial , Helvetica , sans-serif;"&gt;UNIEK KARAKTER:&lt;br&gt;
+Je bouwt mee aan een schaalbaar en future-proof data platform met grote technische impact in een organisatie waar data en AI strategisch belangrijk zijn. Je werkt nauw samen met data, BI en innovatie en krijgt veel autonomie en vertrouwen binnen een mensgerichte cultuur waar authenticiteit, respect en samenwerking centraal staan. Er zijn geen vastgeroeste structuren, er is ruimte om het technisch juist en duurzaam te doen.&lt;br&gt;
+&lt;br&gt;
+Benieuwd naar meer? Stuur nu jouw CV naar Sander@cartiere.be en bel +32 3 343 94 95 voor meer informatie. Bekijk onze website www.cartiere.be voor meer vacatures.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+</content>
+    <link href="https://www.cartiere.be/jobs/teamlead-data-engineering/"/>
+    <category term="Data Engineering"/>
+    <published>2026-01-15T16:10:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.cartiere.be/jobs/vrijblijvend-gesprek-2/</id>
