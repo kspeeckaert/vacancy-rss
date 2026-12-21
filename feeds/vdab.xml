@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-21T11:44:45.833684+00:00</updated>
+  <updated>2026-12-21T20:55:45.055763+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -972,7 +972,7 @@
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
     <title>Web Developer .NET (POSGARD)</title>
-    <updated>2026-12-07T16:05:42+00:00</updated>
+    <updated>2026-12-21T19:41:25+00:00</updated>
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: POSGARD (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;POSGARD ondersteunt klanten bij het nog efficiënter runnen van de horecazaak en food shop. De food &amp;amp; beverages markten zijn in volle beweging. Nu zoeken wij nieuwe collega’s voor ons tof team in groei.&lt;/p&gt; 
 &lt;p&gt;&lt;strong&gt;POSGARD &lt;/strong&gt;zoekt 
 &lt;strong&gt;web developer&lt;/strong&gt; met +5 jaar ervaring in voornamelijk frontend 
