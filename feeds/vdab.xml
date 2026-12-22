@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-21T20:55:45.055763+00:00</updated>
+  <updated>2026-12-22T03:20:06.891452+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -957,6 +957,46 @@
     <published>2026-01-22T15:19:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/72889800</id>
+    <title>.NET Architect (OMETA)</title>
+    <updated>2026-12-17T16:14:08+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: OMETA (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Wommelgem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Bij Ometa werken we aan oplossingen die organisaties helpen grip te krijgen op complexe informatiestromen. Al meer dan twintig jaar verbinden we bedrijfskritische systemen en zorgen we ervoor dat data op het juiste moment, op de juiste plek beschikbaar is. Onze technologie vormt de stille kracht achter processen die dag in, dag uit moeten blijven draaien — ongeacht schaal of complexiteit. Om onze ambities waar te maken, zoeken we een 
+&lt;strong&gt;.&lt;/strong&gt;NET Architect die niet alleen technisch sterk is, maar ook richting geeft. Iemand die overzicht bewaart, vooruitdenkt en samen met het team bouwt aan een toekomstbestendig platform. In deze rol krijg je de ruimte om impact te maken op strategisch niveau en een sleutelrol te spelen in de verdere evolutie van ons Ometa Framework.&lt;/p&gt; 
+&lt;p&gt;Het Ometa Framework is geen standaard applicatie; het is een high-speed integratie-engine. Wij koppelen complexe ERP-systemen, portals en externe API’s via een volledig Event-Driven design. Jouw missie? Het Framework herbouwen tot een systeem dat moeiteloos miljoenen requests verwerkt met minimale latency. Of het nu gaat om het real-time pushen van data naar een portaal of het triggeren van kritieke service-orders in een ERP: jij zorgt dat de architectuur onverwoestbaar, veilig en extreem schaalbaar is.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Jouw verantwoordelijkheden:&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+&lt;li&gt;Architectural Vision: Ontwerpen en bewaken van de blauwdruk voor een multi-tenant systeem dat miljoenen events per seconde kan verwerken.&lt;/li&gt; 
+&lt;li&gt;Event-Driven Mastery: Optimaliseren van onze Kafka-implementatie voor maximale throughput, betrouwbaarheid en guaranteed delivery.&lt;/li&gt; 
+&lt;li&gt;Performance Engineering: Analyseren van performance traces tot op detailniveau en structureel elimineren van bottlenecks in de pipeline.&lt;/li&gt; 
+&lt;li&gt;Security by Design: Verankeren van secure coding-principes in de kern van het framework om data-integriteit en vertrouwelijkheid te waarborgen.&lt;/li&gt; 
+&lt;li&gt;Cloud-Native Orchestration: Inrichten en optimaliseren van Docker- en Kubernetes-omgevingen die elastisch meeschalen met pieken in dataverkeer.&lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;Jouw technisch profiel:&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+&lt;li&gt;Deep .NET Knowledge: Expert in .NET (Core), met diepgaande kennis van asynchrone patronen, threading en memory management.&lt;/li&gt; 
+&lt;li&gt;Message Broker Expert: Kafka kent voor jou geen geheimen: topics, partitions, consumer groups, idempotency en delivery semantics zijn dagelijkse kost.&lt;/li&gt; 
+&lt;li&gt;Kubernetes Architect: Ruime ervaring met auto-scaling, service meshes en container security binnen Kubernetes-landschappen.&lt;/li&gt; 
+&lt;li&gt;Security Expert: Sterke kennis van OWASP-principes, encryptie en veilige data-uitwisseling (OAuth 2.0, OpenID Connect).&lt;/li&gt; 
+&lt;li&gt;Theoretisch zwaargewicht: Concepten als Event Sourcing, CQRS en Backpressure kun je niet alleen uitleggen, maar ook pragmatisch en schaalbaar implementeren.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul type="disc"&gt; 
+&lt;li&gt;&lt;span&gt;Je beschikt over een bachelor- of masterdiploma in Informatica, Software Engineering of een vergelijkbare technische opleiding.&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt;&lt;span&gt;Je hebt minimaal 8 jaar ervaring in een senior software engineering-, lead developer- of architectrol binnen complexe .NET-omgevingen.&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt;&lt;span&gt;Aantoonbare ervaring met het ontwerpen van schaalbare, high-performance architecturen, bij voorkeur in event-driven of integratiegedreven landschappen.&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt;&lt;span&gt;Je communiceert helder en overtuigend in zowel Nederlands als Engels, met technische én niet-technische stakeholders.&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt;&lt;span&gt;Je hebt een proactieve, analytische en resultaatgerichte mindset en durft architecturale keuzes te maken en uit te dragen.&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt;&lt;span&gt;Je kunt zelfstandig werken, maar voelt je net zo verantwoordelijk binnen een multidisciplinair team en blijft scherp onder druk van deadlines.&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt;&lt;span&gt;Je bent bereid om op locatie te werken en beschikt over een geldig rijbewijs.&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
+&lt;li&gt;Een competitief salaris.&lt;/li&gt; 
+&lt;li&gt;Een uitgebreid voordelenpakket, inclusief een groene bedrijfswagen, laadpas, lunch- en ecocheques, ziektekostenverzekering en pensioenplannen.&lt;/li&gt; 
+&lt;li&gt;Een netto-onkostenvergoeding.&lt;/li&gt; 
+&lt;li&gt;Mogelijkheden voor professionele groei en carrièreontwikkeling.&lt;/li&gt; 
+&lt;li&gt;Een ondersteunende en samenwerkende werkomgeving met doorlopende training.&lt;/li&gt; 
+&lt;li&gt;Flexibele werktijden en de mogelijkheid om vanuit huis te werken.&lt;/li&gt; 
+&lt;li&gt;Sociale, bekwame en vaak humoristische collega's.&lt;/li&gt; 
+&lt;li&gt;Al onze software wordt in België gemaakt. Geloof in onze software, het verkoopt zichzelf.&lt;/li&gt; 
+&lt;li&gt;Gratis koffie en een modern kantoor met state-of-the-art apparatuur.&lt;/li&gt; &lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/72889800"/>
+    <published>2026-01-22T15:19:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/72975978</id>
     <title>AI Business Engineer (CRONOS)</title>
     <updated>2026-12-15T00:01:31+00:00</updated>
@@ -1087,38 +1127,6 @@
     <published>2026-05-22T13:07:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73775818</id>
-    <title>Implementation Engineer (IT1)</title>
-    <updated>2026-10-27T09:04:56+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: IT1 (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Baasrode&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Als implementation engineer onderhoudt je de ICT-infrastructuur van onze verschillende klanten binnen de commerciële (KMO) en openbare (steden en gemeenten) sector.&lt;/p&gt; 
-&lt;p&gt;Je doet dit ter plaatse en vanop afstand en kan terugvallen op een 6-koppig helpdeskteam, tal van collega (medior / senior / expert) system engineers én een duo presales &amp;amp; projectmanagers.&lt;/p&gt; 
-&lt;p&gt;Hoe ziet jouw dag eruit?&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Je staat in voor de implementatie, configuratie, optimalisatie en het beheer van Microsoft netwerkinfrastructuren.&lt;/li&gt; 
-&lt;li&gt;Je werkt samen met de account manager als bemiddelaar en vertrouwenspersoon, waarbij u gemeenschappelijk gestelde doelen tracht te bereiken.&lt;/li&gt; 
-&lt;li&gt;Je rapporteert rechtstreeks aan de Technical Teamleader.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Je genoot een hogere opleiding of gelijkgesteld door ervaring.&lt;/li&gt; 
-&lt;li&gt;Je beschikt over min. 3 jaar relevante ervaring in een Windows infrastructuuromgeving.&lt;/li&gt; 
-&lt;li&gt;Je beschikt over ervaring met netwerk- en security gerelateerde producten.&lt;/li&gt; 
-&lt;li&gt;Beschikken over een Microsoft certificaat is een pluspunt.&lt;/li&gt; 
-&lt;li&gt;Je bent bereid binnen de 12 maanden na aanwerving een in onderling overleg bepaald certificatietraject te doorlopen.&lt;/li&gt; 
-&lt;li&gt;Je bent zelfzeker en zelfstandig ingesteld.&lt;/li&gt; 
-&lt;li&gt;Je bent flexibel en bent niet op zoek naar een 9-5 job.&lt;/li&gt; 
-&lt;li&gt;Je bent bereid in een stand-by beurtrol systeem te fungeren.&lt;/li&gt; 
-&lt;li&gt;Je documenteert je projecten nauwkeurig.&lt;/li&gt; 
-&lt;li&gt;Talenkennis: Nederlands – Engels, (kennis van het Frans is een pluspunt).&lt;/li&gt; 
-&lt;li&gt;Je hebt een rijbewijs type B.&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Een boeiende job in een dynamisch en financieel gezond bedrijf in expansie met aangename en gedreven collega’s;&lt;/li&gt; 
-&lt;li&gt;Permanente upgrading van eigen vakkennis dmv zelfstudie, interne en externe opleidingen;&lt;/li&gt; 
-&lt;li&gt;Ruime doorgroeimogelijkheden: junior, medior, senior, expert;&lt;/li&gt; 
-&lt;li&gt;“IT1 Blueprint” trajecten om in beperkt team (sales, tech, project) te specialiseren in een specifiek oplossingsdomein (werkposten, cloudservices, networking,…);&lt;/li&gt; 
-&lt;li&gt;Een competitief salaris, in overeenstemming met je kennis, ervaring en certificaten aangevuld met extralegale voordelen en een bedrijfswagen;&lt;/li&gt; 
-&lt;li&gt;Je wordt door collega’s beloond, en kan ook zelf bonussen toekennen via het IT1 microbonussysteem;&lt;/li&gt; 
-&lt;li&gt;Deelname in het groepsbonussyteem op basis van behaalde bedrijfsresultaten.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73775818"/>
-    <published>2026-05-22T13:07:55+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73908884</id>
     <title>Senior .NET Developer (Kingfisher Recruitment)</title>
     <updated>2026-11-02T11:08:27+00:00</updated>
@@ -1133,6 +1141,14 @@
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je neemt een sleutelrol op binnen complexe softwareprojecten en digitale platformen. Je combineert hands-on development met technische leadership en begeleidt teams bij het bouwen van schaalbare, performante en toekomstgerichte .NET-oplossingen.&lt;br&gt;Je denkt actief mee over softwarearchitectuur, technische keuzes en codekwaliteit en fungeert als inhoudelijke sparringpartner voor developers, analisten en stakeholders. Daarbij help je technische uitdagingen te vertalen naar pragmatische oplossingen en bewaak je de technische richting van projecten.&lt;br&gt;Naast je eigen ontwikkeling speel je ook een belangrijke rol in het coachen van collega's, het stimuleren van kennisdeling en het verder uitbouwen van engineering best practices. Je krijgt hierbij veel autonomie en vertrouwen om verbeteringen door te voeren en impact te maken op zowel de technische werking als de eindoplossing.&lt;br&gt;Je werkt in een omgeving waar moderne technologieën, cloudplatformen, AI-tools en software craftsmanship centraal staan.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Master in IT&lt;/li&gt;&lt;li&gt;Sterke professionele ervaring binnen .NET&lt;/li&gt;&lt;li&gt;Sterke kennis van moderne softwarearchitectuur, design patterns en best practices&lt;/li&gt;&lt;li&gt;Kennis van front-end frameworks in JavaScript/TypeScript is een plus&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en voelt je comfortabel in overleg met zowel technische als niet-technische stakeholders&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Een jonge Belgische softwarebouwer, opgericht door ervaren software engineers, bouwt hoogwaardige digitale platformen en bedrijfskritische applicaties voor uiteenlopende klanten. In tegenstelling tot klassieke consultancybedrijven ligt de focus hier niet op zoveel mogelijk mensen plaatsen, maar op het leveren van technische kwaliteit, duurzame oplossingen en sterke engineering teams.&lt;br&gt;De organisatie werd opgericht vanuit de overtuiging dat goede software ontstaat wanneer getalenteerde engineers de ruimte krijgen om hun vak uit te oefenen, van elkaar te leren en technische uitdagingen inhoudelijk aan te pakken. Kennisdeling, innovatie, vakmanschap en persoonlijke groei vormen dan ook de fundamenten van hun cultuur.&lt;br&gt;Door hun sterke groei breiden ze hun team vandaag uit.&lt;br/&gt;&lt;br/&gt;Je komt terecht in een organisatie die volledig gebouwd werd door engineers, voor engineers. Technische kwaliteit staat centraal en je krijgt de ruimte om jezelf verder te ontwikkelen in een omgeving waar kennisdeling en ondernemerschap dagelijks worden gestimuleerd.&lt;br&gt;Daarnaast mag je rekenen op:&lt;br&gt;&lt;ul&gt;&lt;li&gt;aantrekkelijk brutoloon met jaarlijkse groeiperspectieven&lt;/li&gt;&lt;li&gt;bedrijfswagen met tankkaart of laadkaart&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;internetvergoeding&lt;/li&gt;&lt;li&gt;laptop&lt;/li&gt;&lt;li&gt;cafetariaplan&lt;/li&gt;&lt;li&gt;uitgebreid opleidings- en mentorprogramma&lt;/li&gt;&lt;li&gt;technische communities en kennisdelingssessies&lt;/li&gt;&lt;li&gt;regelmatige teamactiviteiten en events&lt;/li&gt;&lt;li&gt;véél thuiswerkmogelijkheden&lt;/li&gt;&lt;li&gt;uitdagende projecten met moderne technologieën en AI-tools&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/73909068"/>
     <published>2026-06-10T16:43:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73945109</id>
+    <title>Team Lead .NET (Kingfisher Recruitment)</title>
+    <updated>2026-11-23T14:32:33+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je neemt een sleutelrol op binnen complexe softwareprojecten en digitale platformen. Je combineert hands-on development met technische leadership en begeleidt teams bij het bouwen van schaalbare, performante en toekomstgerichte .NET-oplossingen.&lt;br&gt;Je denkt actief mee over softwarearchitectuur, technische keuzes en codekwaliteit en fungeert als inhoudelijke sparringpartner voor developers, analisten en stakeholders. Daarbij help je technische uitdagingen te vertalen naar pragmatische oplossingen en bewaak je de technische richting van projecten.&lt;br&gt;Naast je eigen ontwikkeling speel je ook een belangrijke rol in het coachen van collega's, het stimuleren van kennisdeling en het verder uitbouwen van engineering best practices. Je krijgt hierbij veel autonomie en vertrouwen om verbeteringen door te voeren en impact te maken op zowel de technische werking als de eindoplossing.&lt;br&gt;Je werkt in een omgeving waar moderne technologieën, cloudplatformen, AI-tools en software craftsmanship centraal staan.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Master in IT&lt;/li&gt;&lt;li&gt;Sterke professionele ervaring binnen .NET&lt;/li&gt;&lt;li&gt;Sterke kennis van moderne softwarearchitectuur, design patterns en best practices&lt;/li&gt;&lt;li&gt;Kennis van front-end frameworks in JavaScript/TypeScript is een plus&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en voelt je comfortabel in overleg met zowel technische als niet-technische stakeholders&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Een jonge Belgische softwarebouwer, opgericht door ervaren software engineers, bouwt hoogwaardige digitale platformen en bedrijfskritische applicaties voor uiteenlopende klanten. In tegenstelling tot klassieke consultancybedrijven ligt de focus hier niet op zoveel mogelijk mensen plaatsen, maar op het leveren van technische kwaliteit, duurzame oplossingen en sterke engineering teams.&lt;br&gt;De organisatie werd opgericht vanuit de overtuiging dat goede software ontstaat wanneer getalenteerde engineers de ruimte krijgen om hun vak uit te oefenen, van elkaar te leren en technische uitdagingen inhoudelijk aan te pakken. Kennisdeling, innovatie, vakmanschap en persoonlijke groei vormen dan ook de fundamenten van hun cultuur.&lt;br&gt;Door hun sterke groei breiden ze hun team vandaag uit.&lt;br/&gt;&lt;br/&gt;Je komt terecht in een organisatie die volledig gebouwd werd door engineers, voor engineers. Technische kwaliteit staat centraal en je krijgt de ruimte om jezelf verder te ontwikkelen in een omgeving waar kennisdeling en ondernemerschap dagelijks worden gestimuleerd.&lt;br&gt;Daarnaast mag je rekenen op:&lt;br&gt;&lt;ul&gt;&lt;li&gt;aantrekkelijk brutoloon met jaarlijkse groeiperspectieven&lt;/li&gt;&lt;li&gt;bedrijfswagen met tankkaart of laadkaart&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;internetvergoeding&lt;/li&gt;&lt;li&gt;laptop&lt;/li&gt;&lt;li&gt;cafetariaplan&lt;/li&gt;&lt;li&gt;uitgebreid opleidings- en mentorprogramma&lt;/li&gt;&lt;li&gt;technische communities en kennisdelingssessies&lt;/li&gt;&lt;li&gt;regelmatige teamactiviteiten en events&lt;/li&gt;&lt;li&gt;véél thuiswerkmogelijkheden&lt;/li&gt;&lt;li&gt;uitdagende projecten met moderne technologieën en AI-tools&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73945109"/>
+    <published>2026-06-15T14:03:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73945109</id>
@@ -1351,46 +1367,6 @@
     <published>2026-09-09T15:08:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74663232</id>
-    <title>Ingénieur Réseau | Routing &amp; Switching (Sander)</title>
-    <updated>2026-09-22T08:28:13+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sander (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Schaarbeek&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;span&gt;Un rôle technique et dynamique où vous prenez en main le réseau de l’entreprise de A à Z, dans un environnement exigeant et en constante évolution.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Notre partenaire, une&lt;strong&gt;organisation internationale active dans le secteur digital&lt;/strong&gt;, recherche un Network Engineer pour renforcer son équipe IT.&lt;/p&gt;&lt;p&gt;Vous rejoindrez un environnement où le réseau joue un rôle central dans la disponibilité, la performance et la sécurité des services. L’objectif ? Un profil capable de prendre en charge le&lt;strong&gt;network de manière globale&lt;/strong&gt;, de l’administration quotidienne aux projets d’évolution et d’amélioration de l’infrastructure.&lt;/p&gt;Network Engineer - Taches et Responsabilités&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Gérer l’infrastructure réseau de A à Z&lt;/strong&gt;: routers, switches, firewalls, load balancers et services associés.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Concevoir et faire évoluer&lt;/strong&gt;l’architecture réseau afin de garantir performance, disponibilité et résilience.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Monitorer et résoudre&lt;/strong&gt;les incidents réseau, en réalisant des analyses approfondies et du root-cause analysis.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sécuriser l’environnement&lt;/strong&gt;via la gestion des firewalls, VPN, segmentation réseau et bonnes pratiques de sécurité.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Participer aux projets techniques&lt;/strong&gt;: upgrades, migrations, nouvelles technologies et amélioration continue.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Collaborer avec les équipes IT et partenaires externes&lt;/strong&gt;, tout en assurant une documentation technique claire et à jour.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Network Engineer - Le Profil&lt;ul&gt;&lt;li&gt;&lt;strong&gt;3+ ans d’expérience&lt;/strong&gt;en Network Engineering dans un environnement professionnel structuré.&lt;/li&gt;&lt;li&gt;Solides compétences en&lt;strong&gt;routing, switching, network architecture&lt;/strong&gt;et administration réseau.&lt;/li&gt;&lt;li&gt;Bonne maîtrise de&lt;strong&gt;TCP/IP, DNS, IPv4/IPv6, BGP et OSPF&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Expérience avec les&lt;strong&gt;firewalls, VPN, load balancing&lt;/strong&gt;et environnements haute disponibilité.&lt;/li&gt;&lt;li&gt;Esprit&lt;strong&gt;analytique et orienté résolution de problèmes&lt;/strong&gt;, capable d’intervenir efficacement sur des incidents complexes.&lt;/li&gt;&lt;li&gt;Une certification&lt;strong&gt;CCNA/CCNP, JNCIS/JNCIP ou équivalente&lt;/strong&gt;constitue un réel atout.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Network Engineer - L'Offre&lt;ul&gt;&lt;li&gt;Un rôle&lt;strong&gt;technique et polyvalent&lt;/strong&gt;avec une vraie ownership sur l’infrastructure réseau.&lt;/li&gt;&lt;li&gt;Un environnement international avec des&lt;strong&gt;projets techniques variés&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Une organisation offrant un&lt;strong&gt;mode de travail hybride&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;L’opportunité de travailler sur des infrastructures critiques et de&lt;strong&gt;faire évoluer l’environnement existant&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Une équipe IT structurée avec une&lt;strong&gt;forte collaboration entre les différents domaines techniques&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Un package salarial compétitif accompagné de&lt;strong&gt;benefits extralégaux&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;Avantages&lt;ul&gt;&lt;li&gt;Voiture de société&lt;/li&gt;&lt;li&gt;Chèques-repas&lt;/li&gt;&lt;li&gt;Carte essence&lt;/li&gt;&lt;li&gt;Budget mobilité&lt;/li&gt;&lt;li&gt;Formations internes &amp;amp; externes&lt;/li&gt;&lt;li&gt;Téléphone de fonction et abonnement&lt;/li&gt;&lt;li&gt;Frais net&lt;/li&gt;&lt;li&gt;Primes de fin d'année&lt;/li&gt;&lt;li&gt;Assurance groupe&lt;/li&gt;&lt;li&gt;Assurance hospitalisation&lt;/li&gt;&lt;li&gt;Télétravail possible&lt;/li&gt;&lt;li&gt;2 jours de télétravail&lt;/li&gt;&lt;li&gt;Team-building &amp;amp; incentives&lt;/li&gt;&lt;li&gt;Horaires flexibles&lt;/li&gt;&lt;li&gt;Vacances flexibles&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74663232"/>
-    <published>2026-09-22T08:28:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74663229</id>
-    <title>Network Engineer | International Environment  (Sander)</title>
-    <updated>2026-09-22T08:27:01+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sander (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Zaventem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;span&gt;Join an international organisation as a Network Engineer and bring your expertise to a structured IT team where your technical input truly matters.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Our partner is an&lt;strong&gt;international organisation operating in the digital sector&lt;/strong&gt;, currently looking for an experienced Network Engineer to strengthen its IT team. &lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;You will join a&lt;strong&gt;structured and collaborative technical environment&lt;/strong&gt;where networking is a key component of the organisation's operations. They are looking for someone who can bring strong technical expertise, challenge existing solutions and contribute real value to the evolution of the network infrastructure.&lt;/p&gt;Network Engineer - Role &amp;amp; Responsibilities&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Manage and maintain the network infrastructure&lt;/strong&gt;, including routers, switches, firewalls and load balancers.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Design and improve network architecture&lt;/strong&gt;, with a focus on availability, performance and resilience.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Monitor and troubleshoot&lt;/strong&gt;complex network issues, analysing logs, metrics and root causes.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Implement network security measures&lt;/strong&gt;, including firewall management, VPNs and network segmentation.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contribute to technical projects&lt;/strong&gt;such as upgrades, migrations and the implementation of new technologies.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Work closely with IT teams and external partners&lt;/strong&gt;, sharing your expertise and maintaining accurate technical documentation.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Network Engineer - The Match&lt;ul&gt;&lt;li&gt;&lt;strong&gt;5+ years of experience&lt;/strong&gt;in Network Engineering within a structured IT environment.&lt;/li&gt;&lt;li&gt;Strong expertise in&lt;strong&gt;routing, switching, network administration and network design&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Good knowledge of&lt;strong&gt;TCP/IP, DNS, IPv4/IPv6, BGP and OSPF&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Hands-on experience with&lt;strong&gt;firewalls, VPNs, load balancing and high-availability environments&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;A&lt;strong&gt;problem-solving mindset&lt;/strong&gt;, with the ability to investigate and resolve complex technical issues independently.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CCNA/CCNP, JNCIS/JNCIP or equivalent certifications&lt;/strong&gt;are a strong plus.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Network Engineer - Offer &amp;amp; Advantages&lt;ul&gt;&lt;li&gt;Join an&lt;strong&gt;international organisation&lt;/strong&gt;with a stable and structured IT environment.&lt;/li&gt;&lt;li&gt;Become part of a&lt;strong&gt;skilled technical team&lt;/strong&gt;where your expertise can have a tangible impact.&lt;/li&gt;&lt;li&gt;A role offering&lt;strong&gt;technical ownership and autonomy&lt;/strong&gt;across the network environment.&lt;/li&gt;&lt;li&gt;Exposure to&lt;strong&gt;challenging infrastructure projects&lt;/strong&gt;and continuous improvement initiatives.&lt;/li&gt;&lt;li&gt;A&lt;strong&gt;hybrid working model&lt;/strong&gt;offering flexibility.&lt;/li&gt;&lt;li&gt;A competitive salary package with&lt;strong&gt;attractive extra-legal benefits&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;Benefits&lt;ul&gt;&lt;li&gt;Company Car&lt;/li&gt;&lt;li&gt;Meal Vouchers&lt;/li&gt;&lt;li&gt;Fuel Card&lt;/li&gt;&lt;li&gt;Mobility Budget&lt;/li&gt;&lt;li&gt;Internal &amp;amp; External trainings&lt;/li&gt;&lt;li&gt;Company phone &amp;amp; subscription&lt;/li&gt;&lt;li&gt;Net Expenses&lt;/li&gt;&lt;li&gt;Group Insurance&lt;/li&gt;&lt;li&gt;Health Insurance&lt;/li&gt;&lt;li&gt;Beneficiary Bonus&lt;/li&gt;&lt;li&gt;2 days remote&lt;/li&gt;&lt;li&gt;Team-building &amp;amp; incentives&lt;/li&gt;&lt;li&gt;32 days off&lt;/li&gt;&lt;li&gt;Flexible working hours&lt;/li&gt;&lt;li&gt;Parking&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74663229"/>
-    <published>2026-09-22T08:27:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74670153</id>
-    <title>FullStack Software Engineer (.NET) (LGA IT)</title>
-    <updated>2026-09-22T19:02:33+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: LGA IT (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Aartselaar&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Jouw impact en verantwoordelijkheden&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;Als de interne development pionier draag je de end-to-end verantwoordelijkheid over de technische uitwerking van complexe projecten.&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Volledige vrijheid in ontwikkeling: Je bouwt zelfstandig nieuwe features over de volledige stack, van een robuuste back-end tot een strakke, gebruiksvriendelijke Angular front-end.&lt;/li&gt;&lt;li&gt;Architectuur &amp;amp; Integratie: Je ontwerpt de architectuur voor nieuwe applicaties en bouwt slimme integraties tussen diverse bedrijfskritische systemen (via messaging/service bus).&lt;/li&gt;&lt;li&gt;AI-gedreven werken: Je pioniert met effici&amp;euml;ntie door AI-tools (zoals GitHub Copilot, Claude Code of Cursor) actief in je workflow te integreren, zonder je kritische blik te verliezen.&lt;/li&gt;&lt;li&gt;Engineering Excellence: Je zorgt voor een feilloze deployment en schone code door strikte toepassing van CI/CD, unit testing en containerisatie.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Jouw Tech Stack:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Back-end: C# / .NET 8 en .NET 10, ASP.NET Core (Web APIs, DI, async/await).&lt;/li&gt;&lt;li&gt;Front-end: Angular (recente versie met TypeScript, RxJS) en DevExtreme component library.&lt;/li&gt;&lt;li&gt;Databases &amp;amp; Messaging: MySQL (EF Core), RabbitMQ (MassTransit) / Azure Service Bus.&lt;/li&gt;&lt;li&gt;Cloud &amp;amp; DevOps: Azure Kubernetes Service (AKS), Docker, Git, Application Insights.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;
-     &lt;p&gt;&lt;strong&gt;Wat verwachten we van jou?&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Je hebt minstens 5 jaar hands-on ervaring als Full-Stack .NET Developer.&lt;/li&gt;&lt;li&gt;Je hebt minimaal 2 jaar bewezen ervaring met het dragen van de eindverantwoordelijkheid over de technische uitwerking (van analyse tot live-gang).&lt;/li&gt;&lt;li&gt;Je snapt de principes van asynchrone communicatie en microservices (pub/sub, retry, idempotency).&lt;/li&gt;&lt;li&gt;Je bent nieuwsgierig, innovatief en hebt een uitgesproken pragmatische mindset richting nieuwe technologie&amp;euml;n en AI.&lt;/li&gt;&lt;li&gt;Je communiceert vlot en helder in het Nederlands.&lt;/li&gt;&lt;/ul&gt;
-      &lt;h3&gt;Aanbod&lt;/h3&gt;
-       &lt;p&gt;&lt;strong&gt;Wat bieden wij jou?&lt;/strong&gt;&lt;br /&gt;Je komt terecht in een omgeving waar eigenaarschap, innovatie en een familiale sfeer hand in hand gaan. Fouten maken mag, stilstaan niet.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Aantrekkelijk salaris: Een bruto maandloon tussen &amp;euro;3.500 en &amp;euro;4.500, afgestemd op jouw technische bagage.&lt;/li&gt;
-&lt;li&gt;Mobiliteit: Een representatieve bedrijfswagen met tank/laadkaart. Na 6 maanden krijg je ook de mogelijkheid tot fietsleasing.&lt;/li&gt;
-&lt;li&gt;Work-Life Balance: Glijdende werkuren en maar liefst 32 vakantiedagen (20 wettelijk + 12 ADV) geven je de ultieme vrijheid.&lt;/li&gt;
-&lt;li&gt;Uitgebreid voordelenpakket: Maaltijdcheques (&amp;euro;10/dag), ecocheques (&amp;euro;250/jaar), een groepsverzekering en een uitgebreide hospitalisatieverzekering (met mogelijkheid tot gezinsaansluiting).&lt;/li&gt;
-&lt;li&gt;Opleiding &amp;amp; Groei: Een onbeperkt draagvlak om bij te leren. Heb je een specifieke externe opleiding of certificering nodig? Dan wordt dit gefaciliteerd.&lt;/li&gt;
-&lt;li&gt;Top sfeer: Een warme bedrijfscultuur met 'Happy Fridays', toffe teambuildings en legendarische personeelsfeesten.&lt;/li&gt;
-&lt;/ul&gt;
-      </content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74670153"/>
-    <published>2026-09-22T19:02:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74672672</id>
     <title>Product Owner (Sander)</title>
     <updated>2026-09-23T09:04:27+00:00</updated>
@@ -1436,6 +1412,14 @@
     <published>2026-09-29T08:47:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/74712204</id>
+    <title>Network Architect | Juniper &amp; Fortinet (Sander)</title>
+    <updated>2026-09-29T08:47:04+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Sander (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Evere&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;span&gt;A hands-on Network Architect role where Juniper and Fortinet meet complex, business-critical infrastructure.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Our partner is an&lt;strong&gt;international technology organisation&lt;/strong&gt;operating critical digital infrastructure. As part of the continued development of their infrastructure environment, they are looking for a&lt;strong&gt;Network Architect&lt;/strong&gt;to join a highly skilled and collaborative technical team.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;This is not a purely conceptual architecture role. You will move between&lt;strong&gt;architecture, design, implementation and production support&lt;/strong&gt;, working with modern networking technologies and having a direct impact on the resilience and evolution of the infrastructure.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Your playground? Juniper, Fortinet, BGP, DNS, security and distributed infrastructure.&lt;/strong&gt;&lt;/p&gt;Network Architect - The Role&lt;ul&gt;&lt;li&gt;Design and evolve&lt;strong&gt;network architectures&lt;/strong&gt;across complex and distributed production environments, from high-level concepts to low-level technical designs.&lt;/li&gt;&lt;li&gt;Work hands-on with&lt;strong&gt;Juniper networking and Fortinet security technologies&lt;/strong&gt;, including routing, switching, firewalls and network segmentation.&lt;/li&gt;&lt;li&gt;Contribute to&lt;strong&gt;BGP, DNS/DNSSEC, high-availability and distributed infrastructure&lt;/strong&gt;, with a strong focus on resilience and security.&lt;/li&gt;&lt;li&gt;Drive improvements around&lt;strong&gt;automation, monitoring and observability&lt;/strong&gt;, using technologies such as Ansible, Terraform, Python, Prometheus or Grafana.&lt;/li&gt;&lt;li&gt;Collaborate with&lt;strong&gt;Infrastructure, Security, Architecture and Software Engineering&lt;/strong&gt;teams, while challenging and validating technical solutions delivered by external partners.&lt;/li&gt;&lt;li&gt;Maintain&lt;strong&gt;architecture documentation, diagrams and technical standards&lt;/strong&gt;, while supporting troubleshooting, lifecycle management and production environments.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;Network Architect - The Profile&lt;ul&gt;&lt;li&gt;&lt;strong&gt;7+ years of experience&lt;/strong&gt;in network, infrastructure or systems engineering, with strong exposure to critical production environments.&lt;/li&gt;&lt;li&gt;Strong expertise in&lt;strong&gt;networking&lt;/strong&gt;, including TCP/IP, routing, switching and protocols such as BGP and OSPF.&lt;/li&gt;&lt;li&gt;Solid hands-on experience with&lt;strong&gt;Juniper and Fortinet&lt;/strong&gt;— this is a key part of the role.&lt;/li&gt;&lt;li&gt;Good understanding of&lt;strong&gt;Linux, DNS/DNSSEC, firewalls and high-availability/distributed infrastructure&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Exposure to&lt;strong&gt;virtualisation, containers, private cloud or Infrastructure as Code&lt;/strong&gt;(VMware, Kubernetes, Docker, Ansible, Terraform, etc.) is a strong plus.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Analytical, pragmatic and hands-on mindset&lt;/strong&gt;, with the ability to move from architecture and design to implementation and production troubleshooting. Fluent English is required.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Network Architect - The Offer&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Technical impact:&lt;/strong&gt;work on complex, business-critical infrastructure in an international environment.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Juniper &amp;amp; Fortinet:&lt;/strong&gt;an opportunity to work hands-on with technologies that are at the heart of the role.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Career development:&lt;/strong&gt;access to training and opportunities to deepen your technical expertise.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Competitive package:&lt;/strong&gt;attractive salary combined with&lt;strong&gt;company car, meal vouchers and comprehensive insurance&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Work-life balance:&lt;/strong&gt;hybrid working model and additional holidays.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Expert environment:&lt;/strong&gt;join a&lt;strong&gt;small, highly skilled technical team&lt;/strong&gt;where your ideas, expertise and ownership genuinely matter.&lt;/li&gt;&lt;/ul&gt;Benefits&lt;ul&gt;&lt;li&gt;Company Car&lt;/li&gt;&lt;li&gt;Meal Vouchers&lt;/li&gt;&lt;li&gt;Fuel Card&lt;/li&gt;&lt;li&gt;Mobility Budget&lt;/li&gt;&lt;li&gt;Net Expenses&lt;/li&gt;&lt;li&gt;Company phone &amp;amp; subscription&lt;/li&gt;&lt;li&gt;Internal &amp;amp; External trainings&lt;/li&gt;&lt;li&gt;Health Insurance&lt;/li&gt;&lt;li&gt;Group Insurance&lt;/li&gt;&lt;li&gt;End-of-year bonuses&lt;/li&gt;&lt;li&gt;Team-building &amp;amp; incentives&lt;/li&gt;&lt;li&gt;Remote possible&lt;/li&gt;&lt;li&gt;2 days remote&lt;/li&gt;&lt;li&gt;Flexible holidays&lt;/li&gt;&lt;li&gt;32 days off&lt;/li&gt;&lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74712204"/>
+    <published>2026-09-29T08:47:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74793148</id>
     <title>C# / DevOps Engineer (Kingfisher IT)</title>
     <updated>2026-11-25T10:01:17+00:00</updated>
@@ -1450,14 +1434,6 @@
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Sint-Niklaas&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;In deze functie werk je mee aan in-house software binnen een moderne.NET-omgeving. Je ontwikkelt nieuwe functionaliteiten en bouwt verder aan API’s, integraties en backendcomponenten die rechtstreeks verbonden zijn met logistieke en operationele processen. Je denkt actief mee over architectuur, performantie, betrouwbaarheid en de kwaliteit van de code, en je pakt technische uitdagingen zelfstandig vast. Daarbij stem je regelmatig af met andere developers, analysts en testers zodat oplossingen goed aansluiten bij de bredere werking. Je bent iemand die niet enkel uitvoert wat op een ticket staat, maar ook zelf analyseert waar het probleem zit, oplossingsrichtingen formuleert en opvolgt tot de functionaliteit correct en kwalitatief in productie staat.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Masterdiploma in IT&lt;/li&gt;&lt;li&gt;Sterke ervaring in .NET&lt;/li&gt;&lt;li&gt;Kennis van Kubernetes &amp;amp; Docker&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze sterke en groeiende Belgische organisatie bouwt hun eigen software waarmee complexe bedrijfsprocessen slimmer, efficiënter en beter geïntegreerd kunnen verlopen, voor hen én hun klanten.&lt;br&gt;De software wordt volledig intern ontwikkeld en bevindt zich in een belangrijke groeifase. De eerste externe klanten zullen het platform steeds intensiever gaan gebruiken, waardoor softwarekwaliteit, betrouwbaarheid en een sterke gebruikerservaring cruciaal worden.&lt;br&gt;Om die verdere groei te ondersteunen zoeken ze een .NET ontwikkelaar die volledig in-house werkt en bouwt aan nieuwe functionaliteiten.&lt;br/&gt;&lt;br/&gt;&lt;p&gt;Je mag rekenen op een mooi loonpakket:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;competitief brutoloon afgestemd op je ervaring&lt;/li&gt;&lt;li&gt;bedrijfswagen + laadkaart&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;uitgebreide groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;cafetariaplan&lt;/li&gt;&lt;li&gt;32 vakantiedagen&lt;/li&gt;&lt;li&gt;ruimte voor opleidingen en relevante certificeringen&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;/p&gt;&lt;p&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74791257"/>
     <published>2026-10-08T11:26:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74792860</id>
-    <title>C# / DevOps Engineer (Kingfisher Recruitment)</title>
-    <updated>2026-11-25T09:58:09+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Sint-Niklaas&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je staat in voor de verdere ontwikkeling en optimalisatie van hun softwaresysteem in C#/.NET. Je ontwikkelt nieuwe functionaliteiten, verbetert bestaande componenten en bewaakt de kwaliteit, performantie en onderhoudbaarheid van de applicatie.&lt;br&gt;Daarnaast werkt de medewerker mee aan de DevOps-werking, met focus op Docker, CI/CD en het automatiseren. Je helpt bij het beheren en verbeteren van de ontwikkel- en productieomgevingen en draagt bij aan een stabiele en efficiënte software.&lt;br&gt;Je analyseert technische problemen, implementeert duurzame oplossingen en werkt nauw samen met het IT team.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je beschikt minstens over een bachelordiploma&lt;/li&gt;&lt;li&gt;Meer dan 3 jaar relevante ervaring&lt;/li&gt;&lt;li&gt;Kennis van development in C# / .NET&lt;/li&gt;&lt;li&gt;Kennis van CI/CD, Docker,...&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk&lt;/li&gt;&lt;li&gt;Je spreekt vlot Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze Belgische onderneming is een jong en dynamisch bedrijf gevestigd in regio Sint-Niklaas. Ze zijn gespecialiseerd in het ontwerpen, bouwen en onderhouden van geautomatiseerde systemen voor kleine tot middelgrote bedrijven, zowel in binnen als in het buitenland.&amp;#160;&lt;br&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Zeer competitief salaris&lt;/li&gt;&lt;li&gt;Stevige nettovergoeding&lt;/li&gt;&lt;li&gt;Elektrische bedrijfswagen met laadpas&lt;/li&gt;&lt;li&gt;Groeps- &amp;amp; hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;32 vakantiedagen&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Thuiswerk&lt;/li&gt;&lt;li&gt;Doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74792860"/>
-    <published>2026-10-08T13:46:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74792860</id>
@@ -1662,146 +1638,6 @@
     <published>2026-10-20T09:11:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74875628</id>
-    <title>Full Stack .NET Developer (Madison Recruitment)</title>
-    <updated>2026-10-20T09:11:19+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Madison Recruitment (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Voor onze klant binnen de &lt;strong&gt;financiële sector &lt;/strong&gt;ben ik op zoek naar een Full Stack .NET Developer. Deze organisatie is niet blind voor de huidige digitale stroomversnelling van onze wereld en investeert dan ook al jaren fors in de nieuwste technologieën, wat zich consequent vertaalt in de kwaliteit van haar dienstverlening.&lt;/span&gt;&lt;/p&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Je zal&amp;nbsp;&lt;strong&gt;meewerken aan de verdere digitalisering van de ondersteunende afdelingen binnen de organisatie&lt;/strong&gt;. Je&amp;nbsp;&lt;strong&gt;ontwerpt, bouwt en onderhoudt applicaties die bedrijfsprocessen over verschillende afdelingen heen ondersteunen&lt;/strong&gt;. Daarbij werk je nauw samen met analisten van de aanvragende domeinen om de requirements goed te begrijpen en te vertalen naar kwalitatieve technische oplossingen. Samen met de Domain en Platform Architects zorg je ervoor dat je ontwikkelingen aansluiten bij het bredere applicatie- en technologielandschap.&lt;/span&gt;&lt;/p&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Je bent betrokken bij de&amp;nbsp;&lt;strong&gt;volledige software lifecycle&lt;/strong&gt;: van&amp;nbsp;&lt;strong&gt;solution design en implementatie tot deployment, monitoring en continue verbetering&lt;/strong&gt;. Daarbij ligt de focus op het ontwikkelen van herbruikbare oplossingen die meerdere afdelingen ten goede komen. Je krijgt de ruimte om actief mee te denken over technische verbeteringen en applicaties die een concrete meerwaarde bieden voor de business.&lt;/span&gt;&lt;/p&gt;&lt;p dir="ltr"&gt;&lt;span&gt;Daarbij combineer je je kennis van&amp;nbsp;&lt;strong&gt;.NET, C# en Angular&lt;/strong&gt; met moderne ontwikkelmethodes, waaronder&amp;nbsp;&lt;strong&gt;AI-assisted development&lt;/strong&gt; en tools zoals&amp;nbsp;&lt;strong&gt;GitHub Copilot&lt;/strong&gt;. Zo draag je bij aan kwalitatieve en efficiënte softwareontwikkeling binnen een hoogtechnologische omgeving.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;Profiel&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je behaalde een relevant&amp;nbsp;&lt;strong&gt;bachelor- of masterdiploma&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je hebt minstens 5 jaar relevante&amp;nbsp;&lt;strong&gt;ervaring als Full Stack .NET/Angular Developer&amp;nbsp;&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je combineert een analytische mindset met een hands-on aanpak en vertaalt requirements vlot naar technische oplossingen&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je werkt graag samen met analisten, architecten en andere developers om applicaties te ontwikkelen die verschillende bedrijfsprocessen ondersteunen&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;&lt;strong&gt;Tech: .NET, C#, Angular en TypeScript&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Je staat open voor &lt;strong&gt;AI-assisted development&lt;/strong&gt; en hebt ervaring met tools zoals &lt;strong&gt;GitHub Copilot&lt;/strong&gt; om je ontwikkelproces efficiënter te maken.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;Aanbod&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Competitief loon, aangevuld met extralegale voordelen (&lt;strong&gt;bedrijfswagen of mobiliteitsbudget&lt;/strong&gt;, nettovergoeding, hospitalisatieverzekering voor jou en je gezin, groepsverzekering, ecocheques...)&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Aantrekkelijk aandelenoptieplan&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Prachtig hoofdkantoor met&amp;nbsp;&lt;strong&gt;bedrijfsrestaurant&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li dir="ltr"&gt;&lt;span&gt;Zeer weinig verloop en een stabiele werkomgeving&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p dir="ltr"&gt;&amp;nbsp;&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74875628"/>
-    <published>2026-10-20T09:11:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74891085</id>
-    <title>Kwery - Functioneel Analist (ictjob.be)</title>
-    <updated>2026-11-22T01:17:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: ictjob.be (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Diegem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;ul&gt;
-
-&lt;li&gt;
-Je brengt functionele behoeften in kaart en vertaalt deze naar duidelijke requirements, user stories en praktische oplossingen.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je analyseert bestaande bedrijfsprocessen en applicaties en onderzoekt hoe deze efficiënter en gebruiksvriendelijker kunnen worden ingericht.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je werkt mee aan diverse IT-projecten, zoals de ontwikkeling van webapplicaties, CRM-oplossingen en de optimalisatie van interne systemen.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je stemt regelmatig af met business stakeholders, IT-collega's en externe partners om ervoor te zorgen dat oplossingen aansluiten bij de noden van de organisatie.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je ondersteunt het volledige traject van analyse en functionele testing tot implementatie, waarbij je de kwaliteit en goede werking van nieuwe toepassingen bewaakt.&lt;br /&gt;
-&lt;br /&gt;
-
-&lt;/li&gt;
-
-&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;
-
-Voor een stabiele en toekomstgerichte organisatie in de regio Diegem zoeken we een Functional Analyst die graag meedenkt over slimme digitale oplossingen. Je komt terecht in een omgeving waar technologie, innovatie en duurzaamheid samenkomen en waar volop wordt geïnvesteerd in de verdere digitalisering van de organisatie.&lt;br /&gt;
-
-Je krijgt de kans om betrokken te zijn bij uiteenlopende IT-projecten binnen verschillende afdelingen, van marketing en Finance tot HR. Geen eenzijdige functie dus, maar een veelzijdige uitdaging waarin je nauw samenwerkt met collega's uit de business en IT. Dankzij de informele werksfeer, korte communicatielijnen en ruimte voor eigen initiatief kan je hier echt jouw stempel drukken.&lt;p&gt;&lt;strong&gt;Wat verwachten zij van jou?&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-
-&lt;li&gt;
-Een bachelordiploma en minstens 5 jaar ervaring als Functioneel Analist of Business Analist.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Ervaring met functionele analysemethodologieën, zoals BPMN, UML en Agile/Scrum. Kennis van SQL, systeemintegraties of Jira is een pluspunt.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Je communiceert vlot in het Nederlands, durft je uit te drukken in het Frans en hebt een goede kennis van het Engels. Je bent zelfstandig, proactief en communicatief sterk, met een oprechte interesse in duurzaamheid.&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt;
-
-&lt;li&gt;
-Een brutoloon van EUR4.300 tot EUR6.200 per maand, afhankelijk van jouw ervaring&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een jaarlijkse bonus tot 10% van je brutojaarsalaris&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een mobiliteitsbudget of een elektrische bedrijfswagen&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Maaltijdcheques van EUR10 per gewerkte dag&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een netto thuiswerkvergoeding van EUR145 per maand&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Maar liefst 35 verlofdagen, waarvan 12 ADV-dagen&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-2 dagen thuiswerk per week en flexibele werkuren&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een cafetariaplan om jouw verloningspakket flexibel samen te stellen&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een laptop, smartphone (iPhone of Samsung) en GSM-abonnement&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een groepsverzekering en hospitalisatieverzekering&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;li&gt;
-Een afwisselende functie met ruimte voor initiatief en professionele ontwikkeling, binnen een betrokken organisatie waar jouw werk bijdraagt aan een duurzamere toekomst&lt;br /&gt;
-
-
-&lt;/li&gt;
-
-&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74891085"/>
-    <published>2026-10-22T09:17:52+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74890902</id>
     <title>Ervaren Systeembeheerder: Infrastructuur &amp; NIS2 (SOMEDI)</title>
     <updated>2026-11-13T17:01:53+00:00</updated>
@@ -1856,14 +1692,6 @@ Een afwisselende functie met ruimte voor initiatief en professionele ontwikkelin
 &lt;li class="MsoNormal" style="margin-bottom: 0cm; text-align: justify; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span style="font-size: 10.5pt; mso-ascii-font-family: Arial; mso-fareast-font-family: 'Times New Roman'; mso-hansi-font-family: Arial; mso-bidi-font-family: Arial; mso-fareast-language: NL-BE;"&gt;Een warme werkomgeving waar samenwerking, vertrouwen en kennisdeling centraal staan&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74890902"/>
     <published>2026-10-22T08:41:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74896435</id>
-    <title>Data Engineer I Databricks (Kingfisher Recruitment)</title>
-    <updated>2026-10-22T16:51:08+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je ontwikkelt en onderhoudt data pipelines en bouwt mee aan moderne dataplatformen, datawarehouses en data lakes in de cloud. Je werkt met technologieën zoals Azure, Microsoft Fabric en Databricks om data uit verschillende bronnen te verzamelen, te verwerken en beschikbaar te maken voor analyse. Je analyseert de behoeften van klanten en vertaalt deze naar schaalbare en efficiënte technische oplossingen. Je werkt nauw samen met andere data engineers, BI-specialisten en klanten om de kwaliteit, betrouwbaarheid en prestaties van de dataoplossingen te garanderen. Daarnaast denk je mee over de verdere optimalisatie en uitbreiding van bestaande dataplatformen.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je hebt minstens een bachelor of masterdiploma&lt;/li&gt;&lt;li&gt;Minimaal 4 jaar ervaring in data engineering, data analytics of business intelligence.&lt;/li&gt;&lt;li&gt;Ervaring met het ontwerpen, bouwen en onderhouden van data pipelines en dataplatformen.&lt;/li&gt;&lt;li&gt;Goede kennis van moderne data-architecturen, waaronder datawarehouses en data lakes.&lt;/li&gt;&lt;li&gt;Ervaring met de Microsoft-stack, waaronder Azure, Microsoft Fabric en Power BI.&lt;/li&gt;&lt;li&gt;Kennis van Databricks en ervaring met cloudgebaseerde dataoplossingen.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze onderneming is een Belgisch IT-bedrijf dat gespecialiseerd is in data, artificiële intelligentie (AI) en softwareontwikkeling. Het helpt bedrijven om data en AI optimaal te benutten en bedrijfsprocessen te verbeteren met innovatieve technologische oplossingen.&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Mooi brutoloon&lt;/li&gt;&lt;li&gt;Bedrijfswagen met laadpas of mobiliteitsbudget&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Groepsverzekering&lt;/li&gt;&lt;li&gt;Hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;Thuiswerkmogelijkheden&lt;/li&gt;&lt;li&gt;32 vakantiedagen vrij op te nemen&lt;/li&gt;&lt;li&gt;Opleidingsmogelijkheden&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74896435"/>
-    <published>2026-10-22T16:51:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74904483</id>
