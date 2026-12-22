@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-22T03:20:06.891452+00:00</updated>
+  <updated>2026-12-22T11:18:32.700161+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -3371,11 +3371,9 @@
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/75303407</id>
     <title>Brunel - SAP Technical Service &amp; Architecture Lead (Brunel)</title>
-    <updated>2026-12-21T09:17:53+00:00</updated>
+    <updated>2026-12-22T10:18:05+00:00</updated>
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Brunel (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Aartselaar&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Ervaren SAP-expert gezocht die technisch ownership combineert met architecturale visie en sterke leveranciersregie.
-&lt;br&gt;
-&lt;b&gt;De uitdaging&lt;/b&gt;
-&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;De uitdaging&lt;/strong&gt;&lt;/p&gt;
 Voor een organisatie met een uitgebreid en bedrijfskritisch SAP-landschap zijn we op zoek naar een ervaren SAP Technical Lead die tijdelijk de technische regie op zich neemt.
 &lt;br&gt;
 In deze rol ben je het centrale technische aanspreekpunt voor het volledige SAP-platform. Je bewaakt de architectuur, stabiliteit, beveiliging en verdere evolutie van de omgeving en zorgt ervoor dat de externe SAP-partner de afgesproken kwaliteit levert.
@@ -3383,9 +3381,7 @@ In deze rol ben je het centrale technische aanspreekpunt voor het volledige SAP-
 Je hoeft niet zelf alle technische werkzaamheden uit te voeren. De nadruk ligt op technisch ownership, architecturale sturing, kwaliteitsbewaking en leveranciersmanagement. Je behoudt het overzicht, stelt de juiste prioriteiten en stuurt bij waar nodig.
 &lt;br&gt;
 Je werkt nauw samen met interne IT-teams, architecten, securityspecialisten en externe partners om een betrouwbaar, veilig en toekomstgericht SAP-landschap te garanderen.
-&lt;br&gt;
-&lt;b&gt;Wat ga je doen?&lt;/b&gt;
-&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;Wat ga je doen?&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
  &lt;li&gt;Als SAP Technical Lead krijg je een brede verantwoordelijkheid over de technische werking en verdere ontwikkeling van het SAP-platform.&lt;/li&gt;
  &lt;li&gt;Technische architectuur &amp;amp; ownership&lt;/li&gt;
@@ -3410,22 +3406,58 @@ Je werkt nauw samen met interne IT-teams, architecten, securityspecialisten en e
  &lt;li&gt;Zorgen voor een vlotte samenwerking tussen interne stakeholders en externe partners.&lt;/li&gt;
  &lt;li&gt;Technische kennis, afspraken en verantwoordelijkheden structureel verankeren binnen de organisatie.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;b&gt;Wie zoeken we?&lt;/b&gt;
+&lt;p&gt;&lt;strong&gt;Wat maakt deze opdracht interessant?&lt;/strong&gt;&lt;/p&gt;
+Dit is een opdracht voor iemand die graag impact heeft op technisch en strategisch niveau.
 &lt;br&gt;
-We zoeken een ervaren SAP-professional die verder kijkt dan de technologie alleen. Iemand die een complex SAP-landschap begrijpt, technische keuzes kritisch kan beoordelen en met voldoende maturiteit de regie over externe partners kan opnemen.
+Je krijgt de kans om een belangrijke rol te spelen in de stabiliteit, beveiliging en verdere professionalisering van een bedrijfskritisch SAP-landschap.
 &lt;br&gt;
-&amp;nbsp;
+Je combineert technische diepgang met een helikopterview en krijgt de ruimte om architecturale keuzes, kwaliteitsstandaarden en de samenwerking met externe partners mee vorm te geven.
 &lt;br&gt;
-&lt;b&gt;Wat breng je mee?&lt;/b&gt;
+&lt;br&gt;
+Deze functie staat open voor zowel kandidaten in loondienst als freelancers!
+&lt;br&gt;
+&lt;br&gt;
+Bij een contract van onbepaalde duur is er voorzien
 &lt;br&gt;
 &lt;ul&gt;
- &lt;li&gt;Ruime ervaring binnen complexe SAP-omgevingen, bij voorkeur in een technische lead- of architectuurrol.&lt;/li&gt;
- &lt;li&gt;Sterke kennis van SAP-technologie, technische architectuur en integraties.&lt;/li&gt;
- &lt;li&gt;Ervaring met SAP BTP en moderne SAP-cloudoplossingen.&lt;/li&gt;
- &lt;li&gt;Inzicht in SAP-security, IAM, monitoring en technische governance.&lt;/li&gt;
- &lt;li&gt;Ervaring met het aansturen en opvolgen van externe IT- of SAP-dienstverleners.&lt;/li&gt;
- &lt;li&gt;Kennis van change-, release- en transportmanagement binnen SAP.&lt;/li&gt;
-&lt;/ul&gt;...&lt;h3&gt;Profiel&lt;/h3&gt;-&lt;h3&gt;Aanbod&lt;/h3&gt;-</content>
+ &lt;li&gt;32 vakantiedagen&lt;/li&gt;
+ &lt;li&gt;Bedrijfswagen met tankkaart/laadpas&lt;/li&gt;
+ &lt;li&gt;13e maand, jaarpremie en maandelijkse netto-vergoeding&lt;/li&gt;
+ &lt;li&gt;Maaltijd- en ecocheques&lt;/li&gt;
+ &lt;li&gt;GSM-abonnement&lt;/li&gt;
+ ...
+&lt;/ul&gt;...&lt;h3&gt;Profiel&lt;/h3&gt;
+
+We zoeken een ervaren SAP-professional die verder kijkt dan de technologie alleen. Iemand die een complex SAP-landschap begrijpt, technische keuzes kritisch kan beoordelen en met voldoende maturiteit de regie over externe partners kan opnemen.&lt;p&gt;&lt;strong&gt;Wat breng je mee?&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+
+&lt;li&gt;Ruime ervaring binnen complexe SAP-omgevingen, bij voorkeur in een technische lead- of architectuurrol
+&lt;/li&gt;
+
+&lt;li&gt;Sterke kennis van SAP-technologie, technische architectuur en integraties
+&lt;/li&gt;
+
+&lt;li&gt;Ervaring met SAP BTP en moderne SAP-cloudoplossingen
+&lt;/li&gt;
+
+&lt;li&gt;Inzicht in SAP-security, IAM, monitoring en technische governance
+&lt;/li&gt;
+
+&lt;li&gt;Ervaring met het aansturen en opvolgen van externe IT- of SAP-dienstverleners
+&lt;/li&gt;
+
+&lt;li&gt;Kennis van change-, release- en transportmanagement binnen SAP
+&lt;/li&gt;
+
+&lt;li&gt;Een goed begrip van IT-security, continuïteit en compliance, waaronder NIS2
+&lt;/li&gt;
+
+&lt;li&gt;Sterke communicatieve vaardigheden en het vermogen om verschillende technische en functionele stakeholders samen te brengen
+&lt;/li&gt;
+
+&lt;li&gt;Nederlands én Engels
+&lt;/li&gt;
+
+&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;-</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/75303407"/>
     <published>2026-12-21T09:17:53+00:00</published>
   </entry>
