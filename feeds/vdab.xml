@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-26T11:06:39.083108+00:00</updated>
+  <updated>2026-12-27T01:29:03.600836+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -874,63 +874,6 @@
     <published>2025-11-28T10:00:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/72474849</id>
-    <title>Data Engineer @itenium (ITENIUM)</title>
-    <updated>2026-11-27T11:35:18+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: ITENIUM (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p data-path-to-node="0"&gt;Wij zijn op zoek naar een 
-&lt;strong&gt;gepassioneerde en getalenteerde ontwikkelaar&lt;/strong&gt; met de drijfveer om zijn/haar vaardigheden voortdurend te blijven leren en verbeteren.&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt; &lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Verantwoordelijkheden&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Bouwen en onderhouden van schaalbare, efficiënte ETL/ELT-pijplijnen.&lt;/li&gt; 
-&lt;li&gt;Optimaliseren van data lakes en datawarehouses voor prestaties en kwaliteit.&lt;/li&gt; 
-&lt;li&gt;Ontwerpen van robuuste datamodellen voor analyses en machine learning.&lt;/li&gt; 
-&lt;li&gt;Samenwerken met analisten, wetenschappers en belanghebbenden.&lt;/li&gt; 
-&lt;li&gt;Automatiseren van dataworkflows en bijdragen aan CI/CD-pijplijnen.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p data-path-to-node="9"&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Heb jij:&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;de drive om continu bij te leren?&lt;/li&gt; 
-&lt;li&gt;zin om deel uit te maken van een 
-&lt;strong&gt;jong, dynamisch team&lt;/strong&gt; dat dezelfde waarden deelt?&lt;/li&gt; 
-&lt;li&gt;een sterk 
-&lt;strong&gt;verantwoordelijkheidsgevoel&lt;/strong&gt; voor wat je oplevert?&lt;/li&gt; 
-&lt;li&gt;de voorkeur voor 
-&lt;strong&gt;kwaliteit boven kwantiteit&lt;/strong&gt;?&lt;/li&gt; 
-&lt;li&gt;de toewijding om kwaliteit en professionaliteit bij onze klanten te brengen?&lt;/li&gt; 
-&lt;li&gt;de wens om begeleid te worden door de 
-&lt;strong&gt;beste technische mensen&lt;/strong&gt; (20+ jaar ervaring) om je ontwikkeling en carrière te stimuleren?&lt;/li&gt; 
-&lt;li&gt;de ambitie om de nieuwste technologieën te leren om je passie te blijven voeden?&lt;/li&gt; 
-&lt;li&gt;een goede beheersing van het 
-&lt;strong&gt;Nederlands&lt;/strong&gt; en een grondige kennis van het 
-&lt;strong&gt;Engels&lt;/strong&gt;?&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt; &lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Technologie &amp;amp; Ervaring&lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Je hebt ervaring met:&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;5+ jaar in data engineering of een gerelateerde functie. &lt;/li&gt; 
-&lt;li&gt;Sterke vaardigheden in SQL en Python.&lt;/li&gt; 
-&lt;li&gt;Azure, AWS of GCP.&lt;/li&gt; 
-&lt;li&gt;Azure Data Factory, Databricks, Spark of Kafka.&lt;/li&gt; 
-&lt;li&gt;Data lakes en datawarehousing (bijv. ADLS, Snowflake, BigQuery).&lt;/li&gt; 
-&lt;li&gt;Datamodellering en DevOps-concepten.&lt;/li&gt; 
-&lt;li&gt;Klantgerichte communicatie en samenwerking met belanghebbenden.&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;&lt;strong&gt;Aangename extra's (Nice to have)&lt;/strong&gt;:&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Power BI of vergelijkbare visualisatietools.&lt;/li&gt; 
-&lt;li&gt;Ervaring met machine learning of AI-workflows.&lt;/li&gt; 
-&lt;li&gt;Relevante certificeringen (Azure Data Engineer, Databricks, etc.).&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt; &lt;/p&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
-&lt;li&gt;Competitief salaris&lt;/li&gt; 
-&lt;li&gt;Bedrijfswagen met tankkaart&lt;/li&gt; 
-&lt;li&gt;Mobiele telefoon&lt;/li&gt; 
-&lt;li&gt;32 vakantiedagen (waarvan 12 ADV-dagen)&lt;/li&gt; 
-&lt;li&gt;Hospitalisatie- &amp;amp; Groepsverzekering&lt;/li&gt; 
-&lt;li&gt;Maaltijdcheques &amp;amp; Ecocheques&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/72474849"/>
-    <published>2025-11-28T10:00:39+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/72840831</id>
     <title>SAP Area Lead (Delhaize)</title>
     <updated>2026-11-23T15:26:19+00:00</updated>
@@ -1088,6 +1031,67 @@
     <published>2026-03-21T18:21:11+00:00</published>
   </entry>
   <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
+    <title>Web Developer .NET (POSGARD)</title>
+    <updated>2026-12-21T19:41:25+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: POSGARD (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;POSGARD ondersteunt klanten bij het nog efficiënter runnen van de horecazaak en food shop. De food &amp;amp; beverages markten zijn in volle beweging. Nu zoeken wij nieuwe collega’s voor ons tof team in groei.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;POSGARD &lt;/strong&gt;zoekt 
+&lt;strong&gt;web developer&lt;/strong&gt; met +5 jaar ervaring in voornamelijk frontend 
+&lt;strong&gt;.NET, Azure en online &amp;amp; desktop applicaties&lt;/strong&gt; om ons ontwikkelingsteam te versterken, dat instaat voor de 
+&lt;strong&gt;ontwikkeling van de gebruiksvriendelijke food &amp;amp; drinks tech applicaties&lt;/strong&gt; van POSGARD - kantoor 10 min ten zuiden van Antwerpen (geen files!).&lt;/p&gt; 
+&lt;p&gt;Benieuwd wat je al gedaan hebt met ondersteuning van AI.&lt;/p&gt; 
+&lt;p&gt;In samenwerking met het team zoek je mee naar innovatieve oplossingen die antwoord bieden op de noden van onze klanten, waarbij analytisch en creatief denken belangrijk zijn.&lt;/p&gt; 
+&lt;p&gt;Je ontwikkelt graag applicaties die 
+&lt;strong&gt;door de vele gebruikers worden gewaardeerd&lt;/strong&gt; waarbij je het belang inziet van het onderhoud en de support van de applicaties op (middel)lange termijn.&lt;/p&gt; 
+&lt;p&gt;Je bent verantwoordelijk om zelfstandig delen van de voorgestelde oplossingen te implementeren. 
+&lt;span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL-BE; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Na jaren ervaring op te hebben gedaan bij het ontwikkelen en onderhouden van specifieke applicaties bij een bedrijf of verschillende opdrachtgevers zoek je nu een 
+&lt;strong&gt;echt waardevolle uitdaging bij een bedrijf met eigen producten en services&lt;/strong&gt;, &lt;/span&gt;daarom solliciteer je direct bij ons.&lt;/p&gt; 
+&lt;p&gt;Zowel de 
+&lt;strong&gt;kwaliteit van de code&lt;/strong&gt; als het 
+&lt;strong&gt;uiteindelijke resultaat&lt;/strong&gt; zijn belangrijk voor je.&lt;/p&gt; 
+&lt;p&gt;Ook jij ziet dat de wereld naar slimme software oplossingen in combinatie met eenvoudig te gebruiken hardware gaat. Wij bieden je een passend opstart traject en winning team om dit te bereiken! Je weet dat handige tools er zijn om het (werkend) leven eenvoudig te maken.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt; &lt;/p&gt; 
+&lt;p&gt;U bent 
+&lt;strong&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Web developer en zoekt 60 – 90% frontend uitdaging&lt;/span&gt;&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL;"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen van Web Applicaties met 
+&lt;strong&gt;ASP.NET MVC&lt;/strong&gt; 5 en REST gebaseerde API’s met ASP.NET Web API&lt;/span&gt;&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Zeer goed begrip van .NET 4.0 tot 9.0 en C#, goed begrip van OO en Design Patterns&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met 
+&lt;strong&gt;Azure&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;&lt;strong&gt;HTML, CSS, Blazor, TypeScript/JavaScript&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met Bootstrap en jQuery&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen en/of onderhouden van WPF 
+&lt;strong&gt; &lt;/strong&gt;applicaties is een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het gebruik van MS SQL Database / SQL CE in combinatie met het Entity Framework&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met of interesse in Mobiele apps Maui / Xamarin / Android wordt gezien als een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Development, Design &amp;amp; Support team van POSGARD kijkt uit naar de 
+&lt;strong&gt;samenwerking met de nieuwe collega&lt;/strong&gt; om de projecten voor onze klanten naar nog hogere niveaus te brengen!&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Team biedt u 
+&lt;strong&gt;verantwoordelijkheid in bestaande en uitdagende innovatieve projecten&lt;/strong&gt;, super producten voor restaurants &amp;amp; food&amp;amp; drinks shops die een belangrijke rol spelen in onze maatschappij en naast dit alles een mooi salaris pakket.&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt; &lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;Je hebt minimaal hoger onderwijs werk- en denkniveau&lt;/li&gt; 
+&lt;li&gt;Je ziet in dat pro-actieve communicatie en opvolging veel tijd en gedoe bespaart&lt;/li&gt; 
+&lt;li&gt;Je bent een doorzetter en helpt graag andere mensen&lt;/li&gt; 
+&lt;li&gt;Je hebt een goede beheersing van in elk geval de Engelse taal&lt;/li&gt; 
+&lt;li&gt;Je sluit graag iets af en laat je niet afleiden op de momenten dat je meters zuivere code maakt&lt;/li&gt; 
+&lt;li&gt;Je werkt graag constructief samen met het team op een professionele en collegiale manier&lt;/li&gt; 
+&lt;li&gt;Als iets mis zou gaan neem je verantwoordelijkheid&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
+&lt;li&gt;Werken aan duurzame software oplossingen met veel eindgebruikers&lt;/li&gt; 
+&lt;li&gt;Streven naar best-practice code &amp;amp; oplossingen&lt;/li&gt; 
+&lt;li&gt;Goede werksfeer met het toffe team&lt;/li&gt; 
+&lt;li&gt;Opleidingsmogleijkheden&lt;/li&gt; &lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73327363"/>
+    <published>2026-03-21T18:21:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73559708</id>
     <title>Senior Functional Analyst (Kingfisher Recruitment)</title>
     <updated>2026-11-17T15:34:20+00:00</updated>
@@ -1142,14 +1146,6 @@
 &lt;li&gt;Deelname in het groepsbonussyteem op basis van behaalde bedrijfsresultaten.&lt;/li&gt; &lt;/ul&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/73775818"/>
     <published>2026-05-22T13:07:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73908884</id>
-    <title>Senior .NET Developer (Kingfisher Recruitment)</title>
-    <updated>2026-11-02T11:08:27+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Mechelen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je werkt in team aan complexe applicaties en softwareplatformen binnen uiteenlopende omgevingen. Je neemt verantwoordelijkheid over de technische uitwerking van oplossingen, denkt mee na over architectuur en technische keuzes en werkt nauw samen met andere developers, analisten en stakeholders. Je krijgt veel autonomie, vertrouwen en de ruimte om technische verbeteringen aan te brengen die echt impact hebben. Ook AI &amp;amp; relevante tools zijn ze uiteraard ook fervent gebruikers van.&lt;br&gt;Je werkt in een omgeving waar moderne technologieën, cloudoplossingen, AI-tools en software craftsmanship een vanzelfsprekend onderdeel zijn van de dagelijkse werking.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Master in IT&lt;/li&gt;&lt;li&gt;Sterke professionele ervaring binnen .NET&lt;/li&gt;&lt;li&gt;Sterke kennis van moderne softwarearchitectuur, design patterns en best practices&lt;/li&gt;&lt;li&gt;Kennis van front-end frameworks in JavaScript/TypeScript is een plus&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en voelt je comfortabel in overleg met zowel technische als niet-technische stakeholders&lt;/li&gt;&lt;li&gt;Je werkt vlot in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Een jonge Belgische softwarebouwer, opgericht door ervaren software engineers, bouwt hoogwaardige digitale platformen en bedrijfskritische applicaties voor uiteenlopende klanten. In tegenstelling tot klassieke consultancybedrijven ligt de focus hier niet op zoveel mogelijk mensen plaatsen, maar op het leveren van technische kwaliteit, duurzame oplossingen en sterke engineering teams.&lt;br&gt;De organisatie werd opgericht vanuit de overtuiging dat goede software ontstaat wanneer getalenteerde engineers de ruimte krijgen om hun vak uit te oefenen, van elkaar te leren en technische uitdagingen inhoudelijk aan te pakken. Kennisdeling, innovatie, vakmanschap en persoonlijke groei vormen dan ook de fundamenten van hun cultuur.&lt;br&gt;Door hun sterke groei breiden ze hun team vandaag uit.&lt;br/&gt;&lt;br/&gt;Je komt terecht in een organisatie die volledig gebouwd werd door engineers, voor engineers. Technische kwaliteit staat centraal en je krijgt de ruimte om jezelf verder te ontwikkelen in een omgeving waar kennisdeling en ondernemerschap dagelijks worden gestimuleerd.&lt;br&gt;Daarnaast mag je rekenen op:&lt;br&gt;&lt;ul&gt;&lt;li&gt;aantrekkelijk brutoloon met jaarlijkse groeiperspectieven&lt;/li&gt;&lt;li&gt;bedrijfswagen met tankkaart of laadkaart&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;internetvergoeding&lt;/li&gt;&lt;li&gt;laptop&lt;/li&gt;&lt;li&gt;cafetariaplan&lt;/li&gt;&lt;li&gt;uitgebreid opleidings- en mentorprogramma&lt;/li&gt;&lt;li&gt;technische communities en kennisdelingssessies&lt;/li&gt;&lt;li&gt;regelmatige teamactiviteiten en events&lt;/li&gt;&lt;li&gt;véél thuiswerkmogelijkheden&lt;/li&gt;&lt;li&gt;uitdagende projecten met moderne technologieën en AI-tools&lt;/li&gt;&lt;/ul&gt;Interesse?michael@kingfisher-it.be</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73908884"/>
-    <published>2026-06-10T16:27:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73908884</id>
@@ -1413,14 +1409,6 @@
     <published>2026-09-28T10:55:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74705284</id>
-    <title>OpenShift Engineer (Kingfisher Recruitment)</title>
-    <updated>2026-11-17T15:24:15+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Westmalle&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je krijgt een brede hands-on rol binnen de technische IT-omgeving en werkt nauw samen met de IT Manager. Je zorgt mee voor de stabiliteit, performantie en verdere evolutie van de cloud- en platforminfrastructuur (OpenShift) en bewaakt tegelijk de samenhang tussen applicaties, infrastructuur, databases en deploymentprocessen.&lt;br&gt;Je werkt intensief rond Kubernetes en ondersteunt developmentteams bij het bouwen, deployen en operationeel houden van moderne applicaties. Daarnaast werk je mee aan de verdere professionalisering van CI/CD.&lt;br&gt;Je bent daarbij niet enkel degene die technologie configureert. Je kijkt breder naar beheer, continuïteit en samenhang: hoe worden applicaties gedeployed, hoe communiceren componenten, waar zitten risico’s en wat moet structureel verbeterd worden?&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Master in IT&lt;/li&gt;&lt;li&gt;Sterke ervaring in cloud engineering &amp;amp; OpenShift&lt;/li&gt;&lt;li&gt;Kennis van Kubernetes, Linux en CI/CD&lt;/li&gt;&lt;li&gt;Je bent een doener en werkt graag in teamverband&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands en een stukje in het Engels&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze organisatie een internationaal actieve Belgische organisatie die sterk investeert in de verdere modernisering van haar eigen applicatie- en infrastructuurlandschap. Binnen IT wordt gewerkt aan een brede cloudtransformatie.&lt;br&gt;Het interne IT-team bestaat uit specialisten rond IoT, front-end, backend, DevOps en infrastructuur en werkt nauw samen aan verschillende strategische digitaliseringsprojecten. Er wordt bewust gekozen voor korte lijnen, dagelijkse afstemming en veel ownership binnen het team.&lt;br&gt;Om deze omgeving verder te versterken zoeken ze een Cloud Engineer die technisch sterk is, maar vooral ook de maturiteit heeft om verantwoordelijkheid te nemen, werk te zien liggen en zaken effectief tot een goed einde te brengen.&lt;br/&gt;&lt;br/&gt;&lt;p&gt;Je komt terecht in een ervaren intern IT-team waar je technisch op hoog niveau kan werken en rechtstreeks impact hebt op belangrijke moderniseringsprojecten.&lt;/p&gt;&lt;p&gt;Daarnaast mag je rekenen op:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;competitief brutoloon afgestemd op je senioriteit&lt;/li&gt;&lt;li&gt;Bedrijfswagen + tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques (10euro) &amp;amp; ecocheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;extra pensioenspaarplan&lt;/li&gt;&lt;li&gt;26 vakantiedagen + 12 feestdagen&lt;/li&gt;&lt;li&gt;GSM + abonnement&lt;/li&gt;&lt;li&gt;laptop&lt;/li&gt;&lt;li&gt;thuiswerk en flexibiliteit&lt;/li&gt;&lt;li&gt;opleidingen en mogelijkheid om relevante certificeringen te behalen&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74705284"/>
-    <published>2026-09-28T10:55:46+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74712204</id>
     <title>Network Architect | Juniper &amp; Fortinet (Sander)</title>
     <updated>2026-09-29T08:47:04+00:00</updated>
@@ -1443,6 +1431,14 @@
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Sint-Niklaas&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;In deze functie werk je mee aan in-house software binnen een moderne.NET-omgeving. Je ontwikkelt nieuwe functionaliteiten en bouwt verder aan API’s, integraties en backendcomponenten die rechtstreeks verbonden zijn met logistieke en operationele processen. Je denkt actief mee over architectuur, performantie, betrouwbaarheid en de kwaliteit van de code, en je pakt technische uitdagingen zelfstandig vast. Daarbij stem je regelmatig af met andere developers, analysts en testers zodat oplossingen goed aansluiten bij de bredere werking. Je bent iemand die niet enkel uitvoert wat op een ticket staat, maar ook zelf analyseert waar het probleem zit, oplossingsrichtingen formuleert en opvolgt tot de functionaliteit correct en kwalitatief in productie staat.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Masterdiploma in IT&lt;/li&gt;&lt;li&gt;Sterke ervaring in .NET&lt;/li&gt;&lt;li&gt;Kennis van Kubernetes &amp;amp; Docker&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze sterke en groeiende Belgische organisatie bouwt hun eigen software waarmee complexe bedrijfsprocessen slimmer, efficiënter en beter geïntegreerd kunnen verlopen, voor hen én hun klanten.&lt;br&gt;De software wordt volledig intern ontwikkeld en bevindt zich in een belangrijke groeifase. De eerste externe klanten zullen het platform steeds intensiever gaan gebruiken, waardoor softwarekwaliteit, betrouwbaarheid en een sterke gebruikerservaring cruciaal worden.&lt;br&gt;Om die verdere groei te ondersteunen zoeken ze een .NET ontwikkelaar die volledig in-house werkt en bouwt aan nieuwe functionaliteiten.&lt;br/&gt;&lt;br/&gt;&lt;p&gt;Je mag rekenen op een mooi loonpakket:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;competitief brutoloon afgestemd op je ervaring&lt;/li&gt;&lt;li&gt;bedrijfswagen + laadkaart&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;uitgebreide groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;cafetariaplan&lt;/li&gt;&lt;li&gt;32 vakantiedagen&lt;/li&gt;&lt;li&gt;ruimte voor opleidingen en relevante certificeringen&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;/p&gt;&lt;p&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74791257"/>
     <published>2026-10-08T11:26:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vdab.be/vindeenjob/vacatures/74792860</id>
+    <title>C# / DevOps Engineer (Kingfisher Recruitment)</title>
+    <updated>2026-11-25T09:58:09+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Sint-Niklaas&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je staat in voor de verdere ontwikkeling en optimalisatie van hun softwaresysteem in C#/.NET. Je ontwikkelt nieuwe functionaliteiten, verbetert bestaande componenten en bewaakt de kwaliteit, performantie en onderhoudbaarheid van de applicatie.&lt;br&gt;Daarnaast werkt de medewerker mee aan de DevOps-werking, met focus op Docker, CI/CD en het automatiseren. Je helpt bij het beheren en verbeteren van de ontwikkel- en productieomgevingen en draagt bij aan een stabiele en efficiënte software.&lt;br&gt;Je analyseert technische problemen, implementeert duurzame oplossingen en werkt nauw samen met het IT team.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je beschikt minstens over een bachelordiploma&lt;/li&gt;&lt;li&gt;Meer dan 3 jaar relevante ervaring&lt;/li&gt;&lt;li&gt;Kennis van development in C# / .NET&lt;/li&gt;&lt;li&gt;Kennis van CI/CD, Docker,...&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk&lt;/li&gt;&lt;li&gt;Je spreekt vlot Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Deze Belgische onderneming is een jong en dynamisch bedrijf gevestigd in regio Sint-Niklaas. Ze zijn gespecialiseerd in het ontwerpen, bouwen en onderhouden van geautomatiseerde systemen voor kleine tot middelgrote bedrijven, zowel in binnen als in het buitenland.&amp;#160;&lt;br&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Zeer competitief salaris&lt;/li&gt;&lt;li&gt;Stevige nettovergoeding&lt;/li&gt;&lt;li&gt;Elektrische bedrijfswagen met laadpas&lt;/li&gt;&lt;li&gt;Groeps- &amp;amp; hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;32 vakantiedagen&lt;/li&gt;&lt;li&gt;Glijdende werkuren&lt;/li&gt;&lt;li&gt;Thuiswerk&lt;/li&gt;&lt;li&gt;Doorgroeimogelijkheden&lt;/li&gt;&lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74792860"/>
+    <published>2026-10-08T13:46:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74792860</id>
@@ -1991,14 +1987,6 @@
     <published>2026-11-16T08:46:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75068966</id>
-    <title>OpenShift Engineer (Kingfisher IT)</title>
-    <updated>2026-11-17T16:02:39+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Malle&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Deze organisatie een internationaal actieve Belgische organisatie die sterk investeert in de verdere modernisering van haar eigen applicatie- en infrastructuurlandschap. Binnen IT wordt gewerkt aan een brede cloudtransformatie.&lt;br/&gt;Het interne IT-team bestaat uit specialisten rond IoT, front-end, backend, DevOps en infrastructuur en werkt nauw samen aan verschillende strategische digitaliseringsprojecten. Er wordt bewust gekozen voor korte lijnen, dagelijkse afstemming en veel ownership binnen het team.&lt;br/&gt;Om deze omgeving verder te versterken zoeken ze een Cloud Engineer die technisch sterk is, maar vooral ook de maturiteit heeft om verantwoordelijkheid te nemen, werk te zien liggen en zaken effectief tot een goed einde te brengen.&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je krijgt een brede hands-on rol binnen de technische IT-omgeving en werkt nauw samen met de IT Manager. Je zorgt mee voor de stabiliteit, performantie en verdere evolutie van de cloud- en platforminfrastructuur (OpenShift) en bewaakt tegelijk de samenhang tussen applicaties, infrastructuur, databases en deploymentprocessen.&lt;br/&gt;Je werkt intensief rond Kubernetes en ondersteunt developmentteams bij het bouwen, deployen en operationeel houden van moderne applicaties. Daarnaast werk je mee aan de verdere professionalisering van CI/CD.&lt;br/&gt;Je bent daarbij niet enkel degene die technologie configureert. Je kijkt breder naar beheer, continuïteit en samenhang: hoe worden applicaties gedeployed, hoe communiceren componenten, waar zitten risico’s en wat moet structureel verbeterd worden?&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Master in IT&lt;/li&gt;&lt;li&gt;Sterke ervaring in cloud engineering &amp; OpenShift&lt;/li&gt;&lt;li&gt;Kennis van Kubernetes, Linux en CI/CD&lt;/li&gt;&lt;li&gt;Je bent een doener en werkt graag in teamverband&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands en een stukje in het Engels&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Je komt terecht in een ervaren intern IT-team waar je technisch op hoog niveau kan werken en rechtstreeks impact hebt op belangrijke moderniseringsprojecten.&lt;/p&gt;&lt;p&gt;Daarnaast mag je rekenen op:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;competitief brutoloon afgestemd op je senioriteit&lt;/li&gt;&lt;li&gt;Bedrijfswagen   tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques (10euro) &amp; ecocheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;extra pensioenspaarplan&lt;/li&gt;&lt;li&gt;26 vakantiedagen   12 feestdagen&lt;/li&gt;&lt;li&gt;GSM   abonnement&lt;/li&gt;&lt;li&gt;laptop&lt;/li&gt;&lt;li&gt;thuiswerk en flexibiliteit&lt;/li&gt;&lt;li&gt;opleidingen en mogelijkheid om relevante certificeringen te behalen&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br/&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75068966"/>
-    <published>2026-11-17T16:02:39+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/75067862</id>
     <title>Full stack .NET developer (PeakPeople)</title>
     <updated>2026-11-23T16:06:10+00:00</updated>
@@ -2098,46 +2086,6 @@
 &lt;li&gt;Opleidingen en een groeitraject dat je mee uittekent&lt;/li&gt; &lt;/ul&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/75067759"/>
     <published>2026-11-17T14:40:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75069187</id>
-    <title>Senior Functional Analyst (Kingfisher IT)</title>
-    <updated>2026-11-17T16:16:52+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;p&gt;Deze internationale speler binnen logistiek bouwt dagelijks aan hun sterk netwerk. Achter deze operaties zit een krachtig IT-landschap dat grotendeels in-house ontwikkeld wordt en een cruciale rol speelt in de werking van de volledige groep.&lt;/p&gt;&lt;p&gt;Binnen hun dedicated IT-team werkt een multidisciplinair team aan de ontwikkeling en optimalisatie van business-critical applicaties. De organisatie investeert sterk in digitale innovatie, Agile werking en human development, met een cultuur die zowel professioneel als mensgericht is.&lt;/p&gt;&lt;p&gt;Door de opstart van een groot Greenfield project breiden ze vandaag hun team uit.&lt;/p&gt;&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je speelt een sleutelrol in het vertalen van businessnoden naar concrete IT-oplossingen voor een volledig nieuw platform dat vanaf nul wordt opgebouwd. Je werkt nauw samen met Business stakeholders om hun processen en behoeften scherp te krijgen en je vertaalt deze naar duidelijke functionele analyses, user stories en specificaties voor jouw developmentteam.&lt;br/&gt;Je denkt mee over zowel API-integraties als UI/UX flows en zorgt ervoor dat alle vereisten helder, gestructureerd en bruikbaar zijn voor developers en testers. Binnen een Agile context neem je actief deel aan ceremonies en werk je intens samen met een dedicated team van developers en testers om nieuwe functionaliteiten succesvol te realiseren.&lt;br/&gt;Je bewaakt de kwaliteit en consistentie van de functionele documentatie en zorgt ervoor dat complexe processen worden omgezet in duidelijke en werkbare oplossingen binnen een business-critical omgeving. &lt;br/&gt;Na het greenfield project word je uiteraard ook betrokken bij nieuwe uitdagende projecten.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of Masterdiploma behaald in relevante studie (IT, economie, logistiek...)&lt;/li&gt;&lt;li&gt;Sterke werkervaring als Functional of Business Analyst&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en vertaalt makkelijk op niveau van je gesprekspartner&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands &lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je komt terecht in een internationale en innovatieve omgeving waar je meewerkt aan een strategisch greenfield project met grote impact op de organisatie.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;bedrijfswagen met tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;ecocheques&lt;/li&gt;&lt;li&gt;sectorbonus&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;glijdende werkuren&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk na inwerkperiode&lt;/li&gt;&lt;li&gt;5 extra sectoriële vakantiedagen&lt;/li&gt;&lt;li&gt;al het materiaal/tools om je werk goed te doen&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br/&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75069187"/>
-    <published>2026-11-17T16:16:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75068954</id>
-    <title>Senior .Net Software Engineer (Kingfisher IT)</title>
-    <updated>2026-11-17T16:02:26+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;4 dagen thuiswerk mogelijk (als je wil)&lt;br/&gt;Een snelgroeiende en gevestigde Belgische softwareorganisatie ontwikkelt haar eigen bedrijfsapplicaties die bij klanten in diverse sectoren worden geïmplementeerd, uitgebreid en continu verbeterd. Dankzij de sterke instroom aan nieuwe projecten breidt het developmentteam verder uit. De cultuur binnen de organisatie is vlak, informeel en collegiaal, met korte lijnen en veel aandacht voor samenwerking, kennisdeling en ownership.&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je schrijft robuuste code in .Net en zorgt voor continue verbetering van hun software, dit in projectwerking voor complexe omgevingen. De software wordt intern gebouwd én nauw geïntegreerd met de klantomgevingen, dus je impact reikt verder dan enkel development, je bent mee een drijvende kracht in de lange termijnrelatie met de klant.&lt;br/&gt;Je komt terecht in een moderne, technisch sterke omgeving met een developmentafdeling verdeeld over kleinere teams van 6 à 7 mensen. Binnen die teams heerst een open sfeer waarin kennisdelen en elkaar helpen vanzelfsprekend zijn.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor of Master in IT is een grote plus&lt;/li&gt;&lt;li&gt;Sterke werkervaring met .NET&lt;/li&gt;&lt;li&gt;Kennis van Angular of andere JavaScript frameworks is een plus&lt;/li&gt;&lt;li&gt;Je bent analytisch en oplossingsgericht ingesteld&lt;/li&gt;&lt;li&gt;Je werkt graag samen in een team maar kan ook zelfstandig verantwoordelijkheid opnemen&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Brutoloon o.b.v. jouw ervaringsniveau&lt;/li&gt;&lt;li&gt;Bedrijfswagen   tank/laadkaart&lt;/li&gt;&lt;li&gt;4 dagen per week thuiswerk en een uitstekende work/life balance&lt;/li&gt;&lt;li&gt;Nettovergoedingen&lt;/li&gt;&lt;li&gt;Maaltijdcheques&lt;/li&gt;&lt;li&gt;Ecocheques&lt;/li&gt;&lt;li&gt;Voordelen PC200&lt;/li&gt;&lt;li&gt;GSM-abonnement&lt;/li&gt;&lt;li&gt;Sport-abonnement&lt;/li&gt;&lt;li&gt;Opleiding en persoonlijke ontwikkeling als kern van je groeipad&lt;/li&gt;&lt;li&gt;Een hecht team met leuke teambuildings, sportieve uitdagingen en afterworkactiviteiten&lt;/li&gt;&lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75068954"/>
-    <published>2026-11-17T16:02:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75069467</id>
-    <title>Functioneel Analist (Kingfisher IT)</title>
-    <updated>2026-11-17T16:32:39+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;p&gt;Deze grote, stabiele onderneming heeft een sterke interne IT-organisatie. Een belangrijk deel van hun software wordt intern ontwikkeld en ondersteunt complexe, bedrijfskritische processen binnen de organisatie.&lt;/p&gt;&lt;p&gt;Momenteel starten ze met de ontwikkeling van een volledig nieuw softwareplatform. Hiervoor wordt een multidisciplinair team samengesteld dat het platform vanaf nul zal uitdenken en bouwen.&lt;/p&gt;&lt;p&gt;Om dit team te versterken zoeken ze een ervaren Functional Analyst die graag dicht bij zowel de business als development werkt.&lt;/p&gt;&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je brengt samen met verschillende stakeholders processen, noden en problemen in kaart en vertaalt deze naar duidelijke functionele oplossingen voor het nieuwe platform.&lt;br/&gt;Je werkt requirements verder uit in user stories, functionele analyses en concrete specificaties waarmee developers en testers aan de slag kunnen. Daarbij denk je ook mee over integraties, API's en de logische flow van de applicatie.&lt;br/&gt;Je werkt dagelijks samen met developers, testers en andere IT-profielen binnen een Agile omgeving en bewaakt dat businessnoden correct vertaald worden naar werkbare software.&lt;br/&gt;Na dit project blijf je betrokken bij nieuwe digitale projecten binnen de organisatie.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of Masterdiploma&lt;/li&gt;&lt;li&gt;Sterke werkervaring als Functional Analyst of gelijkaardig&lt;/li&gt;&lt;li&gt;Je kan complexe processen vertalen naar duidelijke requirements&lt;/li&gt;&lt;li&gt;Je bent analytisch én communicatief sterk&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands &lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je komt terecht in een internationale en innovatieve omgeving waar je meewerkt aan een strategisch greenfield project met grote impact op de organisatie.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;aantrekkelijk brutoloon&lt;/li&gt;&lt;li&gt;bedrijfswagen met tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;ecocheques&lt;/li&gt;&lt;li&gt;sectorbonus&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;glijdende werkuren&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk na inwerkperiode&lt;/li&gt;&lt;li&gt;5 extra sectoriële vakantiedagen&lt;/li&gt;&lt;li&gt;tot 10 extra onbetaalde verlof dagen (als je wil)&lt;/li&gt;&lt;li&gt;al het materiaal/tools om je werk goed te doen&lt;/li&gt;&lt;li&gt;veel autonomie en langetermijnperspectief&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br/&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75069467"/>
-    <published>2026-11-17T16:32:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75069468</id>
-    <title>IT Analyst (Kingfisher IT)</title>
-    <updated>2026-11-17T16:32:41+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;p&gt;Deze grote, stabiele onderneming heeft een sterke interne IT-organisatie. Een belangrijk deel van hun software wordt intern ontwikkeld en ondersteunt complexe, bedrijfskritische processen binnen de organisatie.&lt;/p&gt;&lt;p&gt;Momenteel starten ze met de ontwikkeling van een volledig nieuw softwareplatform. Hiervoor wordt een multidisciplinair team samengesteld dat het platform vanaf nul zal uitdenken en bouwen.&lt;/p&gt;&lt;p&gt;Om dit team te versterken zoeken ze een ervaren Functional Analyst die graag dicht bij zowel de business als development werkt.&lt;/p&gt;&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je brengt samen met verschillende stakeholders processen, noden en problemen in kaart en vertaalt deze naar duidelijke functionele oplossingen voor het nieuwe platform.&lt;br/&gt;Je werkt requirements verder uit in user stories, functionele analyses en concrete specificaties waarmee developers en testers aan de slag kunnen. Daarbij denk je ook mee over integraties, API's en de logische flow van de applicatie.&lt;br/&gt;Je werkt dagelijks samen met developers, testers en andere IT-profielen binnen een Agile omgeving en bewaakt dat businessnoden correct vertaald worden naar werkbare software.&lt;br/&gt;Na dit project blijf je betrokken bij nieuwe digitale projecten binnen de organisatie.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of Masterdiploma&lt;/li&gt;&lt;li&gt;Sterke werkervaring als Functional Analyst of gelijkaardig&lt;/li&gt;&lt;li&gt;Je kan complexe processen vertalen naar duidelijke requirements&lt;/li&gt;&lt;li&gt;Je bent analytisch én communicatief sterk&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands &lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je komt terecht in een internationale en innovatieve omgeving waar je meewerkt aan een strategisch greenfield project met grote impact op de organisatie.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;aantrekkelijk brutoloon&lt;/li&gt;&lt;li&gt;bedrijfswagen met tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;ecocheques&lt;/li&gt;&lt;li&gt;sectorbonus&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;glijdende werkuren&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk na inwerkperiode&lt;/li&gt;&lt;li&gt;5 extra sectoriële vakantiedagen&lt;/li&gt;&lt;li&gt;tot 10 extra onbetaalde verlof dagen (als je wil)&lt;/li&gt;&lt;li&gt;al het materiaal/tools om je werk goed te doen&lt;/li&gt;&lt;li&gt;veel autonomie en langetermijnperspectief&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br/&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75069468"/>
-    <published>2026-11-17T16:32:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75069236</id>
-    <title>IT Business Analyst - Agile (Kingfisher IT)</title>
-    <updated>2026-11-17T16:18:30+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher IT (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Edegem&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;p&gt;Deze internationale speler binnen logistiek bouwt dagelijks aan hun sterk netwerk. Achter deze operaties zit een krachtig IT-landschap dat grotendeels in-house ontwikkeld wordt en een cruciale rol speelt in de werking van de volledige groep.&lt;/p&gt;&lt;p&gt;Binnen hun dedicated IT-team werkt een multidisciplinair team aan de ontwikkeling en optimalisatie van business-critical applicaties. De organisatie investeert sterk in digitale innovatie, Agile werking en human development, met een cultuur die zowel professioneel als mensgericht is.&lt;/p&gt;&lt;p&gt;Door de opstart van een groot Greenfield project breiden ze vandaag hun team uit.&lt;/p&gt;&lt;/p&gt;&lt;br/&gt;Jobomschrijving&lt;br/&gt;&lt;p&gt;Je speelt een sleutelrol in het vertalen van businessnoden naar concrete IT-oplossingen voor een volledig nieuw platform dat vanaf nul wordt opgebouwd. Je werkt nauw samen met Business stakeholders om hun processen en behoeften scherp te krijgen en je vertaalt deze naar duidelijke functionele analyses, user stories en specificaties voor jouw developmentteam.&lt;br/&gt;Je denkt mee over zowel API-integraties als UI/UX flows en zorgt ervoor dat alle vereisten helder, gestructureerd en bruikbaar zijn voor developers en testers. Binnen een Agile context neem je actief deel aan ceremonies en werk je intens samen met een dedicated team van developers en testers om nieuwe functionaliteiten succesvol te realiseren.&lt;br/&gt;Je bewaakt de kwaliteit en consistentie van de functionele documentatie en zorgt ervoor dat complexe processen worden omgezet in duidelijke en werkbare oplossingen binnen een business-critical omgeving. &lt;br/&gt;Na het greenfield project word je uiteraard ook betrokken bij nieuwe uitdagende projecten.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of Masterdiploma behaald in relevante studie (IT, economie, logistiek...)&lt;/li&gt;&lt;li&gt;Sterke werkervaring als Functional of Business Analyst&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en vertaalt makkelijk op niveau van je gesprekspartner&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands &lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;Je komt terecht in een internationale en innovatieve omgeving waar je meewerkt aan een strategisch greenfield project met grote impact op de organisatie.&lt;br/&gt;&lt;ul&gt;&lt;li&gt;bedrijfswagen met tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;ecocheques&lt;/li&gt;&lt;li&gt;sectorbonus&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;glijdende werkuren&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk na inwerkperiode&lt;/li&gt;&lt;li&gt;5 extra sectoriële vakantiedagen&lt;/li&gt;&lt;li&gt;al het materiaal/tools om je werk goed te doen&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br/&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75069236"/>
-    <published>2026-11-17T16:18:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/75063801</id>
