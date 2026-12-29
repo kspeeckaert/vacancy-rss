@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-28T23:58:12.753849+00:00</updated>
+  <updated>2026-12-29T12:12:58.848949+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -1031,12 +1031,65 @@
     <published>2026-03-21T18:21:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73559708</id>
-    <title>Senior Functional Analyst (Kingfisher Recruitment)</title>
-    <updated>2026-11-17T15:34:20+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je speelt een sleutelrol in het vertalen van businessnoden naar concrete IT-oplossingen voor een volledig nieuw platform dat vanaf nul wordt opgebouwd. Je werkt nauw samen met Business stakeholders om hun processen en behoeften scherp te krijgen en je vertaalt deze naar duidelijke functionele analyses, user stories en specificaties voor jouw developmentteam.&lt;br&gt;Je denkt mee over zowel API-integraties als UI/UX flows en zorgt ervoor dat alle vereisten helder, gestructureerd en bruikbaar zijn voor developers en testers. Binnen een Agile context neem je actief deel aan ceremonies en werk je intens samen met een dedicated team van developers en testers om nieuwe functionaliteiten succesvol te realiseren.&lt;br&gt;Je bewaakt de kwaliteit en consistentie van de functionele documentatie en zorgt ervoor dat complexe processen worden omgezet in duidelijke en werkbare oplossingen binnen een business-critical omgeving.&amp;#160;&lt;br&gt;Na het greenfield project word je uiteraard ook betrokken bij nieuwe uitdagende projecten.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of Masterdiploma behaald in relevante studie (IT, economie, logistiek...)&lt;/li&gt;&lt;li&gt;Sterke werkervaring als Functional of Business Analyst&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en vertaalt makkelijk op niveau van je gesprekspartner&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands&amp;#160;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Deze internationale speler binnen logistiek bouwt dagelijks aan hun sterk netwerk. Achter deze operaties zit een krachtig IT-landschap dat grotendeels in-house ontwikkeld wordt en een cruciale rol speelt in de werking van de volledige groep.&lt;/p&gt;&lt;p&gt;Binnen hun dedicated IT-team werkt een multidisciplinair team aan de ontwikkeling en optimalisatie van business-critical applicaties. De organisatie investeert sterk in digitale innovatie, Agile werking en human development, met een cultuur die zowel professioneel als mensgericht is.&lt;/p&gt;&lt;p&gt;Door de opstart van een groot Greenfield project breiden ze vandaag hun team uit.&lt;/p&gt;&lt;br/&gt;&lt;br/&gt;Je komt terecht in een internationale en innovatieve omgeving waar je meewerkt aan een strategisch greenfield project met grote impact op de organisatie.&lt;br&gt;&lt;ul&gt;&lt;li&gt;bedrijfswagen met tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;ecocheques&lt;/li&gt;&lt;li&gt;sectorbonus&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;glijdende werkuren&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk na inwerkperiode&lt;/li&gt;&lt;li&gt;5 extra sectoriële vakantiedagen&lt;/li&gt;&lt;li&gt;al het materiaal/tools om je werk goed te doen&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73559708"/>
-    <published>2026-04-23T14:31:02+00:00</published>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
+    <title>Web Developer .NET (POSGARD)</title>
+    <updated>2026-12-21T19:41:25+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: POSGARD (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;POSGARD ondersteunt klanten bij het nog efficiënter runnen van de horecazaak en food shop. De food &amp;amp; beverages markten zijn in volle beweging. Nu zoeken wij nieuwe collega’s voor ons tof team in groei.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;POSGARD &lt;/strong&gt;zoekt 
+&lt;strong&gt;web developer&lt;/strong&gt; met +5 jaar ervaring in voornamelijk frontend 
+&lt;strong&gt;.NET, Azure en online &amp;amp; desktop applicaties&lt;/strong&gt; om ons ontwikkelingsteam te versterken, dat instaat voor de 
+&lt;strong&gt;ontwikkeling van de gebruiksvriendelijke food &amp;amp; drinks tech applicaties&lt;/strong&gt; van POSGARD - kantoor 10 min ten zuiden van Antwerpen (geen files!).&lt;/p&gt; 
+&lt;p&gt;Benieuwd wat je al gedaan hebt met ondersteuning van AI.&lt;/p&gt; 
+&lt;p&gt;In samenwerking met het team zoek je mee naar innovatieve oplossingen die antwoord bieden op de noden van onze klanten, waarbij analytisch en creatief denken belangrijk zijn.&lt;/p&gt; 
+&lt;p&gt;Je ontwikkelt graag applicaties die 
+&lt;strong&gt;door de vele gebruikers worden gewaardeerd&lt;/strong&gt; waarbij je het belang inziet van het onderhoud en de support van de applicaties op (middel)lange termijn.&lt;/p&gt; 
+&lt;p&gt;Je bent verantwoordelijk om zelfstandig delen van de voorgestelde oplossingen te implementeren. 
+&lt;span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL-BE; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Na jaren ervaring op te hebben gedaan bij het ontwikkelen en onderhouden van specifieke applicaties bij een bedrijf of verschillende opdrachtgevers zoek je nu een 
+&lt;strong&gt;echt waardevolle uitdaging bij een bedrijf met eigen producten en services&lt;/strong&gt;, &lt;/span&gt;daarom solliciteer je direct bij ons.&lt;/p&gt; 
+&lt;p&gt;Zowel de 
+&lt;strong&gt;kwaliteit van de code&lt;/strong&gt; als het 
+&lt;strong&gt;uiteindelijke resultaat&lt;/strong&gt; zijn belangrijk voor je.&lt;/p&gt; 
+&lt;p&gt;Ook jij ziet dat de wereld naar slimme software oplossingen in combinatie met eenvoudig te gebruiken hardware gaat. Wij bieden je een passend opstart traject en winning team om dit te bereiken! Je weet dat handige tools er zijn om het (werkend) leven eenvoudig te maken.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt; &lt;/p&gt; 
+&lt;p&gt;U bent 
+&lt;strong&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Web developer en zoekt 60 – 90% frontend uitdaging&lt;/span&gt;&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL;"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen van Web Applicaties met 
+&lt;strong&gt;ASP.NET MVC&lt;/strong&gt; 5 en REST gebaseerde API’s met ASP.NET Web API&lt;/span&gt;&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Zeer goed begrip van .NET 4.0 tot 9.0 en C#, goed begrip van OO en Design Patterns&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met 
+&lt;strong&gt;Azure&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;&lt;strong&gt;HTML, CSS, Blazor, TypeScript/JavaScript&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met Bootstrap en jQuery&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen en/of onderhouden van WPF 
+&lt;strong&gt; &lt;/strong&gt;applicaties is een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het gebruik van MS SQL Database / SQL CE in combinatie met het Entity Framework&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met of interesse in Mobiele apps Maui / Xamarin / Android wordt gezien als een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Development, Design &amp;amp; Support team van POSGARD kijkt uit naar de 
+&lt;strong&gt;samenwerking met de nieuwe collega&lt;/strong&gt; om de projecten voor onze klanten naar nog hogere niveaus te brengen!&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Team biedt u 
+&lt;strong&gt;verantwoordelijkheid in bestaande en uitdagende innovatieve projecten&lt;/strong&gt;, super producten voor restaurants &amp;amp; food&amp;amp; drinks shops die een belangrijke rol spelen in onze maatschappij en naast dit alles een mooi salaris pakket.&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt; &lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;Je hebt minimaal hoger onderwijs werk- en denkniveau&lt;/li&gt; 
+&lt;li&gt;Je ziet in dat pro-actieve communicatie en opvolging veel tijd en gedoe bespaart&lt;/li&gt; 
+&lt;li&gt;Je bent een doorzetter en helpt graag andere mensen&lt;/li&gt; 
+&lt;li&gt;Je hebt een goede beheersing van in elk geval de Engelse taal&lt;/li&gt; 
+&lt;li&gt;Je sluit graag iets af en laat je niet afleiden op de momenten dat je meters zuivere code maakt&lt;/li&gt; 
+&lt;li&gt;Je werkt graag constructief samen met het team op een professionele en collegiale manier&lt;/li&gt; 
+&lt;li&gt;Als iets mis zou gaan neem je verantwoordelijkheid&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
+&lt;li&gt;Werken aan duurzame software oplossingen met veel eindgebruikers&lt;/li&gt; 
+&lt;li&gt;Streven naar best-practice code &amp;amp; oplossingen&lt;/li&gt; 
+&lt;li&gt;Goede werksfeer met het toffe team&lt;/li&gt; 
+&lt;li&gt;Opleidingsmogleijkheden&lt;/li&gt; &lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73327363"/>
+    <published>2026-03-21T18:21:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73559708</id>
@@ -1153,48 +1206,6 @@
 &lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong style="background-color: rgba(0, 0, 0, 0);"&gt;Wat je kan verwachten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Een eerlijk loon, een auto en het pakket aan extralegale voordelen zijn voor ons de basis. Waar wij ons echt in onderscheiden, is de inhoud van je job.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;Technische challenge:&lt;/span&gt; we zoeken bewust opdrachten die aansluiten bij jouw expertise en interesses, zodat je elke dag met goesting aan de slag gaat.&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;Mentor &amp; challenger:&lt;/span&gt; tijdens onze kennissessies hou je de discussie scherp. Je inspireert collega's en wordt zelf uitgedaagd door experts die op hetzelfde niveau zitten als jij.&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;Complexe architectuur:&lt;/span&gt; je bijt je vast in vraagstukken waar de standaardoplossing niet volstaat en jouw expertise een absolute noodzaak is.&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;Gepersonaliseerd groeiplan:&lt;/span&gt; we stippelen samen een pad uit dat past bij jouw ambities. We toetsen regelmatig af of dit nog aansluit bij jouw noden en sturen bij waar nodig.&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: rgba(0, 0, 0, 0);"&gt;Bouw mee aan CraftCode:&lt;/span&gt; jouw mening over onze tech-stack en visie telt. Je bouwt actief mee aan de fundamenten van ons bedrijf.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style="background-color: rgba(0, 0, 0, 0);"&gt;The Full Package&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Financieel: een salarispakket dat jouw senioriteit en marktwaarde volledig erkent.&lt;/li&gt;&lt;li&gt;Mobiliteit: een bedrijfswagen met tankkaart/laadpas.&lt;/li&gt;&lt;li&gt;Extralegale voordelen: van een flexibel FIP-plan en 32 vakantiedagen (20 + 12 ADV) tot de nodige verzekeringen en kortingen.&lt;/li&gt;&lt;li&gt;Work-life &amp; fun: naast uitdagende projecten zorgen we ook voor momenten om samen te ontspannen. Een afterwork, teamevent of jaarlijkse shortski? Sluit aan wanneer je wil.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/74019977"/>
     <published>2026-06-24T08:17:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74200106</id>
-    <title>ITS System Engineer (Gosselin Group)</title>
-    <updated>2026-10-29T10:18:42+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Gosselin Group (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Deurne&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;em&gt;Ben jij een gedreven ITS System Engineer die zich thuis voelt in complexe on-prem infrastructuren én hybride  IT-omgevingen? Heb je een sterke achtergrond in on-prem infrastructuur en wil je meebouwen aan een  stabiele, veilige en toekomstgerichte IT-omgeving? Dan ben jij misschien de collega die we zoeken binnen ons  ITS Infrastructure team. &lt;/em&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;em&gt;Binnen ITS (Innovation &amp;amp; Technology Services) zorgen we ervoor dat onze medewerkers en applicaties kunnen rekenen op een betrouwbare, performante en veilige IT-infrastructuur. Als ITS System Engineer speel je hierin een belangrijke rol door onze infrastructuur te beheren, optimaliseren en verder uit te bouwen. &lt;/em&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Doelstelling: &lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Als ITS System Engineer ben je verantwoordelijk voor het beheer, de optimalisatie en de verdere ontwikkeling van  onze IT-infrastructuur. De focus ligt op onze on-prem omgeving, aangevuld met hybride cloudoplossingen waar  deze een duidelijke meerwaarde bieden. Je zorgt mee voor een stabiele, veilige en performante infrastructuur en  werkt actief mee aan infrastructuurprojecten, lifecycle management en de verdere modernisering van ons IT landschap. &lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Jobinhoud:&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Je beheert, onderhoudt en optimaliseert onze on-prem Windows Server- en VMware-infrastructuur, die de basis vormt van onze IT-omgeving;&lt;/li&gt; 
-&lt;li&gt;Je bent verantwoordelijk voor Active Directory, Group Policies, storage, virtualisatie, networking en 
-&lt;br /&gt;serverinfrastructuur; &lt;/li&gt; 
-&lt;li&gt;Je bewaakt de performantie, beschikbaarheid en veiligheid van onze on-prem infrastructuur en werkt 
-&lt;br /&gt;continu aan optimalisaties;&lt;/li&gt; 
-&lt;li&gt;Je monitort systemen, analyseert incidenten en lost technische problemen structureel op;&lt;/li&gt; 
-&lt;li&gt;Je beheert en optimaliseert onze hybride infrastructuur, waarbij on-prem de basis vormt en 
-&lt;br /&gt;cloudoplossingen een belangrijk aanvullend platform is;&lt;/li&gt; 
-&lt;li&gt;Je ondersteunt en beheert onze VDI-omgeving en zorgt mee voor een optimale digitale werkplekervaring voor gebruikers;&lt;/li&gt; 
-&lt;li&gt;Je werkt mee aan infrastructuurprojecten, lifecycle management en de implementatie van nieuwe 
-&lt;br /&gt;technologieën;&lt;/li&gt; 
-&lt;li&gt;Je draagt actief bij aan security-, backup- en disaster recovery-oplossingen;&lt;/li&gt; 
-&lt;li&gt;Je ondersteunt onze software development teams bij infrastructuurvraagstukken;&lt;/li&gt; 
-&lt;li&gt;Je zorgt voor heldere documentatie en deel actief kennis via workshops en interne overlegmomenten. &lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Jouw talenten: &lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Je beschikt over een bachelor in IT of gelijkwaardige ervaring en hebt een sterke achtergrond in het beheren  van enterprise on-prem infrastructuren; &lt;/li&gt; 
-&lt;li&gt;Je hebt daarnaast kennis van cloudtechnologieën en hybride IT-omgevingen, waardoor je mee kan bouwen  aan een toekomstgerichte infrastructuur zonder de focus op de on-prem omgeving uit het oog te verliezen;&lt;/li&gt; 
-&lt;li&gt;Je hebt ruime ervaring met Windows Server, VMware, Active Directory, storage, networking en Microsoft infrastructuur;&lt;/li&gt; 
-&lt;li&gt;Je hebt ervaring met VDI-oplossingen en endpoint/device management;&lt;/li&gt; 
-&lt;li&gt;Je bent vertrouwd met monitoringtools, ITIL-processen en security best practices;&lt;/li&gt; 
-&lt;li&gt;Je communiceert helder in zowel Nederlands als Engels en neemt initiatief met een klantgerichte 
-&lt;br /&gt;houding; &lt;/li&gt; 
-&lt;li&gt;Je kan zelfstandig werken, je hebt een positieve ingesteldheid draagt actief bij aan een efficiënte en  toekomstgerichte IT-omgeving; &lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Ons aanbod:&lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Als ITS System Engineer bij Gosselin bieden wij je:&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Een uitdagende functie in een internationale omgeving;&lt;/li&gt; 
-&lt;li&gt;Een marktconform loonpakket met extralegale voordelen zoals een hospitalisatieverzekering,  maaltijdcheques, firmawagen, flexibele werkuren en ook thuiswerk (1 dag/week) is mogelijk, fietsleasing,  een extra verlofdag op jouw verjaardag, … ;&lt;/li&gt; 
-&lt;li&gt;Ruime opleidings- en ontwikkelingsmogelijkheden zowel intern als extern;&lt;/li&gt; 
-&lt;li&gt;Werken in een klein team waar collegialiteit belangrijk is. &lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74200106"/>
-    <published>2026-07-17T15:58:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74346233</id>
