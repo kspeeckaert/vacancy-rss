@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>e2590d85-368a-4ef9-863c-931baa40fcec</id>
   <title>VDAB</title>
-  <updated>2026-12-31T19:34:39.470700+00:00</updated>
+  <updated>2027-01-01T12:20:00.323435+00:00</updated>
   <link href="https://www.vdab.be" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
@@ -1031,12 +1031,65 @@
     <published>2026-03-21T18:21:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/73559708</id>
-    <title>Senior Functional Analyst (Kingfisher Recruitment)</title>
-    <updated>2026-11-17T15:34:20+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kingfisher Recruitment (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;Je speelt een sleutelrol in het vertalen van businessnoden naar concrete IT-oplossingen voor een volledig nieuw platform dat vanaf nul wordt opgebouwd. Je werkt nauw samen met Business stakeholders om hun processen en behoeften scherp te krijgen en je vertaalt deze naar duidelijke functionele analyses, user stories en specificaties voor jouw developmentteam.&lt;br&gt;Je denkt mee over zowel API-integraties als UI/UX flows en zorgt ervoor dat alle vereisten helder, gestructureerd en bruikbaar zijn voor developers en testers. Binnen een Agile context neem je actief deel aan ceremonies en werk je intens samen met een dedicated team van developers en testers om nieuwe functionaliteiten succesvol te realiseren.&lt;br&gt;Je bewaakt de kwaliteit en consistentie van de functionele documentatie en zorgt ervoor dat complexe processen worden omgezet in duidelijke en werkbare oplossingen binnen een business-critical omgeving.&amp;#160;&lt;br&gt;Na het greenfield project word je uiteraard ook betrokken bij nieuwe uitdagende projecten.&lt;h3&gt;Profiel&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Bachelor- of Masterdiploma behaald in relevante studie (IT, economie, logistiek...)&lt;/li&gt;&lt;li&gt;Sterke werkervaring als Functional of Business Analyst&lt;/li&gt;&lt;li&gt;Je bent communicatief sterk en vertaalt makkelijk op niveau van je gesprekspartner&lt;/li&gt;&lt;li&gt;Je werkt in het Nederlands&amp;#160;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Deze internationale speler binnen logistiek bouwt dagelijks aan hun sterk netwerk. Achter deze operaties zit een krachtig IT-landschap dat grotendeels in-house ontwikkeld wordt en een cruciale rol speelt in de werking van de volledige groep.&lt;/p&gt;&lt;p&gt;Binnen hun dedicated IT-team werkt een multidisciplinair team aan de ontwikkeling en optimalisatie van business-critical applicaties. De organisatie investeert sterk in digitale innovatie, Agile werking en human development, met een cultuur die zowel professioneel als mensgericht is.&lt;/p&gt;&lt;p&gt;Door de opstart van een groot Greenfield project breiden ze vandaag hun team uit.&lt;/p&gt;&lt;br/&gt;&lt;br/&gt;Je komt terecht in een internationale en innovatieve omgeving waar je meewerkt aan een strategisch greenfield project met grote impact op de organisatie.&lt;br&gt;&lt;ul&gt;&lt;li&gt;bedrijfswagen met tank/laadkaart&lt;/li&gt;&lt;li&gt;maaltijdcheques&lt;/li&gt;&lt;li&gt;nettovergoedingen&lt;/li&gt;&lt;li&gt;ecocheques&lt;/li&gt;&lt;li&gt;sectorbonus&lt;/li&gt;&lt;li&gt;groepsverzekering&lt;/li&gt;&lt;li&gt;hospitalisatieverzekering&lt;/li&gt;&lt;li&gt;glijdende werkuren&lt;/li&gt;&lt;li&gt;3 dagen thuiswerk na inwerkperiode&lt;/li&gt;&lt;li&gt;5 extra sectoriële vakantiedagen&lt;/li&gt;&lt;li&gt;al het materiaal/tools om je werk goed te doen&lt;/li&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interesse?&lt;br&gt;michael@kingfisher-it.be&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/73559708"/>
-    <published>2026-04-23T14:31:02+00:00</published>
+    <id>https://www.vdab.be/vindeenjob/vacatures/73327363</id>
+    <title>Web Developer .NET (POSGARD)</title>
+    <updated>2026-12-21T19:41:25+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: POSGARD (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Kontich&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;POSGARD ondersteunt klanten bij het nog efficiënter runnen van de horecazaak en food shop. De food &amp;amp; beverages markten zijn in volle beweging. Nu zoeken wij nieuwe collega’s voor ons tof team in groei.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;POSGARD &lt;/strong&gt;zoekt 
+&lt;strong&gt;web developer&lt;/strong&gt; met +5 jaar ervaring in voornamelijk frontend 
+&lt;strong&gt;.NET, Azure en online &amp;amp; desktop applicaties&lt;/strong&gt; om ons ontwikkelingsteam te versterken, dat instaat voor de 
+&lt;strong&gt;ontwikkeling van de gebruiksvriendelijke food &amp;amp; drinks tech applicaties&lt;/strong&gt; van POSGARD - kantoor 10 min ten zuiden van Antwerpen (geen files!).&lt;/p&gt; 
+&lt;p&gt;Benieuwd wat je al gedaan hebt met ondersteuning van AI.&lt;/p&gt; 
+&lt;p&gt;In samenwerking met het team zoek je mee naar innovatieve oplossingen die antwoord bieden op de noden van onze klanten, waarbij analytisch en creatief denken belangrijk zijn.&lt;/p&gt; 
+&lt;p&gt;Je ontwikkelt graag applicaties die 
+&lt;strong&gt;door de vele gebruikers worden gewaardeerd&lt;/strong&gt; waarbij je het belang inziet van het onderhoud en de support van de applicaties op (middel)lange termijn.&lt;/p&gt; 
+&lt;p&gt;Je bent verantwoordelijk om zelfstandig delen van de voorgestelde oplossingen te implementeren. 
+&lt;span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL-BE; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Na jaren ervaring op te hebben gedaan bij het ontwikkelen en onderhouden van specifieke applicaties bij een bedrijf of verschillende opdrachtgevers zoek je nu een 
+&lt;strong&gt;echt waardevolle uitdaging bij een bedrijf met eigen producten en services&lt;/strong&gt;, &lt;/span&gt;daarom solliciteer je direct bij ons.&lt;/p&gt; 
+&lt;p&gt;Zowel de 
+&lt;strong&gt;kwaliteit van de code&lt;/strong&gt; als het 
+&lt;strong&gt;uiteindelijke resultaat&lt;/strong&gt; zijn belangrijk voor je.&lt;/p&gt; 
+&lt;p&gt;Ook jij ziet dat de wereld naar slimme software oplossingen in combinatie met eenvoudig te gebruiken hardware gaat. Wij bieden je een passend opstart traject en winning team om dit te bereiken! Je weet dat handige tools er zijn om het (werkend) leven eenvoudig te maken.&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt; &lt;/p&gt; 
+&lt;p&gt;U bent 
+&lt;strong&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL; mso-fareast-language: NL-BE; mso-bidi-language: AR-SA;"&gt;Web developer en zoekt 60 – 90% frontend uitdaging&lt;/span&gt;&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;&lt;span lang="NL" style="font-size: 11.0pt; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-ansi-language: NL;"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen van Web Applicaties met 
+&lt;strong&gt;ASP.NET MVC&lt;/strong&gt; 5 en REST gebaseerde API’s met ASP.NET Web API&lt;/span&gt;&lt;/span&gt;&lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Zeer goed begrip van .NET 4.0 tot 9.0 en C#, goed begrip van OO en Design Patterns&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met 
+&lt;strong&gt;Azure&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;&lt;strong&gt;HTML, CSS, Blazor, TypeScript/JavaScript&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met Bootstrap en jQuery&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het ontwikkelen en/of onderhouden van WPF 
+&lt;strong&gt; &lt;/strong&gt;applicaties is een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring in het gebruik van MS SQL Database / SQL CE in combinatie met het Entity Framework&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;li&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL"&gt;Ervaring met of interesse in Mobiele apps Maui / Xamarin / Android wordt gezien als een plus&lt;/span&gt;&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Development, Design &amp;amp; Support team van POSGARD kijkt uit naar de 
+&lt;strong&gt;samenwerking met de nieuwe collega&lt;/strong&gt; om de projecten voor onze klanten naar nog hogere niveaus te brengen!&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;span lang="NL"&gt;Het Team biedt u 
+&lt;strong&gt;verantwoordelijkheid in bestaande en uitdagende innovatieve projecten&lt;/strong&gt;, super producten voor restaurants &amp;amp; food&amp;amp; drinks shops die een belangrijke rol spelen in onze maatschappij en naast dit alles een mooi salaris pakket.&lt;/span&gt;&lt;/p&gt; 
+&lt;p&gt; &lt;/p&gt; 
+&lt;ul type="disc"&gt; 
+&lt;li&gt;Je hebt minimaal hoger onderwijs werk- en denkniveau&lt;/li&gt; 
+&lt;li&gt;Je ziet in dat pro-actieve communicatie en opvolging veel tijd en gedoe bespaart&lt;/li&gt; 
+&lt;li&gt;Je bent een doorzetter en helpt graag andere mensen&lt;/li&gt; 
+&lt;li&gt;Je hebt een goede beheersing van in elk geval de Engelse taal&lt;/li&gt; 
+&lt;li&gt;Je sluit graag iets af en laat je niet afleiden op de momenten dat je meters zuivere code maakt&lt;/li&gt; 
+&lt;li&gt;Je werkt graag constructief samen met het team op een professionele en collegiale manier&lt;/li&gt; 
+&lt;li&gt;Als iets mis zou gaan neem je verantwoordelijkheid&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;ul&gt; 
+&lt;li&gt;Werken aan duurzame software oplossingen met veel eindgebruikers&lt;/li&gt; 
+&lt;li&gt;Streven naar best-practice code &amp;amp; oplossingen&lt;/li&gt; 
+&lt;li&gt;Goede werksfeer met het toffe team&lt;/li&gt; 
+&lt;li&gt;Opleidingsmogleijkheden&lt;/li&gt; &lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/73327363"/>
+    <published>2026-03-21T18:21:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/73559708</id>
@@ -1394,47 +1447,52 @@
     <published>2026-10-09T10:50:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/74816262</id>
-    <title>Business analist (Kubik Consulting)</title>
-    <updated>2026-11-23T09:33:45+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kubik Consulting (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Terhagen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Wat ga je doen&lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Als 
-&lt;strong&gt; business analis&lt;/strong&gt;t bij Kubik kies je voor diversiteit. Je werkt voor verschillende klanten in uiteenlopende sectoren en bent de ruggengraat van de IT-afdeling. Je gaat aan de slag in zowel start-ups en scale-ups als internationale bedrijven, waar jouw takenpakket kan bestaan uit&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Brugfunctie: Je vormt de schakel tussen business en IT en werkt nauw samen met businesspartners, developers en testers&lt;/li&gt; 
-&lt;li&gt;Analyse &amp;amp; requirements: Je brengt noden helder in kaart en vertaalt deze naar functionele analyses, specificaties, user stories en use cases volgens de BPMN-standaard&lt;/li&gt; 
-&lt;li&gt;Advies &amp;amp; verbetering: Je durft de business te challengen, bewaart het overzicht en adviseert over proces- en tooloptimalisaties. Je volgt wanneer nodig trends en wetgeving en vertaalt deze naar gerichte verbeteringen&lt;/li&gt; 
-&lt;li&gt;Testing &amp;amp; implementatie: Je test nieuwe functionaliteiten, bewaakt de kwaliteit en ondersteunt acceptatietesten. Je begeleidt ook de implementatie van nieuwe of aangepaste software&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt;Door deze veelzijdigheid bouw je snel een brede expertise op, waarbij elk project een nieuwe uitdaging biedt &lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Hard skills&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Een IT-gerelateerd diploma, minstens op bachelor niveau&lt;/li&gt; 
-&lt;li&gt;Minimaal 5 jaar relevante werkervaring als business analist&lt;/li&gt; 
-&lt;li&gt;Sterke kennis van datamodellering: je kan complexe datastructuren ontwerpen en interpreteren&lt;/li&gt; 
-&lt;li&gt;Ervaring met UML voor het visualiseren van systemen&lt;/li&gt; 
-&lt;li&gt;Goede kennis van SQL voor data-analyse en testing&lt;/li&gt; 
-&lt;li&gt;Expertise in testanalyse, testdesign en testuitvoering&lt;/li&gt; 
-&lt;li&gt;Goede kennis van gangbare methodologieën zoals scrum en agile&lt;/li&gt; 
-&lt;li&gt;Vloeiend Nederlands. Je spreekt ook wat Engels of Frans, want dat maakt de communicatie in een internationale omgeving net iets makkelijk&lt;/li&gt; &lt;/ul&gt; 
-&lt;p&gt; &lt;/p&gt; 
-&lt;p&gt;&lt;strong&gt;Soft skills&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Je bent iemand die zich moeiteloos aanpast en makkelijk schakelt tussen taken en projecten&lt;/li&gt; 
-&lt;li&gt;Je communiceert vlot met zowel technische als niet-technische stakeholder&lt;/li&gt; 
-&lt;li&gt;Je bent gedreven, leergierig en hanteert steeds een klantgerichte aanpak&lt;/li&gt; 
-&lt;li&gt;Je bent sterk analytisch ingesteld, vindingrijk en kan probleemoplossend denken&lt;/li&gt; 
-&lt;li&gt;Je bevat de nodige portie flexibiliteit qua mobiliteit&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Our offer&lt;/strong&gt;&lt;/p&gt; 
-&lt;p&gt;Bij Kubik word je persoonlijk opgevolgd en krijg je alle ondersteuning om verder te groeien en je te ontplooien tot waar jij zelf de lat leg. En ja - we zorgen goed voor onze mensen. Zonder franjes maar met alles wat nodig is om goed te landen..&lt;/p&gt; 
-&lt;ul&gt; 
-&lt;li&gt;Diversiteit in projecten: Diverse posities bij start-, scale-ups en grote internationale bedrijven.&lt;/li&gt; 
-&lt;li&gt;Een aantrekkelijk loon: Correct en aantrekkelijk loon, evenredig met je vaardigheden en talenten.&lt;/li&gt; 
-&lt;li&gt;Een bedrijfswagen: Een auto en laadpas om je moeiteloos te verplaatsen.&lt;/li&gt; 
-&lt;li&gt;Extra verzekeringen: Groeps- en hospitaliseringsverzekering, want veiligheid primeert.&lt;/li&gt; 
-&lt;li&gt;Ruim opleidingsbudget: Bovenop interne opleidingen, een budget om te blijven groeien, van € 2500/ jaar!&lt;/li&gt; 
-&lt;li&gt;12 ADV-dagen: 12 dagen om te genieten van het leven, bovenop de officiële vakantie.&lt;/li&gt; 
-&lt;li&gt;Uitgebreid cafetariaplan: Een persoonlijk plan op maat, want keuzevrijheid zorgt voor voldoening.&lt;/li&gt; 
-&lt;li&gt;Een fantastisch team: Collega’s die je steunen, uitdagen en mee het verschil maken.&lt;/li&gt; &lt;/ul&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/74816262"/>
-    <published>2026-10-12T12:29:32+00:00</published>
+    <id>https://www.vdab.be/vindeenjob/vacatures/74799700</id>
+    <title>Cloud engineer (Kubik Consulting)</title>
+    <updated>2026-11-23T09:36:07+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Kubik Consulting (gewone_bedrijven)&lt;/li&gt;&lt;li&gt;Locatie: Regio Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p class="MsoNormal"&gt;&lt;strong&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;The pitch&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Bij Kubik willen we bewijzen dat consultancy anders kan. Jij kiest je projecten en de richting van je loopbaan. Met individuele opleidingen en persoonlijke opvolging zetten we samen de volgende stap in jouw carrière. 
+&lt;br /&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;&lt;strong&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Wat ga je doen?&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Als Cloud Engineer bij Kubik kies je voor diversiteit. Je werkt voor verschillende klanten in uiteenlopende sectoren en helpt hen hun cloudinfrastructuur optimaal te beheren en verder uit te bouwen. Je gaat aan de slag bij start-ups, scale-ups en internationale bedrijven, waar je takenpakket onder andere kan bestaan uit:&lt;/span&gt;&lt;/p&gt; 
+&lt;ul style="margin-top: 0cm;" type="disc"&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Cloud Infrastructure Management: Je beheert, monitort en optimaliseert cloudomgevingen op Azure en/of AWS. Je staat in voor het onderhoud van platformen en services, voert updates en patchings uit, beheert configuraties en toegangsrechten en waakt over de veiligheid en beschikbaarheid van systemen. &lt;/span&gt;Je documenteert technische en operationele processen.&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;DevOps en automatisering: Je onderhoudt CI/CD-pipelines en ondersteunt deployments. &lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Monitoring en optimalisatie: Je bewaakt de gezondheid van de systemen, lost incidenten op en rapporteert verbeterpunten.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Support en onderhoud: Je voert back-ups, restores en basis disaster recovery- taken uit.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Agile en in team werken: Je ontwikkelt en implementeert cloudcomponenten volgens backlog en user stories, neemt deel aan scrum-ceremonies en optimaliseert processen.&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Door deze veelzijdigheid bouw je snel een brede expertise op, waarbij elk project een nieuwe uitdaging biedt. &lt;/span&gt;&lt;/p&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p class="MsoNormal"&gt;&lt;strong&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Wie ben jij?&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Om in deze rol volledig tot je recht te komen, zoeken we iemand die niet alleen een stevige basis aan vakexpertise heeft, maar ook de drive heeft om zich makkelijk aan te passen aan nieuwe omgevingen.&lt;/span&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt; &lt;/span&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;Hard skills&lt;/p&gt; 
+&lt;ul style="margin-top: 0cm;" type="disc"&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Een IT-gerelateerd diploma (bij voorkeur op bachelor niveau).&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Minimaal 5 jaar relevante werkervaring als Cloud Engineer.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Hands-on ervaring met Azure en/ of AWS-infrastructuur.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Ervaring met het beheren van Kubernetes, Kafka, PostgreSQL, CEPH, Opensearch en Keycloak in operationele omgevingen.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Ervaring met Infrastructure as Code en het schrijven van scripts (PowerShell, Bash, Python).&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Ervaring met het onderhouden van CI/CD-pipelines en versiebeheer (Azure DevOps, Git, ArgoCD, Helm, Terraform).&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;Een goed inzicht in cloud security, identity &amp;amp; access management en dataprotectie.&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l1 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Vloeiend Nederlands. Je spreekt ook wat Engels of Frans, want dat maakt de communicatie in een internationale omgeving net iets makkelijker!&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt; &lt;/span&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;Soft skills&lt;/p&gt; 
+&lt;ul style="margin-top: 0cm;" type="disc"&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo2; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Je bent iemand die zich moeiteloos aanpast en makkelijk schakelt tussen taken en projecten.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo2; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Je communiceert duidelijk, bent gedreven en hanteert steeds een klantgerichte aanpak.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo2; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Je hebt de wil om continu bij te leren en nieuwe informatie op te nemen.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo2; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Je bevat de nodige portie flexibiliteit qua mobiliteit.&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p class="MsoNormal"&gt;&lt;strong&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Our offer&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt; 
+&lt;p class="MsoNormal"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Bij Kubik word je persoonlijk opgevolgd en krijg je alle ondersteuning om verder te groeien en je te ontplooien tot waar jij zelf de lat leg. En ja - we zorgen goed voor onze mensen. Zonder franjes maar met alles wat nodig is om goed te landen..&lt;/span&gt;&lt;/p&gt; 
+&lt;ul style="margin-top: 0cm;" type="disc"&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Diversiteit in projecten: Diverse posities bij start-, scale-ups en grote internationale bedrijven.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Een aantrekkelijk loon: Correct en aantrekkelijk loon, evenredig met je vaardigheden en talenten.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Een bedrijfswagen: Een auto en laadpas om je moeiteloos te verplaatsen.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Extra verzekeringen: Groeps- en hospitaliseringsverzekering, want veiligheid primeert.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Ruim opleidingsbudget: Bovenop interne opleidingen, een budget om te blijven groeien, van € 2500/ jaar!&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;12 ADV-dagen: 12 dagen om te genieten van het leven, bovenop de officiële vakantie.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Uitgebreid cafetariaplan: Een persoonlijk plan op maat, want keuzevrijheid zorgt voor voldoening.&lt;/span&gt;&lt;/li&gt; 
+&lt;li class="MsoNormal" style="mso-list: l0 level1 lfo1; tab-stops: list 36.0pt;"&gt;&lt;span lang="NL-BE" style="mso-ansi-language: NL-BE;"&gt;Een fantastisch team: Collega’s die je steunen, uitdagen en mee het verschil maken.&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt;</content>
+    <link href="https://www.vdab.be/vindeenjob/vacatures/74799700"/>
+    <published>2026-10-09T10:50:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/74815339</id>
@@ -2550,14 +2608,6 @@
     <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: Inetum (derdenleveranciers)&lt;/li&gt;&lt;li&gt;Locatie: Antwerpen&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Senior Business Analyst – Insurance &amp;amp; Professional Banking&lt;/p&gt;&lt;p&gt;For a long-term assignment within the &lt;strong&gt;banking and insurance sector&lt;/strong&gt;, we are looking for an experienced &lt;strong&gt;Business Analyst&lt;/strong&gt; with a strong background in &lt;strong&gt;Non-Life Insurance&lt;/strong&gt; and &lt;strong&gt;professional/business banking or wealth-related services&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;You will act as the bridge between &lt;strong&gt;Business and IT&lt;/strong&gt;, translating business needs into clear requirements and following solutions from initial analysis through implementation and business acceptance.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Your role&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;As Business Analyst, you will work on several initiatives related to &lt;strong&gt;Non-Life Insurance&lt;/strong&gt; and services for &lt;strong&gt;professional customers&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Your responsibilities include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gathering, analysing and challenging &lt;strong&gt;business requirements&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Translating business needs into clear requirements for IT teams.&lt;/li&gt;&lt;li&gt;Organising and facilitating workshops with various stakeholders, including business experts, customer experience specialists, IT, digital, core banking and data teams.&lt;/li&gt;&lt;li&gt;Analysing existing processes and identifying opportunities for improvement and simplification.&lt;/li&gt;&lt;li&gt;Keeping sight of the &lt;strong&gt;bigger picture&lt;/strong&gt; while working through detailed business requirements.&lt;/li&gt;&lt;li&gt;Coordinating activities between Business and IT throughout the project lifecycle.&lt;/li&gt;&lt;li&gt;Following the implementation &lt;strong&gt;end-to-end&lt;/strong&gt; and ensuring that the delivered solution addresses the actual business and customer needs.&lt;/li&gt;&lt;li&gt;Coordinating and supporting &lt;strong&gt;Business Acceptance Testing (BAT/UAT)&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Identifying potential issues and dependencies proactively.&lt;/li&gt;&lt;li&gt;Working closely with Product Owners, domain experts, testers and other project stakeholders.&lt;/li&gt;&lt;li&gt;Contributing to knowledge sharing within a larger Business Analysis community.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;Your profile&lt;/p&gt;&lt;p&gt;We are looking for someone who combines strong analytical skills with solid knowledge of the &lt;strong&gt;banking and insurance sector&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Must-haves&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Minimum 5 years of experience as a Business Analyst&lt;/strong&gt;, preferably within banking and/or insurance.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Minimum 5 years of experience in project environments and stakeholder management.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Experience as a &lt;strong&gt;Business Analyst and/or Process Engineer within the insurance sector&lt;/strong&gt;, preferably &lt;strong&gt;Non-Life Insurance&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Experience within a &lt;strong&gt;banking environment&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Experience in &lt;strong&gt;both Insurance and the Professional/Business customer domain&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Strong experience gathering, analysing and challenging business requirements.&lt;/li&gt;&lt;li&gt;Excellent stakeholder management and workshop facilitation skills.&lt;/li&gt;&lt;li&gt;Ability to communicate effectively with both Business and IT.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Business-fluent Dutch and English.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Affinity with working in an &lt;strong&gt;Agile environment&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;You are someone who&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Thinks analytically without losing sight of the bigger picture.&lt;/li&gt;&lt;li&gt;Works in a structured and proactive way.&lt;/li&gt;&lt;li&gt;Is confident in challenging requirements and proposed solutions.&lt;/li&gt;&lt;li&gt;Communicates clearly and listens carefully to different stakeholders.&lt;/li&gt;&lt;li&gt;Easily adapts communication and working style depending on the audience and situation.&lt;/li&gt;&lt;li&gt;Spots potential issues before they become problems.&lt;/li&gt;&lt;li&gt;Enjoys collaborating across Business and IT.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;Interested?&lt;/p&gt;&lt;p&gt;Do you have a strong background as a &lt;strong&gt;Business Analyst in banking and Non-Life Insurance&lt;/strong&gt;, combined with experience in the professional/business customer domain?&lt;/p&gt;&lt;p&gt;Send me your CV and availability, and I’ll be happy to discuss the opportunity with you.&lt;/p&gt;</content>
     <link href="https://www.vdab.be/vindeenjob/vacatures/75179513"/>
     <published>2026-12-03T09:40:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.vdab.be/vindeenjob/vacatures/75187446</id>
-    <title>SAP FICO Consultant - Ook na de go-live betrokken (FiscaQuest)</title>
-    <updated>2026-12-04T09:00:05+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;ul&gt;&lt;li&gt;Bedrijf: FiscaQuest (intermediairen)&lt;/li&gt;&lt;li&gt;Locatie: Kortenberg&lt;/li&gt;&lt;li&gt;Type: Vaste job&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;h3&gt;Functieomschrijving&lt;/h3&gt;&lt;p&gt;Duizenden bedrijven verwerken hun &lt;strong&gt;betalingen&lt;/strong&gt; en bankgegevens elke dag via de toepassingen van deze Belgische &lt;strong&gt;fintechspeler&lt;/strong&gt;, die al sinds de jaren negentig meebouwt aan het financiele verkeer. Betrouwbaarheid en &lt;strong&gt;veiligheid&lt;/strong&gt; staan er boven alles, en elke nieuwe functie wordt pas uitgerold als ze sluitend getest is. Grote klantorganisaties koppelen die stromen aan hun &lt;strong&gt;SAP-financiele omgeving&lt;/strong&gt;. Met een team dat vanuit Kortenberg werkt, zoeken wij een &lt;strong&gt;SAP FICO Consultant&lt;/strong&gt; die de financiele processen blijvend sterker maakt.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Takenpakket:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je bent de &lt;strong&gt;functionele eigenaar&lt;/strong&gt; van de Finance-inrichting: je bewaakt de standaardconfiguratie in S/4HANA en beslist mee welke aanpassingen erin passen.&lt;/li&gt;&lt;li&gt;Je spoort &lt;strong&gt;verbeterpunten&lt;/strong&gt; op in de financiele processen, van grootboek tot betalingen en asset accounting, en zet ze zelf om in &lt;strong&gt;customizing&lt;/strong&gt; en configuratie.&lt;/li&gt;&lt;li&gt;Je schrijft de documentatie bij, test elke wijziging en ondersteunt collega's en gebruikers wanneer een vraag te complex wordt voor de eerste lijn.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Profiel&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Profiel:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Je hebt een &lt;strong&gt;bachelor of master&lt;/strong&gt;, bij voorkeur IT, en zo'n &lt;strong&gt;zes jaar&lt;/strong&gt; ervaring met &lt;strong&gt;SAP FI/CO&lt;/strong&gt;, waarbij je zelf processen hebt ingericht.&lt;/li&gt;&lt;li&gt;Je kent de &lt;strong&gt;configuratie&lt;/strong&gt; van GL, AP, AR en asset accounting via de IMG van binnenuit; enkel key-user- of eindgebruikerservaring volstaat hier niet.&lt;/li&gt;&lt;li&gt;Je denkt in &lt;strong&gt;processen&lt;/strong&gt;, houdt het overzicht en communiceert vlot in het Nederlands; Frans is een plus.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Aanbod&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Aanbod:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Een loon &lt;strong&gt;tussen EUR 4.850 en EUR 5.800 bruto per maand&lt;/strong&gt;, afhankelijk van ervaring en kennis.&lt;/li&gt;&lt;li&gt;Een &lt;strong&gt;netto onkostenvergoeding&lt;/strong&gt; bovenop je loon.&lt;/li&gt;&lt;li&gt;Een &lt;strong&gt;vaste job&lt;/strong&gt;, voltijds, bij een stabiel bedrijf.&lt;/li&gt;&lt;li&gt;Een &lt;strong&gt;opleidingstraject&lt;/strong&gt; in S/4HANA Finance, met ruimte voor certificering.&lt;/li&gt;&lt;li&gt;Een &lt;strong&gt;bedrijfswagen&lt;/strong&gt; inclusief &lt;strong&gt;tankkaart&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Een &lt;strong&gt;pensioenplan&lt;/strong&gt; via de groepsverzekering en een &lt;strong&gt;hospitalisatieverzekering&lt;/strong&gt; voor je gezin.&lt;/li&gt;&lt;li&gt;Thuiswerken mag drie dagen per week.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maaltijdcheques&lt;/strong&gt; op elke gewerkte dag.&lt;/li&gt;&lt;li&gt;Een &lt;strong&gt;laptop&lt;/strong&gt; en alle tools om thuis comfortabel te werken.&lt;/li&gt;&lt;li&gt;Je bouwt mee aan &lt;strong&gt;langetermijnverbeteringen&lt;/strong&gt; in plaats van korte projecten.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Inspraak&lt;/strong&gt; in hoe de Finance-module verder evolueert.&lt;/li&gt;&lt;li&gt;Een functie waarin je &lt;strong&gt;expertise&lt;/strong&gt; wordt gezien.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Is dit het soort rol waar je naar zocht? Solliciteer vandaag nog; een gesprek verplicht je tot niets en je gegevens blijven vertrouwelijk.&lt;/p&gt;</content>
-    <link href="https://www.vdab.be/vindeenjob/vacatures/75187446"/>
-    <published>2026-12-04T09:00:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.vdab.be/vindeenjob/vacatures/75187520</id>
